@@ -43,7 +43,7 @@ tresc_en: |
   | USOSweb | groups, grades, registration from semester 2, oath, decisions | account activated from the IRK e-mail |
   | Office 365 (uwr.edu.pl e-mail) | official correspondence | details from the activation e-mail |
   | eduroam | Wi-Fi at the University and at other universities | `student_ID_number@uwr.edu.pl` + Office 365 password |
-  | Institute student network | computers in the computer labs | login and password sent by e-mail to mathematics students ([details](/instytut/infrastruktura-informatyczna/labgate)) |
+  | Institute student network | computers in the computer labs | login and password sent by e-mail to mathematics students ([details](/instytut/infrastruktura-informatyczna/im-home)) |
   | Library account | borrowing from University libraries | after the library training |
 
   ## Year coordinator and key people {#opiekun-roku-i-ważne-osoby}
@@ -398,7 +398,7 @@ Przewodnik dla osób zaczynających studia licencjackie w Instytucie Matematyczn
 | USOSweb | grupy, oceny, zapisy od 2. semestru, ślubowanie, decyzje | konto aktywowane z maila z IRK |
 | Office 365 (poczta @uwr.edu.pl) | oficjalna korespondencja | dane z maila aktywacyjnego |
 | eduroam | Wi-Fi na uczelni i na innych uczelniach | `numer_indeksu@uwr.edu.pl` + hasło z Office 365 |
-| Sieć studencka Instytutu | komputery w pracowniach komputerowych | login i hasło przesyłane mailem studentom matematyki ([szczegóły](/instytut/infrastruktura-informatyczna/labgate)) |
+| Sieć studencka Instytutu | komputery w pracowniach komputerowych | login i hasło przesyłane mailem studentom matematyki ([szczegóły](/instytut/infrastruktura-informatyczna/im-home)) |
 | Konto biblioteczne | wypożyczenia w bibliotekach UWr | po szkoleniu bibliotecznym |
 
 ## Opiekun roku i ważne osoby {#opiekun-roku-i-ważne-osoby}
