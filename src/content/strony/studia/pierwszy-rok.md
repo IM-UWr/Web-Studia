@@ -34,7 +34,7 @@ tresc_en: |
   4. **Collect your student ID card** at the Faculty Office (dziekanat WMI, Mon–Thu 11:00–14:00), bringing your identity card. This applies to those who paid for the card in time. Certificates of student status are also issued there.
   5. **Complete the BHP training** — an online course, available in 2026 from 15 September to 31 October. It is compulsory.
   6. **Check your groups** in USOSweb: *Mój USOSweb* (My USOSweb) → *Grupy zajęciowe* (Class groups).
-  7. **Connect to eduroam Wi-Fi** — login `student_ID_number@uwr.edu.pl` and your Office 365 password; instructions: [Wireless network access](/instytut/infrastruktura-informatyczna/siec-bezprzewodowa).
+  7. **Connect to eduroam Wi-Fi** — login `student_ID_number@uwr.edu.pl` and your Office 365 password; instructions: [Wi-Fi (eduroam)](/instytut/infrastruktura-informatyczna/eduroam).
   8. **Get a library account** — complete the [library training](https://wmi.uwr.edu.pl/biblioteka-wydzialowa-szkolenie/) (an online course and a test; the access key is given on the training page).
   9. **Get a locker key** from the porter's desk. There is usually one locker for two students.
 
@@ -43,7 +43,7 @@ tresc_en: |
   | USOSweb | groups, grades, registration from semester 2, oath, decisions | account activated from the IRK e-mail |
   | Office 365 (uwr.edu.pl e-mail) | official correspondence | details from the activation e-mail |
   | eduroam | Wi-Fi at the University and at other universities | `student_ID_number@uwr.edu.pl` + Office 365 password |
-  | Institute student network | computers in the computer labs | login and password sent by e-mail to mathematics students ([details](/instytut/infrastruktura-informatyczna/siec-studencka)) |
+  | Institute student network | computers in the computer labs | login and password sent by e-mail to mathematics students ([details](/instytut/infrastruktura-informatyczna/labgate)) |
   | Library account | borrowing from University libraries | after the library training |
 
   ## Year coordinator and key people {#opiekun-roku-i-ważne-osoby}
@@ -389,7 +389,7 @@ Przewodnik dla osób zaczynających studia licencjackie w Instytucie Matematyczn
 4. **Odbierz legitymację studencką** w dziekanacie WMI (pon.–czw. 11:00–14:00), z dowodem osobistym. Dotyczy osób, które odpowiednio wcześnie opłaciły legitymację. Tam też otrzymasz zaświadczenie o studiowaniu.
 5. **Zalicz szkolenie BHP** — e-learning, w 2026 r. dostępny od 15 września do 31 października. Szkolenie jest obowiązkowe.
 6. **Sprawdź swoje grupy** w USOSweb: *Mój USOSweb* → *Grupy zajęciowe*.
-7. **Podłącz się do Wi-Fi eduroam** — login `numer_indeksu@uwr.edu.pl` i hasło z Office 365; instrukcja: [Dostęp do sieci bezprzewodowej](/instytut/infrastruktura-informatyczna/siec-bezprzewodowa).
+7. **Podłącz się do Wi-Fi eduroam** — login `numer_indeksu@uwr.edu.pl` i hasło z Office 365; instrukcja: [Wi-Fi (eduroam)](/instytut/infrastruktura-informatyczna/eduroam).
 8. **Załóż konto biblioteczne** — przejdź [szkolenie biblioteczne](https://wmi.uwr.edu.pl/biblioteka-wydzialowa-szkolenie/) (kurs na platformie e-learningowej i test; klucz dostępu podano na stronie szkolenia).
 9. **Odbierz kluczyk do szafki** na portierni. Zazwyczaj jedna szafka przypada na dwie osoby.
 
@@ -398,7 +398,7 @@ Przewodnik dla osób zaczynających studia licencjackie w Instytucie Matematyczn
 | USOSweb | grupy, oceny, zapisy od 2. semestru, ślubowanie, decyzje | konto aktywowane z maila z IRK |
 | Office 365 (poczta @uwr.edu.pl) | oficjalna korespondencja | dane z maila aktywacyjnego |
 | eduroam | Wi-Fi na uczelni i na innych uczelniach | `numer_indeksu@uwr.edu.pl` + hasło z Office 365 |
-| Sieć studencka Instytutu | komputery w pracowniach komputerowych | login i hasło przesyłane mailem studentom matematyki ([szczegóły](/instytut/infrastruktura-informatyczna/siec-studencka)) |
+| Sieć studencka Instytutu | komputery w pracowniach komputerowych | login i hasło przesyłane mailem studentom matematyki ([szczegóły](/instytut/infrastruktura-informatyczna/labgate)) |
 | Konto biblioteczne | wypożyczenia w bibliotekach UWr | po szkoleniu bibliotecznym |
 
 ## Opiekun roku i ważne osoby {#opiekun-roku-i-ważne-osoby}
