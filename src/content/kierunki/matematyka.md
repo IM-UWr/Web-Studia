@@ -754,14 +754,6 @@ Praktyki pedagogiczne obowiązują studentów specjalności *matematyka nauczyci
 
 :::
 
-## Po studiach {#po-studiach}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-Matematyka uczy precyzyjnego myślenia i rozwiązywania problemów, dlatego absolwenci znajdują pracę w wielu miejscach: w analizie danych i IT, w bankach i ubezpieczeniach, w ośrodkach badawczych, w szkołach i na uczelniach.
-
-Najlepsi absolwenci studiów magisterskich mogą kontynuować naukę w [szkole doktorskiej](/studia/szkola-doktorska). Dane o zatrudnieniu i zarobkach absolwentów matematyki na UWr publikuje ogólnopolski system [Ekonomiczne Losy Absolwentów](https://ela.nauka.gov.pl/).
-
 <!-- PYTANIA ROZWIJANE: Nagłówek ### zakończony ? tworzy pytanie. Odpowiedź trwa do następnego nagłówka. Zachowaj znak zapytania. -->
 
 ## Pytania i odpowiedzi {#pytania}
