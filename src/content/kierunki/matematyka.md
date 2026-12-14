@@ -596,11 +596,7 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
 :::etapy
 
 1. **Semestr 1: Wybór specjalności magisterskiej** — Na studiach magisterskich od początku realizujesz wybraną specjalność.  
-   Termin: Deklaracja specjalności do 15 października  
-   [Formularz C3](https://forms.cloud.microsoft/e/LKA4mEgVtN)
 2. **Semestry 2–3: Seminarium i wybór promotora** — Seminarium magisterskie uczy mówienia i pisania o matematyce. Pod koniec 2. lub na początku 3. semestru wybierasz promotora i tematykę pracy.  
-   Termin: Zgłoszenie promotora do 31 października (rekrutacja letnia) lub 31 marca (zimowa)  
-   [Formularz E](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u)
 3. **Semestr 4: Praca i egzamin magisterski** — Praca magisterska i egzamin: część pisemna z zakresu specjalności oraz ustna z prezentacją pracy.
 
 :::
