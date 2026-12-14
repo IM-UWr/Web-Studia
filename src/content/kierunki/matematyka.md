@@ -633,6 +633,7 @@ Szczegóły egzaminów i prac dyplomowych: [Egzaminy i dyplom](/studia/egzaminy-
   Po studiach: Przygotowanie do zaawansowanych studiów magisterskich i pracy badawczej; naturalne zaplecze kadr naukowych i dydaktycznych uczelni.  
   Opiekun: dr hab. Jan Dymara, prof. UWr
 - **[Matematyka nauczycielska](/studia/matematyka/matematyka-nauczycielska)** — Matematyka połączona z przygotowaniem psychologicznym, pedagogicznym i dydaktycznym oraz praktykami w szkołach. Po studiach II stopnia pełne kwalifikacje do nauczania matematyki w szkołach.  
+  Etykieta: N
   Po studiach: Praca nauczyciela matematyki w szkołach wszystkich typów  
   Opiekun: .
   Zakład: [Pracownia Dydaktyki i Popularyzacji Matematyki](/instytut/zaklady/dydaktyka)
