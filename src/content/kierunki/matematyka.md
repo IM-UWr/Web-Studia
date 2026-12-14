@@ -643,7 +643,7 @@ Szczegóły egzaminów i prac dyplomowych: [Egzaminy i dyplom](/studia/egzaminy-
 - **[Matematyka nauczycielska](/studia/matematyka/matematyka-nauczycielska)** — Matematyka połączona z przygotowaniem psychologicznym, pedagogicznym i dydaktycznym oraz praktykami w szkołach. Po studiach II stopnia masz pełne kwalifikacje do nauczania matematyki w szkołach.  
   Dla kogo: Dla przyszłych nauczycielek i nauczycieli matematyki.  
   Po studiach: Praca nauczyciela matematyki w szkołach wszystkich typów (pełne kwalifikacje po studiach II stopnia).  
-  Opiekun: dr Elżbieta Kalinowska, prof. dr hab. Jacek Świątkowski  
+  Opiekun:   
   Zakład: [Pracownia Dydaktyki i Popularyzacji Matematyki](/instytut/zaklady/dydaktyka)
 - **Matematyka w ekonomii** — Specjalność wygaszana — dostępna wyłącznie dla studentów studiujących według starego programu.  
   Etykieta: wygaszana
