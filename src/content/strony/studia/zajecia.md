@@ -804,7 +804,7 @@ Student kierunku *matematyka* lub ISIM może przenieść się z rozszerzonej na 
 | [H1](https://forms.cloud.microsoft/e/fsh598KCeu) | rejestracja na kurs e-learningowy z Hasselt University | 2–3 dni od początku semestru (zima 2026/27: do 5 października) |
 | H2 | wyrejestrowanie z kursu e-learningowego | ok. miesiąca od początku zajęć (zima 2026/27: do 10 listopada) |
 
-Link do Formularza H2 nie jest obecnie podany na tej stronie — jeśli go potrzebujesz, napisz do sekretariatu dydaktycznego (zob. [Kontakt](#kontakt)). Deklaracje specjalności (C1–C3) i zgłoszenie promotora pracy magisterskiej (E): [Matematyka — terminy i formularze](/studia/matematyka#terminy).
+Deklaracje specjalności (C1–C3) i zgłoszenie promotora pracy magisterskiej (E): [Matematyka — terminy i formularze](/studia/matematyka#terminy).
 
 ### Wypisanie się po zamknięciu zapisów
 
