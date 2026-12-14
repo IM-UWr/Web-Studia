@@ -1,270 +1,673 @@
 ---
 tytul: Zajęcia i konsultacje
-opis: Plan zajęć, konsultacje, zapisy na zajęcia w USOSweb, formularze, wersje przedmiotów, sesja egzaminacyjna, e-learning, lektoraty i WF.
 tytul_en: Classes and office hours
-opis_en: Timetable, office hours, course registration in USOSweb, request forms, course levels, the exam session, e-learning, language and PE classes.
-haslo: Zapisy, konsultacje, sesja
-haslo_en: Registration, office hours, exams
-tresc_en: |
-  <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
+opublikowany: true
+tresc_en: >
+  <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id}
+  zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko
+  instrukcjami dla redaktora. -->
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  A guide to classes at the Mathematical Institute: how and when to register for courses in USOSweb, which form to submit in special situations, and where to find the timetable, exam dates and lecturers' office hours. Specialisation declarations and the choice of a thesis supervisor (forms C1–C3 and E) are described on the programme page: [Mathematics — deadlines and forms](/studia/matematyka#terminy).
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  A guide to classes at the Mathematical Institute: how and when to register for
+  courses in USOSweb, which form to submit in special situations, and where to
+  find the timetable, exam dates and lecturers' office hours. Specialisation
+  declarations and the choice of a thesis supervisor (forms C1–C3 and E) are
+  described on the programme page: [Mathematics — deadlines and
+  forms](/studia/matematyka#terminy).
+
 
   ## Upcoming deadlines {#najbliższe-terminy}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   Winter semester 2026/27:
 
-  | Date | What |
-  | --- | --- |
-  | by 10 November 2026 (Tuesday) | withdrawal from an e-learning course run with Hasselt University — Form H2 (see [E-learning](#e-learning)) |
-  | by 30 November 2026 | one-time withdrawal from a course after registration has closed — [Form A1 or A2](#formularze) |
-  | 6–16 February 2027 | exam session — [exam schedule (PDF)](/pliki/studia/zajecia/sesja2027luty.pdf) |
-  | 17–23 February 2027 | resit session — [resit schedule (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf) |
 
-  The full calendar of the year is on the [Academic year](/studia/rok-akademicki) page.
+  | Date | What |
+
+  | --- | --- |
+
+  | by 10 November 2026 (Tuesday) | withdrawal from an e-learning course run
+  with Hasselt University — Form H2 (see [E-learning](#e-learning)) |
+
+  | by 30 November 2026 | one-time withdrawal from a course after registration
+  has closed — [Form A1 or A2](#formularze) |
+
+  | 6–16 February 2027 | exam session — [exam schedule
+  (PDF)](/pliki/studia/zajecia/sesja2027luty.pdf) |
+
+  | 17–23 February 2027 | resit session — [resit schedule
+  (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf) |
+
+
+  The full calendar of the year is on the [Academic
+  year](/studia/rok-akademicki) page.
+
 
   ## Timetable and course offer {#plan-zajęć-i-oferta-przedmiotów}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - **Timetable:** [winter semester 2026/27](/studia/plan-zajec#zimowy), [summer semester 2026/27](/studia/plan-zajec#letni). Together with the timetable, the full list of courses offered in the semester (by category, including one-off courses) is published before the semester starts.
-  - **Day colours:** classes held every other week follow the day colours, not the week parity shown in USOS — see [Day colours](/studia/rok-akademicki#kolory-dni).
-  - **Course descriptions:** [course catalogue in USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT) — syllabuses, including prerequisites (the “Założenia” section).
-  - **First-year timetable** and information for new students: [First year](/studia/pierwszy-rok).
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  - **Timetable:** [winter semester 2026/27](/studia/plan-zajec#zimowy), [summer
+  semester 2026/27](/studia/plan-zajec#letni). Together with the timetable, the
+  full list of courses offered in the semester (by category, including one-off
+  courses) is published before the semester starts.
+
+  - **Day colours:** classes held every other week follow the day colours, not
+  the week parity shown in USOS — see [Day
+  colours](/studia/rok-akademicki#kolory-dni).
+
+  - **Course descriptions:** [course catalogue in
+  USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT)
+  — syllabuses, including prerequisites (the “Założenia” section).
+
+  - **First-year timetable** and information for new students: [First
+  year](/studia/pierwszy-rok).
+
 
   ## Office hours {#konsultacje}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  Every member of staff who teaches sets aside time each week to meet students — two hours a week (PhD students: one hour). This is the best place to ask about material you do not understand: go to your lecturer or class teacher (you may also go to any other member of staff) and prepare specific questions beforehand.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  The list of office hours is published for each semester, separately for staff and for PhD students. For each person it gives the day, the hours and the room, plus remarks — for example that office hours can also be held remotely on MS Teams or at another time arranged by e-mail. The list is also posted on the noticeboard next to the Institute office (level 500 of the Institute building).
 
-  > The list of office hours for the winter semester 2026/27 (staff and PhD students) will be posted here once it is published.
+  Every member of staff who teaches sets aside time each week to meet students —
+  two hours a week (PhD students: one hour). This is the best place to ask about
+  material you do not understand: go to your lecturer or class teacher (you may
+  also go to any other member of staff) and prepare specific questions
+  beforehand.
+
+
+  The list of office hours is published for each semester, separately for staff
+  and for PhD students. For each person it gives the day, the hours and the
+  room, plus remarks — for example that office hours can also be held remotely
+  on MS Teams or at another time arranged by e-mail. The list is also posted on
+  the noticeboard next to the Institute office (level 500 of the Institute
+  building).
+
+
+  > The list of office hours for the winter semester 2026/27 (staff and PhD
+  students) will be posted here once it is published.
+
 
   Until then:
 
-  - e-mail addresses and room numbers of staff and PhD students are in the [staff directory](/pracownicy); many entries also link to a personal website, where it is worth checking for office hours;
+
+  - e-mail addresses and room numbers of staff and PhD students are in the
+  [staff directory](/pracownicy); many entries also link to a personal website,
+  where it is worth checking for office hours;
+
   - also check the lecturer's profile in [USOSweb](https://usosweb.uwr.edu.pl/);
+
   - if in doubt, ask the lecturer in class or arrange a meeting by e-mail.
+
 
   ## Course registration {#zapisy-na-zajęcia}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  You register for Mathematical Institute courses yourself in [USOSweb](https://usosweb.uwr.edu.pl/). Exceptions:
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  - **1st-semester** bachelor's students of *mathematics* and *artificial intelligence in data analysis* (SIAD) are enrolled by the Institute's teaching office (1st-semester ISIM students register themselves);
-  - separate registration systems apply to e-learning courses run with Hasselt University (forms H1 and H2), courses of the Institute of Computer Science (its own registration system), foreign language courses (Foreign Language Centre) and physical education (University Centre for Physical Education and Sport) — details below.
 
-  Full rules: [Rules of course registration at the Mathematical Institute (PDF, Polish)](/pliki/studia/zajecia/zasady-rejestracji.pdf).
+  You register for Mathematical Institute courses yourself in
+  [USOSweb](https://usosweb.uwr.edu.pl/). Exceptions:
+
+
+  - **1st-semester** bachelor's students of *mathematics* and *artificial
+  intelligence in data analysis* (SIAD) are enrolled by the Institute's teaching
+  office (1st-semester ISIM students register themselves);
+
+  - separate registration systems apply to e-learning courses run with Hasselt
+  University (forms H1 and H2), courses of the Institute of Computer Science
+  (its own registration system), foreign language courses (Foreign Language
+  Centre) and physical education (University Centre for Physical Education and
+  Sport) — details below.
+
+
+  Full rules: [Rules of course registration at the Mathematical Institute (PDF,
+  Polish)](/pliki/studia/zajecia/zasady-rejestracji.pdf).
+
 
   ### Registration rounds
 
-  Registration opens 2–4 days before the semester starts and works on a first-come, first-served basis. Exact dates of each round: [registration schedule in USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28).
+
+  Registration opens 2–4 days before the semester starts and works on a
+  first-come, first-served basis. Exact dates of each round: [registration
+  schedule in
+  USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28).
+
 
   | Round | When | What you can do |
-  | --- | --- | --- |
-  | 1st (with queues) | 1–2 days, ends before classes start | join a queue for a group; when the round ends, the system enrols people from the front of the queue until the limit is reached and rejects the remaining requests |
-  | 2nd (no queues) | first two weeks of the semester | register directly in groups with free places and withdraw freely |
-  | 3rd (no queues) | 1–2 days | only register for free places — withdrawal is no longer possible |
 
-  > **Note:** if your request for one form of classes is rejected, your request for the whole course is rejected — e.g. no place in a lab group also means rejection from the tutorial group. Once the 2nd round has closed, you can no longer withdraw from a course except in the cases listed under [Forms](#formularze).
+  | --- | --- | --- |
+
+  | 1st (with queues) | 1–2 days, ends before classes start | join a queue for a
+  group; when the round ends, the system enrols people from the front of the
+  queue until the limit is reached and rejects the remaining requests |
+
+  | 2nd (no queues) | first two weeks of the semester | register directly in
+  groups with free places and withdraw freely |
+
+  | 3rd (no queues) | 1–2 days | only register for free places — withdrawal is
+  no longer possible |
+
+
+  > **Note:** if your request for one form of classes is rejected, your request
+  for the whole course is rejected — e.g. no place in a lab group also means
+  rejection from the tutorial group. Once the 2nd round has closed, you can no
+  longer withdraw from a course except in the cases listed under
+  [Forms](#formularze).
+
 
   ### Group limits
 
-  Every group has a limit of places, set by the room size, the form of classes and an even split of students between groups. If a course is in high demand, the limit may be raised or an extra group created, where possible. In exceptional situations you may submit a request, with detailed reasons, to join a group above its limit — [Form B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) (available from the start of the 2nd round).
+
+  Every group has a limit of places, set by the room size, the form of classes
+  and an even split of students between groups. If a course is in high demand,
+  the limit may be raised or an extra group created, where possible. In
+  exceptional situations you may submit a request, with detailed reasons, to
+  join a group above its limit — [Form
+  B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) (available from the start of
+  the 2nd round).
+
 
   ### Changes appear in USOSweb the next day
 
-  USOS (used by the Faculty Office and the teaching office) and USOSweb (for students) have separate databases, synchronised once a day, around midnight. Therefore:
 
-  - changes made by the teaching office (new limits, an extra group, a new class time, adding a student manually) appear in USOSweb only the next day;
-  - the teaching office sees up-to-date lists of students registered through USOSweb only after the overnight synchronisation.
+  USOS (used by the Faculty Office and the teaching office) and USOSweb (for
+  students) have separate databases, synchronised once a day, around midnight.
+  Therefore:
+
+
+  - changes made by the teaching office (new limits, an extra group, a new class
+  time, adding a student manually) appear in USOSweb only the next day;
+
+  - the teaching office sees up-to-date lists of students registered through
+  USOSweb only after the overnight synchronisation.
+
 
   ### Teacher-training courses
 
-  Teacher-training courses (category N) have a separate registration in USOSweb, open only to students who have declared the *mathematics teaching* specialisation on Form C1 or C3 ([deadlines](/studia/matematyka#terminy)).
+
+  Teacher-training courses (category N) have a separate registration in USOSweb,
+  open only to students who have declared the *mathematics teaching*
+  specialisation on Form C1 or C3 ([deadlines](/studia/matematyka#terminy)).
+
 
   ### Good practice
 
-  - Register only for classes you really intend to attend — not for courses you have already passed or whose prerequisites you do not meet (unless you have permission).
-  - For courses taught at two levels you may be registered for only one level at a time.
-  - If you decide to drop a course, withdraw at once instead of waiting for registration to end — especially for classes with a limited number of places.
+
+  - Register only for classes you really intend to attend — not for courses you
+  have already passed or whose prerequisites you do not meet (unless you have
+  permission).
+
+  - For courses taught at two levels you may be registered for only one level at
+  a time.
+
+  - If you decide to drop a course, withdraw at once instead of waiting for
+  registration to end — especially for classes with a limited number of places.
+
 
   ## Prerequisites {#wymagania-wstępne}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  A course's prerequisites are listed in USOS, in the “Założenia” section of the syllabus. Note that:
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  - a requirement to have completed the standard version of a course is also met by its extended version;
-  - a requirement to have completed *Podstawy statystyki praktycznej* is also met by *Statystyka* or *Podstawy statystyki*.
 
-  If you do not meet the prerequisites, in exceptional cases you can still take the course:
+  A course's prerequisites are listed in USOS, in the “Założenia” section of the
+  syllabus. Note that:
 
-  - **bachelor's students** — with the consent of the Deputy Director for Teaching: before the semester starts (in the winter semester by 1 October) submit [Form B1](https://forms.cloud.microsoft/e/RTghLnJNC5) and, after a positive decision, register yourself;
-  - **master's students** — with the lecturer's consent: once you have it, register yourself, without submitting a request.
 
-  Graduates of other universities who are unsure whether they meet the prerequisites should consult the lecturer, who takes the final decision.
+  - a requirement to have completed the standard version of a course is also met
+  by its extended version;
+
+  - a requirement to have completed *Podstawy statystyki praktycznej* is also
+  met by *Statystyka* or *Podstawy statystyki*.
+
+
+  If you do not meet the prerequisites, in exceptional cases you can still take
+  the course:
+
+
+  - **bachelor's students** — with the consent of the Deputy Director for
+  Teaching: before the semester starts (in the winter semester by 1 October)
+  submit [Form B1](https://forms.cloud.microsoft/e/RTghLnJNC5) and, after a
+  positive decision, register yourself;
+
+  - **master's students** — with the lecturer's consent: once you have it,
+  register yourself, without submitting a request.
+
+
+  Graduates of other universities who are unsure whether they meet the
+  prerequisites should consult the lecturer, who takes the final decision.
+
 
   ## Standard and extended versions {#wersja-standardowa-i-rozszerzona}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  The key compulsory courses of the first semesters are taught at two levels: a **standard** and an **extended version** (marked with the letter R or a Roman numeral, e.g. *Algebra liniowa 1R* (Linear algebra 1R), *Analiza matematyczna I* (Advanced calculus I)). Both cover a comparable range of material, but the extended version treats it in more depth — with complete proofs of most theorems and more emphasis on harder problems.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  - **1st semester (mathematics):** students are assigned to a version on the basis of their secondary-school final exam results and the qualification test, also taking into account the preferences given during the test.
-  - **From the 2nd semester:** you choose the version yourself, separately for each course. Choosing the extended version of a course in the *Analiza matematyczna* (Advanced calculus) or *Algebra liniowa* (Linear algebra) sequence after completing the standard version of the previous course requires consulting the lecturer of the extended version first.
-  - Choosing the standard version of the compulsory courses of semesters 1–3 does not close any path, but the standard version of some later courses may limit your choice of specialisation. Recommendations of the specialisation coordinators: Table 7 in the [Guide to the bachelor's curriculum (PDF, Polish)](/pliki/studia/przewodnik-mt-lic.pdf) (curriculum from 2026/27).
+
+  The key compulsory courses of the first semesters are taught at two levels: a
+  **standard** and an **extended version** (marked with the letter R or a Roman
+  numeral, e.g. *Algebra liniowa 1R* (Linear algebra 1R), *Analiza matematyczna
+  I* (Advanced calculus I)). Both cover a comparable range of material, but the
+  extended version treats it in more depth — with complete proofs of most
+  theorems and more emphasis on harder problems.
+
+
+  - **1st semester (mathematics):** students are assigned to a version on the
+  basis of their secondary-school final exam results and the qualification test,
+  also taking into account the preferences given during the test.
+
+  - **From the 2nd semester:** you choose the version yourself, separately for
+  each course. Choosing the extended version of a course in the *Analiza
+  matematyczna* (Advanced calculus) or *Algebra liniowa* (Linear algebra)
+  sequence after completing the standard version of the previous course requires
+  consulting the lecturer of the extended version first.
+
+  - Choosing the standard version of the compulsory courses of semesters 1–3
+  does not close any path, but the standard version of some later courses may
+  limit your choice of specialisation. Recommendations of the specialisation
+  coordinators: Table 7 in the [Guide to the bachelor's curriculum (PDF,
+  Polish)](/pliki/studia/przewodnik-mt-lic.pdf) (curriculum from 2026/27).
+
   - You cannot receive ECTS credits for both versions of the same course.
+
 
   ### Switching from the extended to the standard version
 
-  A student of *mathematics* or ISIM may switch from the extended to the standard version of a compulsory course even after registration has closed: submit [Form B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) within the period agreed by the lecturers of both versions and announced by the end of the second week of classes. This switch does not use up the one-time right to withdraw from a course (A1/A2).
+
+  A student of *mathematics* or ISIM may switch from the extended to the
+  standard version of a compulsory course even after registration has closed:
+  submit [Form B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) within the period
+  agreed by the lecturers of both versions and announced by the end of the
+  second week of classes. This switch does not use up the one-time right to
+  withdraw from a course (A1/A2).
+
 
   ## Forms {#formularze}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   | Form | Purpose | Deadline |
-  | --- | --- | --- |
-  | [A1](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u) | withdrawal from a course after registration has closed — bachelor's | by 30 November / 30 April |
-  | [A2](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNUhCV0NVSUtSUTROQU9VT0ZLQUlRVDhZMC4u) | withdrawal from a course after registration has closed — master's | by 30 November / 30 April |
-  | [B1](https://forms.cloud.microsoft/e/RTghLnJNC5) | enrolment without meeting the prerequisites — bachelor's | before the semester (winter: by 1 October) |
-  | [B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) | enrolment above the group limit | from the start of the 2nd round |
-  | [B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) | switching from the extended to the standard version | within the period announced by the lecturer by the end of the 2nd week of classes |
-  | [H1](https://forms.cloud.microsoft/e/fsh598KCeu) | registration for an e-learning course run with Hasselt University | 2–3 days after the semester starts (winter 2026/27: by 5 October) |
-  | H2 | withdrawal from an e-learning course | about a month after classes start (winter 2026/27: by 10 November) |
 
-  The link to Form H2 is not currently available here — if you need it, write to the teaching office (see [Contact](#kontakt)). Specialisation declarations (C1–C3) and the choice of a master's thesis supervisor (E): [Mathematics — deadlines and forms](/studia/matematyka#terminy).
+  | --- | --- | --- |
+
+  |
+  [A1](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u)
+  | withdrawal from a course after registration has closed — bachelor's | by 30
+  November / 30 April |
+
+  |
+  [A2](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNUhCV0NVSUtSUTROQU9VT0ZLQUlRVDhZMC4u)
+  | withdrawal from a course after registration has closed — master's | by 30
+  November / 30 April |
+
+  | [B1](https://forms.cloud.microsoft/e/RTghLnJNC5) | enrolment without meeting
+  the prerequisites — bachelor's | before the semester (winter: by 1 October) |
+
+  | [B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) | enrolment above the group
+  limit | from the start of the 2nd round |
+
+  | [B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) | switching from the
+  extended to the standard version | within the period announced by the lecturer
+  by the end of the 2nd week of classes |
+
+  | [H1](https://forms.cloud.microsoft/e/fsh598KCeu) | registration for an
+  e-learning course run with Hasselt University | 2–3 days after the semester
+  starts (winter 2026/27: by 5 October) |
+
+  | H2 | withdrawal from an e-learning course | about a month after classes
+  start (winter 2026/27: by 10 November) |
+
+
+  The link to Form H2 is not currently available here — if you need it, write to
+  the teaching office (see [Contact](#kontakt)). Specialisation declarations
+  (C1–C3) and the choice of a master's thesis supervisor (E): [Mathematics —
+  deadlines and forms](/studia/matematyka#terminy).
+
 
   ### Withdrawing after registration has closed
 
-  Once the 2nd round has closed, you can withdraw from a course only in three situations:
+
+  Once the 2nd round has closed, you can withdraw from a course only in three
+  situations:
+
 
   1. switching from the extended to the standard version — Form B3 (see above);
-  2. withdrawal from an e-learning course run with Hasselt University — Form H2 (see [E-learning](#e-learning));
-  3. **one-time withdrawal from a course** — once per degree (once in the bachelor's and once in the master's programme), by **30 November** (winter semester) or **30 April** (summer semester): Form A1 (bachelor's) or A2 (master's). For courses with a team project (e.g. *Zespołowy projekt specjalnościowy*, in English Specialisation team project) the lecturer's consent is also required. This right is independent of the corresponding right at the Institute of Computer Science.
+
+  2. withdrawal from an e-learning course run with Hasselt University — Form H2
+  (see [E-learning](#e-learning));
+
+  3. **one-time withdrawal from a course** — once per degree (once in the
+  bachelor's and once in the master's programme), by **30 November** (winter
+  semester) or **30 April** (summer semester): Form A1 (bachelor's) or A2
+  (master's). For courses with a team project (e.g. *Zespołowy projekt
+  specjalnościowy*, in English Specialisation team project) the lecturer's
+  consent is also required. This right is independent of the corresponding right
+  at the Institute of Computer Science.
+
 
   ## Repeating a course {#powtarzanie-przedmiotu}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - A student who has failed a compulsory course must register for it again at the first opportunity; repeating a course is subject to a fee.
-  - Tutorials or labs you have already passed remain valid: if you failed only the exam, after registering again you attend only the lecture and take the exam. Because USOS requires registration for all forms of classes, register for **group no. 99** in that case. For courses with both tutorials and labs, this rule applies to each of them separately.
-  - The rule does not apply to a new course of study (e.g. after re-admission or in the master's programme). If you are unsure whether a credit is still valid, contact the [Faculty Office](/studia/sprawy-studenckie).
-  - For a course taught at two levels, you may choose the version of the course you repeat (the standard version is recommended).
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  - A student who has failed a compulsory course must register for it again at
+  the first opportunity; repeating a course is subject to a fee.
+
+  - Tutorials or labs you have already passed remain valid: if you failed only
+  the exam, after registering again you attend only the lecture and take the
+  exam. Because USOS requires registration for all forms of classes, register
+  for **group no. 99** in that case. For courses with both tutorials and labs,
+  this rule applies to each of them separately.
+
+  - The rule does not apply to a new course of study (e.g. after re-admission or
+  in the master's programme). If you are unsure whether a credit is still valid,
+  contact the [Faculty Office](/studia/sprawy-studenckie).
+
+  - For a course taught at two levels, you may choose the version of the course
+  you repeat (the standard version is recommended).
+
 
   ## Exam session {#sesja-egzaminacyjna}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  In the academic year 2026/27 the winter exam session runs from 6 to 16 February 2027 and the resit session from 17 to 23 February 2027; in the summer semester — from 18 June to 1 July 2027 and from 1 to 9 September 2027 ([Academic year](/studia/rok-akademicki)).
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  In the academic year 2026/27 the winter exam session runs from 6 to 16
+  February 2027 and the resit session from 17 to 23 February 2027; in the summer
+  semester — from 18 June to 1 July 2027 and from 1 to 9 September 2027
+  ([Academic year](/studia/rok-akademicki)).
+
 
   ### Exam dates for lectures
 
-  Exam dates for lectures for students in semesters 1–3 of the bachelor's programmes in mathematics, SIAD and ISIM are announced in the first half of October:
 
-  - [main session schedule, February 2027 (PDF)](/pliki/studia/zajecia/sesja2027luty.pdf)
-  - [resit session schedule, February 2027 (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf)
+  Exam dates for lectures for students in semesters 1–3 of the bachelor's
+  programmes in mathematics, SIAD and ISIM are announced in the first half of
+  October:
 
-  Exam dates for lectures not included in these schedules are announced by the lecturer. The schedules also give the dates of the written bachelor's and master's exams — more on [Exams and diploma](/studia/egzaminy-i-dyplom).
+
+  - [main session schedule, February 2027
+  (PDF)](/pliki/studia/zajecia/sesja2027luty.pdf)
+
+  - [resit session schedule, February 2027
+  (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf)
+
+
+  Exam dates for lectures not included in these schedules are announced by the
+  lecturer. The schedules also give the dates of the written bachelor's and
+  master's exams — more on [Exams and diploma](/studia/egzaminy-i-dyplom).
+
 
   ### Key rules (Study Regulations)
 
-  - Within 14 days of the start of classes the teacher announces the form of assessment and the requirements (§ 20).
-  - Only students who have passed the other forms of classes (tutorials, labs) are admitted to the exam. Classes that do not end with an exam are credited before the session starts (§ 31).
-  - You have the right to two attempts: the main one in the exam session and a resit in the resit session. If you pass at the first attempt, you cannot take the resit. An earlier exam date is possible on terms set by the examiner (§ 34).
-  - If your absence from an exam is excused, the examiner sets a new date; with the Dean's consent exams may be held up to 10 days after the end of the session (§ 34).
-  - The curriculum may include at most 8 exams per academic year and at most 5 per session (§ 30).
-  - Check your grades in USOSweb and report a wrong or missing grade to the teacher within 3 working days. Appeals and other procedures: [Student affairs](/studia/sprawy-studenckie).
+
+  - Within 14 days of the start of classes the teacher announces the form of
+  assessment and the requirements (§ 20).
+
+  - Only students who have passed the other forms of classes (tutorials, labs)
+  are admitted to the exam. Classes that do not end with an exam are credited
+  before the session starts (§ 31).
+
+  - You have the right to two attempts: the main one in the exam session and a
+  resit in the resit session. If you pass at the first attempt, you cannot take
+  the resit. An earlier exam date is possible on terms set by the examiner (§
+  34).
+
+  - If your absence from an exam is excused, the examiner sets a new date; with
+  the Dean's consent exams may be held up to 10 days after the end of the
+  session (§ 34).
+
+  - The curriculum may include at most 8 exams per academic year and at most 5
+  per session (§ 30).
+
+  - Check your grades in USOSweb and report a wrong or missing grade to the
+  teacher within 3 working days. Appeals and other procedures: [Student
+  affairs](/studia/sprawy-studenckie).
+
 
   ## E-learning {#e-learning}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   ### Courses run with Hasselt University
 
-  E-learning courses for master's students, organised together with Hasselt University (Belgium):
+
+  E-learning courses for master's students, organised together with Hasselt
+  University (Belgium):
+
 
   | Course | Semester | Prerequisites |
+
   | --- | --- | --- |
-  | *Computer Intensive Methods* (the easiest of these courses) | winter | basic statistics (*Podstawy statystyki praktycznej*, *Statystyka* or *Podstawy statystyki*) |
-  | *Introduction to Bayesian Inference* | summer | *Statystyka* and *Modele liniowe* |
+
+  | *Computer Intensive Methods* (the easiest of these courses) | winter | basic
+  statistics (*Podstawy statystyki praktycznej*, *Statystyka* or *Podstawy
+  statystyki*) |
+
+  | *Introduction to Bayesian Inference* | summer | *Statystyka* and *Modele
+  liniowe* |
+
   | *Bayesian Data Analysis* | winter | *Introduction to Bayesian Inference* |
-  | *Semiparametric Regression* | winter | *Modele liniowe* and *Statystyka* or *Wnioskowanie statystyczne* (recommended: *Zaawansowane modele liniowe*) |
 
-  The first three courses are taught by Hasselt University, *Semiparametric Regression* by the University of Wrocław.
+  | *Semiparametric Regression* | winter | *Modele liniowe* and *Statystyka* or
+  *Wnioskowanie statystyczne* (recommended: *Zaawansowane modele liniowe*) |
 
-  1. **Registration** takes place outside USOSweb and the window is very short — 2–3 days from the start of the semester (winter 2026/27: until Monday 5 October). Submit [Form H1](https://forms.cloud.microsoft/e/fsh598KCeu) and, for courses taught by Hasselt University, also register in the Hasselt University system as an “interuniversity guest” (programme 50-AGASTSTAb, 2026–2027); you will need to upload your passport and degree certificate. Step-by-step guide: [Registering at Hasselt University (PDF)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). In case of problems with registration at Hasselt, contact [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
-  2. **Platforms:** access to Blackboard (Hasselt courses) is granted within a few days of registration; *Semiparametric Regression* runs on Moodle — [SKOS](https://skos.ii.uni.wroc.pl/) (log in with your USOSweb credentials).
-  3. **Withdrawal** is possible during roughly the first month (winter 2026/27: until Tuesday 10 November): withdraw in the Hasselt University system (Hasselt courses) and submit Form H2. This does not use up the one-time right to withdraw from a course (A1/A2).
 
-  Every course includes online Q&A (Questions & Answers) sessions, and attendance is compulsory. Q&A sessions in the winter semester 2026/27:
+  The first three courses are taught by Hasselt University, *Semiparametric
+  Regression* by the University of Wrocław.
 
-  - *Computer Intensive Methods*: Thu 22 Oct (18:00–19:00), Thu 19 Nov (18:00–19:00), Thu 26 Nov (19:00–20:00), Thu 17 Dec (19:30–21:00)
-  - *Bayesian Data Analysis*: Mon 19 Oct (20:00–21:30), Fri 20 Nov (19:00–20:00), Tue 1 Dec (20:00–21:30), Mon 21 Dec (20:00–21:30)
+
+  1. **Registration** takes place outside USOSweb and the window is very short —
+  2–3 days from the start of the semester (winter 2026/27: until Monday 5
+  October). Submit [Form H1](https://forms.cloud.microsoft/e/fsh598KCeu) and,
+  for courses taught by Hasselt University, also register in the Hasselt
+  University system as an “interuniversity guest” (programme 50-AGASTSTAb,
+  2026–2027); you will need to upload your passport and degree certificate.
+  Step-by-step guide: [Registering at Hasselt University
+  (PDF)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). In case
+  of problems with registration at Hasselt, contact
+  [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
+
+  2. **Platforms:** access to Blackboard (Hasselt courses) is granted within a
+  few days of registration; *Semiparametric Regression* runs on Moodle —
+  [SKOS](https://skos.ii.uni.wroc.pl/) (log in with your USOSweb credentials).
+
+  3. **Withdrawal** is possible during roughly the first month (winter 2026/27:
+  until Tuesday 10 November): withdraw in the Hasselt University system (Hasselt
+  courses) and submit Form H2. This does not use up the one-time right to
+  withdraw from a course (A1/A2).
+
+
+  Every course includes online Q&A (Questions & Answers) sessions, and
+  attendance is compulsory. Q&A sessions in the winter semester 2026/27:
+
+
+  - *Computer Intensive Methods*: Thu 22 Oct (18:00–19:00), Thu 19 Nov
+  (18:00–19:00), Thu 26 Nov (19:00–20:00), Thu 17 Dec (19:30–21:00)
+
+  - *Bayesian Data Analysis*: Mon 19 Oct (20:00–21:30), Fri 20 Nov
+  (19:00–20:00), Tue 1 Dec (20:00–21:30), Mon 21 Dec (20:00–21:30)
+
 
   Details: [E-learning courses (PDF)](/pliki/studia/zajecia/e-learnings.pdf).
 
+
   ### SKOS platform
 
-  Pages of selected Mathematical Institute courses are on the Moodle platform [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
+
+  Pages of selected Mathematical Institute courses are on the Moodle platform
+  [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
+
 
   ## Other institutes and faculties {#inne-instytuty-i-wydziały}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   ### Institute of Computer Science
 
-  Mathematics students may register for courses of the Institute of Computer Science if places are available — check the [Institute of Computer Science registration system](https://zapisy.ii.uni.wroc.pl/courses/). You need an account in that system: write to [zapisy@cs.uni.wroc.pl](mailto:zapisy@cs.uni.wroc.pl) with a copy to the Deputy Director for Teaching of the Institute of Computer Science ([filip.chudy@cs.uni.wroc.pl](mailto:filip.chudy@cs.uni.wroc.pl)), giving your full name, student ID number, programme and semester of study.
 
-  Whether a course of the Institute of Computer Science counts towards the mathematical electives (category L or M) is decided by the Dean.
+  Mathematics students may register for courses of the Institute of Computer
+  Science if places are available — check the [Institute of Computer Science
+  registration system](https://zapisy.ii.uni.wroc.pl/courses/). You need an
+  account in that system: write to
+  [zapisy@cs.uni.wroc.pl](mailto:zapisy@cs.uni.wroc.pl) with a copy to the
+  Deputy Director for Teaching of the Institute of Computer Science
+  ([filip.chudy@cs.uni.wroc.pl](mailto:filip.chudy@cs.uni.wroc.pl)), giving your
+  full name, student ID number, programme and semester of study.
+
+
+  Whether a course of the Institute of Computer Science counts towards the
+  mathematical electives (category L or M) is decided by the Dean.
+
 
   ### Other faculties
 
-  You may take a course taught at another faculty of the University and count it towards your studies with the consent of the Dean of the Faculty of Mathematics and Computer Science and of the dean of the faculty offering the course (contact that faculty's office). This applies in particular to the humanities or social sciences elective and, in the master's programme, to courses in the foundations of the natural or exact sciences. The Dean decides how the course is included in your study plan; courses counted as extracurricular are not included in the settlement of your studies but are recorded in the diploma supplement (§ 28 of the Study Regulations). Request forms: [Request forms (Faculty, Polish)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/).
+
+  You may take a course taught at another faculty of the University and count it
+  towards your studies with the consent of the Dean of the Faculty of
+  Mathematics and Computer Science and of the dean of the faculty offering the
+  course (contact that faculty's office). This applies in particular to the
+  humanities or social sciences elective and, in the master's programme, to
+  courses in the foundations of the natural or exact sciences. The Dean decides
+  how the course is included in your study plan; courses counted as
+  extracurricular are not included in the settlement of your studies but are
+  recorded in the diploma supplement (§ 28 of the Study Regulations). Request
+  forms: [Request forms (Faculty,
+  Polish)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/).
+
 
   ## Language courses and PE {#lektoraty-i-wf}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   ### Foreign language courses
 
-  Language courses are taught by the [Foreign Language Centre](https://spnjo.uwr.edu.pl/) (SPNJO), which also runs the registration. For the curriculum from 2026/27:
 
-  - **Bachelor's:** the language course starts in the 3rd semester and ends with an exam at level B2 II. Before the 3rd semester you must take the qualification test at the time and place announced by SPNJO — the test determines the level you start at.
-  - **Choice of language:** all specialisations except *mathematics teaching* require English; *mathematics teaching* — English or German; the general path (no specialisation) — any language offered by SPNJO. You cannot change the chosen language during the course.
-  - **Exemptions:** the language certificates that qualify for an exemption are listed in the annex to the regulations on language courses; report the exemption to SPNJO before the qualification test.
-  - **Master's:** the curriculum includes a language course (60 hours, ending with an exam, 4 ECTS) — the semester is given in the [Guide to the master's curriculum (PDF, Polish)](/pliki/studia/przewodnik-mt-mgr.pdf).
+  Language courses are taught by the [Foreign Language
+  Centre](https://spnjo.uwr.edu.pl/) (SPNJO), which also runs the registration.
+  For the curriculum from 2026/27:
 
-  Rules: [language courses — new curriculum (Rector's order no. 138/2026, Polish)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437), [language courses — previous curriculum (Rector's order no. 42/2020, Polish)](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf).
+
+  - **Bachelor's:** the language course starts in the 3rd semester and ends with
+  an exam at level B2 II. Before the 3rd semester you must take the
+  qualification test at the time and place announced by SPNJO — the test
+  determines the level you start at.
+
+  - **Choice of language:** all specialisations except *mathematics teaching*
+  require English; *mathematics teaching* — English or German; the general path
+  (no specialisation) — any language offered by SPNJO. You cannot change the
+  chosen language during the course.
+
+  - **Exemptions:** the language certificates that qualify for an exemption are
+  listed in the annex to the regulations on language courses; report the
+  exemption to SPNJO before the qualification test.
+
+  - **Master's:** the curriculum includes a language course (60 hours, ending
+  with an exam, 4 ECTS) — the semester is given in the [Guide to the master's
+  curriculum (PDF, Polish)](/pliki/studia/przewodnik-mt-mgr.pdf).
+
+
+  Rules: [language courses — new curriculum (Rector's order no. 138/2026,
+  Polish)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437),
+  [language courses — previous curriculum (Rector's order no. 42/2020,
+  Polish)](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf).
+
 
   ### Physical education
 
-  - The bachelor's programme includes **two semesters** of compulsory physical education, which you may take in any semesters. Students starting their studies do not register for PE in the 1st semester.
-  - Classes and registration are run by the University Centre for Physical Education and Sport (UCWFS). Registration is electronic, in USOS (token-based registration); its schedule is published in USOS a week before registration. It is followed by a correction period, when you can change the type of classes if places are available.
-  - The grade depends on attendance: four absences not made up mean failing the classes. You must make up an absence within three weeks of returning to classes (no more than 4 make-ups per semester).
-  - A medical exemption from physical activity does not exempt you from PE — you then take theory classes or the online health and sports education course.
-  - Some classes are partly paid; the fee is due within 14 days of the end of the correction period, and if you do not withdraw during the correction period you are charged even if you do not attend.
-  - Rules: [regulations on PE classes and assessment (Rector's order no. 148/2026, Polish)](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867).
+
+  - The bachelor's programme includes **two semesters** of compulsory physical
+  education, which you may take in any semesters. Students starting their
+  studies do not register for PE in the 1st semester.
+
+  - Classes and registration are run by the University Centre for Physical
+  Education and Sport (UCWFS). Registration is electronic, in USOS (token-based
+  registration); its schedule is published in USOS a week before registration.
+  It is followed by a correction period, when you can change the type of classes
+  if places are available.
+
+  - The grade depends on attendance: four absences not made up mean failing the
+  classes. You must make up an absence within three weeks of returning to
+  classes (no more than 4 make-ups per semester).
+
+  - A medical exemption from physical activity does not exempt you from PE — you
+  then take theory classes or the online health and sports education course.
+
+  - Some classes are partly paid; the fee is due within 14 days of the end of
+  the correction period, and if you do not withdraw during the correction period
+  you are charged even if you do not attend.
+
+  - Rules: [regulations on PE classes and assessment (Rector's order no.
+  148/2026,
+  Polish)](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867).
+
 
   ## Contact {#kontakt}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   | Matter | Who | Contact |
+
   | --- | --- | --- |
-  | Registration and withdrawals, timetable | Teaching office of the Mathematical Institute — Justyna Jędrzejewska-Idczak | room 315, phone 71 375 7436, [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl) |
-  | Consent to enrol without meeting the prerequisites (B1) | Deputy Director for Teaching — Dr Tomasz Elsner | room 305, [Tomasz.Elsner@math.uni.wroc.pl](mailto:Tomasz.Elsner@math.uni.wroc.pl) |
-  | Validity of credits, passing the semester, requests to the Dean | Faculty Office (WMI) | [Student affairs](/studia/sprawy-studenckie) |
-opublikowany: true
+
+  | Registration and withdrawals, timetable | Teaching office of the
+  Mathematical Institute — Justyna Jędrzejewska-Idczak | room 315, phone 71 375
+  7436,
+  [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)
+  |
+
+  | Consent to enrol without meeting the prerequisites (B1) | Deputy Director
+  for Teaching — Dr Tomasz Elsner | room 305,
+  [Tomasz.Elsner@math.uni.wroc.pl](mailto:Tomasz.Elsner@math.uni.wroc.pl) |
+
+  | Validity of credits, passing the semester, requests to the Dean | Faculty
+  Office (WMI) | [Student affairs](/studia/sprawy-studenckie) |
 format_tresci: jawne
+opis: >-
+  Plan zajęć, konsultacje, zapisy na zajęcia w USOSweb, formularze, wersje
+  przedmiotów, sesja egzaminacyjna, e-learning, lektoraty i WF.
+opis_en: >-
+  Timetable, office hours, course registration in USOSweb, request forms, course
+  levels, the exam session, e-learning, language and PE classes.
+haslo: Zapisy, konsultacje, sesja
+haslo_en: Registration, office hours, exams
+osoby_ze_spisu: []
 ---
 <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
@@ -488,7 +891,7 @@ O zaliczeniu przedmiotu z Instytutu Informatyki do puli przedmiotów matematyczn
 
 ### Inne wydziały
 
-Przedmiot prowadzony na innym wydziale Uniwersytetu możesz zrealizować i zaliczyć do toku studiów za zgodą Dziekana Wydziału Matematyki i Informatyki oraz dziekana wydziału, który prowadzi przedmiot (w tej sprawie kontaktuj się z dziekanatem tamtego wydziału). Dotyczy to zwłaszcza przedmiotu z dziedziny nauk humanistycznych lub społecznych, a na studiach II stopnia także przedmiotów z podstaw nauk ścisłych lub przyrodniczych. Sposób uwzględnienia przedmiotu w planie studiów określa Dziekan; przedmioty zaliczone jako ponadprogramowe nie są wliczane do rozliczenia studiów, ale trafiają do suplementu do dyplomu (§ 28 Regulaminu studiów). Formularze podań: [Formularze podań (WMI)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/).
+Przedmiot prowadzony na innym wydziale Uniwersytetu możesz zrealizować i zaliczyć do toku studiów za zgodą Dziekana Wydziału Matematyki i Informatyki oraz dziekana wydziału, który prowadzi przedmiot (w tej sprawie kontaktuj się z dziekanatem tamtego wydziału). Dotyczy to zwłaszcza przedmiotu z dziedziny nauk humanistycznych lub społecznych, a na studiach II stopnia także przedmiotów z podstaw nauk ścisłych lub przyrodniczych. Sposób uwzględnienia przedmiotu w planie studiów określa Dziekan. Formularze podań: [Formularze podań (WMI)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/).
 
 ## Lektoraty i WF {#lektoraty-i-wf}
 
