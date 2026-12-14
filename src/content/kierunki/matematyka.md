@@ -642,44 +642,6 @@ Szczegóły egzaminów i prac dyplomowych: [Egzaminy i dyplom](/studia/egzaminy-
 
 :::
 
-## Terminy i formularze {#terminy}
-
-<!-- TABELA: Tabela Markdown. Linki można zdefiniować pod tabelą. -->
-
-:::tabela
-
-| Sprawa                                                  | Kogo dotyczy                         | Termin                                        | Formularz       |
-|-|-|-|-|
-| Podanie o wpis bez spełnionych wymogów wstępnych        | studia I stopnia                     | do 1 października                             | [B1][B1]        |
-| Deklaracja specjalności (II stopień)                    | 1. semestr studiów II stopnia        | do 15 października                            | [C3][C3]        |
-| Zgłoszenie promotora i tematyki pracy magisterskiej     | studia II stopnia, rekrutacja letnia | do 31 października                            | [E][E]          |
-| Wypisanie z przedmiotu (raz na studiach danego stopnia) | wszyscy studenci                     | do 30 listopada (zima), do 30 kwietnia (lato) | [A1 / A2][A1A2] |
-| Deklaracja specjalności nauczycielskiej                 | 1. semestr studiów I stopnia         | do 31 grudnia                                 | C1              |
-| Zgłoszenie promotora i tematyki pracy magisterskiej     | studia II stopnia, rekrutacja zimowa | do 31 marca                                   | [E][E]          |
-| Deklaracja specjalności (I stopień)                     | 4. semestr studiów I stopnia         | do 30 czerwca                                 | [C2][C2]        |
-| Wpis ponad limit miejsc w grupie                        | wszyscy studenci                     | od II tury zapisów                            | [B2][B2]        |
-| Zmiana wersji rozszerzonej przedmiotu na standardową    | wszyscy studenci                     | w terminie ogłoszonym przez wykładowcę        | [B3][B3]        |
-
-:::
-
-<!-- ADRESY FORMULARZY: Zmieniaj adresy poniżej. Oznaczenia odpowiadają odwołaniom w tabeli. C1 nie ma linku w oryginale. -->
-
-[B1]: https://forms.cloud.microsoft/e/RTghLnJNC5
-
-[C3]: https://forms.cloud.microsoft/e/LKA4mEgVtN
-
-[E]: https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u
-
-[A1A2]: https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u
-
-[C2]: https://forms.cloud.microsoft/e/SWEQQ1YF5L
-
-[B2]: https://forms.cloud.microsoft/e/YD9MMgg0PD
-
-[B3]: https://forms.cloud.microsoft/e/h0HMFkuYvb
-
-Wszystkie formularze i zasady rejestracji: [Zajęcia i konsultacje](/studia/zajecia).
-
 <!-- ZAKŁADKI: Nagłówki ### w tej sekcji tworzą zakładki. Tekst i listy pod nagłówkiem należą do danej zakładki. Listy odnośników zawierające pliki są wyświetlane jako listy dokumentów z rozpoznanym typem pliku. -->
 
 ## Program studiów {#program}
@@ -735,6 +697,45 @@ Dla osób, które rozpoczęły studia przed rokiem 2022.
 <!-- DOKUMENTY: Każdy punkt zaczyna się linkiem. Strona sama rozpoznaje typ pliku i dodaje ikonę. Jeden dokument na punkt. -->
 
 ::::
+
+## Terminy i formularze {#terminy}
+
+<!-- TABELA: Tabela Markdown. Linki można zdefiniować pod tabelą. -->
+
+:::tabela
+
+| Sprawa                                                  | Kogo dotyczy                         | Termin                                        | Formularz       |
+|-|-|-|-|
+| Podanie o wpis bez spełnionych wymogów wstępnych        | studia I stopnia                     | do 1 października                             | [B1][B1]        |
+| Deklaracja specjalności (II stopień)                    | 1. semestr studiów II stopnia        | do 15 października                            | [C3][C3]        |
+| Zgłoszenie promotora i tematyki pracy magisterskiej     | studia II stopnia, rekrutacja letnia | do 31 października                            | [E][E]          |
+| Wypisanie z przedmiotu (raz na studiach danego stopnia) | wszyscy studenci                     | do 30 listopada (zima), do 30 kwietnia (lato) | [A1 / A2][A1A2] |
+| Deklaracja specjalności nauczycielskiej                 | 1. semestr studiów I stopnia         | do 31 grudnia                                 | C1              |
+| Zgłoszenie promotora i tematyki pracy magisterskiej     | studia II stopnia, rekrutacja zimowa | do 31 marca                                   | [E][E]          |
+| Deklaracja specjalności (I stopień)                     | 4. semestr studiów I stopnia         | do 30 czerwca                                 | [C2][C2]        |
+| Wpis ponad limit miejsc w grupie                        | wszyscy studenci                     | od II tury zapisów                            | [B2][B2]        |
+| Zmiana wersji rozszerzonej przedmiotu na standardową    | wszyscy studenci                     | w terminie ogłoszonym przez wykładowcę        | [B3][B3]        |
+
+:::
+
+<!-- ADRESY FORMULARZY: Zmieniaj adresy poniżej. Oznaczenia odpowiadają odwołaniom w tabeli. C1 nie ma linku w oryginale. -->
+
+[B1]: https://forms.cloud.microsoft/e/RTghLnJNC5
+
+[C3]: https://forms.cloud.microsoft/e/LKA4mEgVtN
+
+[E]: https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u
+
+[A1A2]: https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u
+
+[C2]: https://forms.cloud.microsoft/e/SWEQQ1YF5L
+
+[B2]: https://forms.cloud.microsoft/e/YD9MMgg0PD
+
+[B3]: https://forms.cloud.microsoft/e/h0HMFkuYvb
+
+Wszystkie formularze i zasady rejestracji: [Zajęcia i konsultacje](/studia/zajecia).
+
 
 ## Praktyki pedagogiczne {#praktyki}
 
