@@ -906,11 +906,11 @@ Zasady: [lektoraty — nowy program (zarządzenie Rektora nr 138/2026)](https://
 ### Wychowanie fizyczne
 
 - Na studiach I stopnia obowiązują **dwa semestry** wychowania fizycznego, które można zrealizować w dowolnych semestrach. Studenci rozpoczynający studia nie zapisują się na WF w 1. semestrze.
-- Zajęcia i zapisy prowadzi Uniwersyteckie Centrum Wychowania Fizycznego i Sportu (UCWFS). Zapisy odbywają się elektronicznie w USOS (rejestracja żetonowa); harmonogram jest podawany w USOS tydzień przed zapisami. Potem jest korekta zapisów, w której można zmienić rodzaj zajęć, jeśli są wolne miejsca.
+- Zajęcia i zapisy prowadzi Uniwersyteckie Centrum Wychowania Fizycznego i Sportu (UCWFS). Zapisy odbywają się elektronicznie w USOS (rejestracja żetonowa).
 - Ocena zależy od frekwencji: cztery nieodrobione nieobecności oznaczają niezaliczenie. Nieobecność trzeba odrobić w ciągu trzech tygodni od powrotu na zajęcia (najwyżej 4 odrobienia w semestrze).
 - Zwolnienie lekarskie z zajęć ruchowych nie zwalnia z WF — wybiera się wtedy zajęcia teoretyczne albo kurs online z edukacji sportowo-zdrowotnej.
-- Część zajęć jest częściowo płatna: opłatę wnosi się w ciągu 14 dni od zakończenia korekt, a kto nie wypisze się w terminie korekt, płaci także wtedy, gdy nie uczestniczy w zajęciach.
-- Zasady: [regulamin organizacji zajęć i zaliczeń wychowania fizycznego (zarządzenie Rektora nr 148/2026)](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867).
+
+- Szczegóły znajdziesz w [regulaminie organizacji zajęć i zaliczeń wychowania fizycznego](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867).
 
 ## Kontakt {#kontakt}
 
