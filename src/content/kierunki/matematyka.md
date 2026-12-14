@@ -1,306 +1,561 @@
 ---
 nazwa: Matematyka
 nazwa_en: Mathematics
-tresc_en: |
-  <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
+opublikowany: true
+tresc_en: >
+  <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można
+  zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
+
 
   ## About {#o-kierunku}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  Mathematics at the University of Wrocław combines a solid foundation in pure mathematics with applications — from data analysis and modelling to insurance and teaching. Classes are taught by researchers of the Mathematical Institute, one of the strongest mathematical centres in Poland.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  Studies are full-time and taught in Polish. After the bachelor's degree you can continue with the two-year master's programme.
+
+  Mathematics at the University of Wrocław combines a solid foundation in pure
+  mathematics with applications — from data analysis and modelling to insurance
+  and teaching. Classes are taught by researchers of the Mathematical Institute,
+  one of the strongest mathematical centres in Poland.
+
+
+  Studies are full-time and taught in Polish. After the bachelor's degree you
+  can continue with the two-year master's programme.
+
 
   ## Why join {#dlaczego}
 
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
 
   :::kafelki
 
-  - **A+ category** — Mathematics at the University of Wrocław holds the highest research rating in Poland — you learn from active researchers.
-  - **The Wrocław school of mathematics** — The tradition of Hugo Steinhaus and Edward Marczewski, who built Wrocław mathematics after the war.
-  - **Support from day one** — A preparatory course before the first year, a tutoring room run by senior students and a year coordinator.
-  - **Student clubs and exchanges** — Two student research clubs, summer schools, and Erasmus+, MOST and ISEP exchanges.
+
+  - **A+ category** — Mathematics at the University of Wrocław holds the highest
+  research rating in Poland — you learn from active researchers.
+
+  - **The Wrocław school of mathematics** — The tradition of Hugo Steinhaus and
+  Edward Marczewski, who built Wrocław mathematics after the war.
+
+  - **Support from day one** — A preparatory course before the first year, a
+  tutoring room run by senior students and a year coordinator.
+
+  - **Student clubs and exchanges** — Two student research clubs, summer
+  schools, and Erasmus+, MOST and ISEP exchanges.
+
 
   :::
+
 
   ## How the studies work {#przebieg}
 
+
   ### Bachelor's studies
 
-  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte 3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
+
+  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte
+  3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
+
 
   :::etapy
 
-  1. **Semester 1: Foundations** — Core courses, including mathematical analysis, linear algebra and an introduction to mathematics. The year coordinator and the tutoring room help you settle in.  
-  2. **Semesters 2–4: Compulsory courses and a first choice of specialisation** — Further core courses and the first electives. At the end of the 4th semester you choose a specialisation.  
-  3. **Semesters 5–6: Specialisation courses** — Specialisation courses and a team specialisation project. Studies end with a written bachelor's exam (February, June or September).
+
+  1. **Semester 1: Foundations** — Core courses, including mathematical
+  analysis, linear algebra and an introduction to mathematics. The year
+  coordinator and the tutoring room help you settle in.  
+
+  2. **Semesters 2–4: Compulsory courses and a first choice of specialisation**
+  — Further core courses and the first electives. At the end of the 4th semester
+  you choose a specialisation.  
+
+  3. **Semesters 5–6: Specialisation courses** — Specialisation courses and a
+  team specialisation project. Studies end with a written bachelor's exam
+  (February, June or September).
+
 
   :::
+
 
   ### Master's studies
 
-  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte 3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
+
+  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte
+  3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
+
 
   :::etapy
 
-  1. **Semester 1: Choosing a master's specialisation** — In the master's programme you follow your chosen specialisation from the start.  
+
+  1. **Semester 1: Choosing a master's specialisation** — In the master's
+  programme you follow your chosen specialisation from the start.  
      Deadline: Declare your specialisation by 15 October  
      [Form C3](https://forms.cloud.microsoft/e/LKA4mEgVtN)
-  2. **Semesters 2–3: Seminar and choosing a supervisor** — The master's seminar develops speaking and writing about mathematics. At the end of the 2nd or beginning of the 3rd semester you choose a supervisor and a thesis topic.  
+  2. **Semesters 2–3: Seminar and choosing a supervisor** — The master's seminar
+  develops speaking and writing about mathematics. At the end of the 2nd or
+  beginning of the 3rd semester you choose a supervisor and a thesis topic.  
      Deadline: Report your supervisor by 31 October (summer admission) or 31 March (winter admission)  
      [Form E](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u)
-  3. **Semester 4: Master's thesis and exam** — Master's thesis and exam: a written part covering the specialisation and an oral part with a presentation of the thesis.
+  3. **Semester 4: Master's thesis and exam** — Master's thesis and exam: a
+  written part covering the specialisation and an oral part with a presentation
+  of the thesis.
+
 
   :::
 
+
   Exams and theses in detail: [Exams and diploma](/studia/egzaminy-i-dyplom).
+
 
   ## Specialisations {#specjalnosci}
 
-  <!-- SPECJALNOSCI: Kafelki należą do kierunku. Edytuj teksty, kolejność i linki tutaj. Żadna specjalność nie dopisuje się automatycznie. -->
+
+  <!-- SPECJALNOSCI: Kafelki należą do kierunku. Edytuj teksty, kolejność i
+  linki tutaj. Żadna specjalność nie dopisuje się automatycznie. -->
+
 
   :::specjalnosci
 
-  - **[Data analysis](/studia/matematyka/analiza-danych)** — Mathematical statistics, linear models, machine learning and methods for analysing large data sets, together with programming in R, Python and SQL.  
+
+  - **[Data analysis](/studia/matematyka/analiza-danych)** — Mathematical
+  statistics, linear models, machine learning and methods for analysing large
+  data sets, together with programming in R, Python and SQL.  
     Etykieta: AD  
     For whom: For those who want to combine mathematics with practical data analysis.  
     Careers: For example data analyst (after the first cycle) or Data Scientist (after the second cycle), including in industry and start-ups that rely on data science tools.  
     Coordinator: Prof. Małgorzata Bogdan, Dr Grzegorz Wyłupek  
     Department: [Department of Statistics](/instytut/zaklady/statystyka)
-  - **[Applied mathematics](/studia/matematyka/matematyka-stosowana)** — Modelling deterministic and random phenomena: differential equations, stochastic processes, numerical methods and simulations, combined with data analysis and the natural sciences.  
+  - **[Applied mathematics](/studia/matematyka/matematyka-stosowana)** —
+  Modelling deterministic and random phenomena: differential equations,
+  stochastic processes, numerical methods and simulations, combined with data
+  analysis and the natural sciences.  
     Etykieta: MS  
     For whom: For those who enjoy differential equations and probability, want to combine mathematics with programming and computation, and are interested in applications in the natural sciences.  
     Careers: Work in sectors requiring high competence, critical thinking and non-standard problem solving — e.g. industry and innovative start-ups.  
     Coordinator: Prof. Grzegorz Karch  
     Department: [Department of Differential Equations](/instytut/zaklady/rownania-rozniczkowe)
-  - **[Actuarial and financial mathematics](/studia/matematyka/matematyka-aktuarialno-finansowa)** — Probability and stochastic processes applied to insurance and financial markets: pricing financial instruments, life and non-life insurance mathematics, risk assessment.  
+  - **[Actuarial and financial
+  mathematics](/studia/matematyka/matematyka-aktuarialno-finansowa)** —
+  Probability and stochastic processes applied to insurance and financial
+  markets: pricing financial instruments, life and non-life insurance
+  mathematics, risk assessment.  
     Etykieta: MAF  
     For whom: For those interested in risk, insurance and financial markets.  
     Careers: The financial and insurance sector, e.g. as an actuary or a risk specialist.  
     Coordinator: Dr Marek Arendarczyk  
     Department: [Department of Probability Theory](/instytut/zaklady/teoria-prawdopodobienstwa)
-  - **[Theoretical mathematics](/studia/matematyka/matematyka-teoretyczna)** — Organised, in-depth knowledge of key mathematical theories — from algebra and analysis, through topology and logic, to probability — and fluency in rigorous proofs.  
+  - **[Theoretical mathematics](/studia/matematyka/matematyka-teoretyczna)** —
+  Organised, in-depth knowledge of key mathematical theories — from algebra and
+  analysis, through topology and logic, to probability — and fluency in rigorous
+  proofs.  
     Etykieta: TEOR  
     For whom: For those who want to learn mathematics through theory and proofs and are thinking about advanced study and research.  
     Careers: Preparation for advanced master's studies and research; a natural talent pool for university teaching and research staff.  
     Coordinator: Prof. Jan Dymara
-  - **[Mathematics teaching](/studia/matematyka/matematyka-nauczycielska)** — Mathematics combined with psychological, pedagogical and didactic training and school placements. After the master's degree you are fully qualified to teach mathematics in schools.  
+  - **[Mathematics teaching](/studia/matematyka/matematyka-nauczycielska)** —
+  Mathematics combined with psychological, pedagogical and didactic training and
+  school placements. After the master's degree you are fully qualified to teach
+  mathematics in schools.  
     For whom: For future mathematics teachers.  
     Careers: Teaching mathematics in all types of schools (full qualifications after the master's degree).  
     Coordinator: Dr Elżbieta Kalinowska, Prof. Jacek Świątkowski  
     Department: [Mathematics Education and Outreach Unit](/instytut/zaklady/dydaktyka)
-  - **Mathematics in economics** — Being phased out — available only to students following the previous curriculum.  
+  - **Mathematics in economics** — Being phased out — available only to students
+  following the previous curriculum.  
     Etykieta: phased out
 
   :::
 
+
   ## Deadlines and forms {#terminy}
+
 
   <!-- TABELA: Tabela Markdown. Linki można zdefiniować pod tabelą. -->
 
+
   :::tabela
 
+
   | What | Who | Deadline | Form |
-  | --------------------------------------------------------------- | -------------------------- | --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
-  | Request to enrol without prerequisites | bachelor's | by 1 October | [B1](https://forms.cloud.microsoft/e/RTghLnJNC5) |
-  | Specialisation declaration (master's) | 1st semester, master's | by 15 October | [C3](https://forms.cloud.microsoft/e/LKA4mEgVtN) |
-  | Choice of master's thesis supervisor | master's, summer admission | by 31 October | [E](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u) |
-  | Withdrawal from a course (once per degree) | all students | by 30 November (winter), by 30 April (summer) | [A1 / A2](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u) |
-  | Declaration of the teaching specialisation | 1st semester, bachelor's | by 31 December | C1 |
-  | Choice of master's thesis supervisor | master's, winter admission | by 31 March | [E](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u) |
-  | Specialisation declaration (bachelor's) | 4th semester, bachelor's | by 30 June | [C2](https://forms.cloud.microsoft/e/SWEQQ1YF5L) |
-  | Enrolment above the group limit | all students | from the 2nd registration round | [B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) |
-  | Switching from the extended to the standard version of a course | all students | within the period announced by the lecturer | [B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) |
+
+  | --------------------------------------------------------------- |
+  -------------------------- | --------------------------------------------- |
+  -----------------------------------------------------------------------------------------------------------------------------------------------
+  |
+
+  | Request to enrol without prerequisites | bachelor's | by 1 October |
+  [B1](https://forms.cloud.microsoft/e/RTghLnJNC5) |
+
+  | Specialisation declaration (master's) | 1st semester, master's | by 15
+  October | [C3](https://forms.cloud.microsoft/e/LKA4mEgVtN) |
+
+  | Choice of master's thesis supervisor | master's, summer admission | by 31
+  October |
+  [E](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u)
+  |
+
+  | Withdrawal from a course (once per degree) | all students | by 30 November
+  (winter), by 30 April (summer) | [A1 /
+  A2](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u)
+  |
+
+  | Declaration of the teaching specialisation | 1st semester, bachelor's | by
+  31 December | C1 |
+
+  | Choice of master's thesis supervisor | master's, winter admission | by 31
+  March |
+  [E](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u)
+  |
+
+  | Specialisation declaration (bachelor's) | 4th semester, bachelor's | by 30
+  June | [C2](https://forms.cloud.microsoft/e/SWEQQ1YF5L) |
+
+  | Enrolment above the group limit | all students | from the 2nd registration
+  round | [B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) |
+
+  | Switching from the extended to the standard version of a course | all
+  students | within the period announced by the lecturer |
+  [B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) |
+
 
   :::
+
 
   All forms and registration rules: [Classes and office hours](/studia/zajecia).
 
+
   ## Curriculum {#program}
 
-  <!-- ZAKLADKI: Każdy nagłówek ### rozpoczyna zakładkę. Zmień nazwy lub kolejność według potrzeb. -->
+
+  <!-- ZAKLADKI: Każdy nagłówek ### rozpoczyna zakładkę. Zmień nazwy lub
+  kolejność według potrzeb. -->
+
 
   ::::zakladki
 
+
   ### New curriculum (from 2026/27)
+
 
   For students who started in 2026/27 or later.
 
+
   <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
+
 
   :::pliki
 
-  - [Bachelor's and master's curriculum (Senate resolution, 2026, Polish)](https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf?v=1779865106)
-  - [Guide to the bachelor's curriculum (Polish)](/pliki/studia/przewodnik-mt-lic.pdf)
-  - [Guide to the master's curriculum (Polish)](/pliki/studia/przewodnik-mt-mgr.pdf)
+
+  - [Bachelor's and master's curriculum (Senate resolution, 2026,
+  Polish)](https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf?v=1779865106)
+
+  - [Guide to the bachelor's curriculum
+  (Polish)](/pliki/studia/przewodnik-mt-lic.pdf)
+
+  - [Guide to the master's curriculum
+  (Polish)](/pliki/studia/przewodnik-mt-mgr.pdf)
+
 
   :::
+
 
   ### Previous curriculum (2022–2025/26)
 
+
   For students who started between 2022/23 and 2025/26.
+
 
   <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
 
+
   :::pliki
 
-  - [Curriculum (Senate resolution, 2022, Polish)](https://bip.uni.wroc.pl/download/attachment/33011/uchwala-nr-40_2022-senatu-uwr-z-dnia-2022-04-20-w-sprawie-programu-studiow-dla-kierunku-matematyka-i-i-ii-stopnia.pdf)
+
+  - [Curriculum (Senate resolution, 2022,
+  Polish)](https://bip.uni.wroc.pl/download/attachment/33011/uchwala-nr-40_2022-senatu-uwr-z-dnia-2022-04-20-w-sprawie-programu-studiow-dla-kierunku-matematyka-i-i-ii-stopnia.pdf)
+
   - [Notes on the bachelor's curriculum](/pliki/studia/stary-program-mt-lic.pdf)
-  - [Theoretical mathematics — core electives](/pliki/studia/spec-matematyka-teoretyczna.pdf)
-  - [Mathematics teaching — rules](/pliki/studia/spec-matematyka-nauczycielska.pdf)
-  - [Applied mathematics — science courses](/pliki/studia/spec-matematyka-stosowana.pdf)
+
+  - [Theoretical mathematics — core
+  electives](/pliki/studia/spec-matematyka-teoretyczna.pdf)
+
+  - [Mathematics teaching —
+  rules](/pliki/studia/spec-matematyka-nauczycielska.pdf)
+
+  - [Applied mathematics — science
+  courses](/pliki/studia/spec-matematyka-stosowana.pdf)
+
   - [Notes on the master's curriculum](/pliki/studia/stary-program-mt-mgr.pdf)
-  - [Schedule for phasing out courses](/pliki/studia/zmiany2026.pdf) — Some existing courses are being phased out because of the curriculum change.
+
+  - [Schedule for phasing out courses](/pliki/studia/zmiany2026.pdf) — Some
+  existing courses are being phased out because of the curriculum change.
+
 
   :::
+
 
   ### Archived curricula (before 2022)
 
+
   For students who started before 2022.
+
 
   <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
 
+
   :::pliki
+
 
   - [Archived curricula (Polish)](/studia/archiwalne-programy)
 
+
   :::
+
 
   ::::
 
+
   ## Teaching placements {#praktyki}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  Teaching placements are compulsory for students of the *mathematics teaching* specialisation. Their programme and organisation are set out in the regulations; after the placement the school issues an assessment and a completion form.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  Teaching placements are compulsory for students of the *mathematics teaching*
+  specialisation. Their programme and organisation are set out in the
+  regulations; after the placement the school issues an assessment and a
+  completion form.
+
 
   <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
 
+
   :::pliki
 
-  - [Placement programme and regulations (Polish)](/pliki/studia/regulamin-praktyk-nauczycielskich-2026.pdf)
-  - [Trainee assessment sheet (PDF)](/pliki/studia/arkusz_oceny_kompetencji_2015.pdf)
-  - [Trainee assessment sheet (DOCX)](/pliki/studia/arkusz_oceny_kompetencji_2015.docx)
-  - [Placement completion form (PDF)](/pliki/studia/szkolna_karta_zaliczenia_praktyki_2015.pdf)
-  - [Placement completion form (DOCX)](/pliki/studia/szkolna_karta_zaliczenia_praktyki_2015.docx)
+
+  - [Placement programme and regulations
+  (Polish)](/pliki/studia/regulamin-praktyk-nauczycielskich-2026.pdf)
+
+  - [Trainee assessment sheet
+  (PDF)](/pliki/studia/arkusz_oceny_kompetencji_2015.pdf)
+
+  - [Trainee assessment sheet
+  (DOCX)](/pliki/studia/arkusz_oceny_kompetencji_2015.docx)
+
+  - [Placement completion form
+  (PDF)](/pliki/studia/szkolna_karta_zaliczenia_praktyki_2015.pdf)
+
+  - [Placement completion form
+  (DOCX)](/pliki/studia/szkolna_karta_zaliczenia_praktyki_2015.docx)
+
 
   :::
+
 
   ## After graduation {#po-studiach}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  Mathematics teaches precise thinking and problem solving, so graduates find work in many places: data analysis and IT, banking and insurance, research centres, schools and universities.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  The best master's graduates can continue at the [doctoral school](/studia/szkola-doktorska). Employment and salary data for mathematics graduates of the University of Wrocław are published by the national [Graduate Tracking System (ELA)](https://ela.nauka.gov.pl/).
+
+  Mathematics teaches precise thinking and problem solving, so graduates find
+  work in many places: data analysis and IT, banking and insurance, research
+  centres, schools and universities.
+
+
+  The best master's graduates can continue at the [doctoral
+  school](/studia/szkola-doktorska). Employment and salary data for mathematics
+  graduates of the University of Wrocław are published by the national [Graduate
+  Tracking System (ELA)](https://ela.nauka.gov.pl/).
+
 
   ## FAQ {#pytania}
 
+
   <!-- PYTANIA: Każdy nagłówek ### rozpoczyna pytanie, pod nim odpowiedź. -->
+
 
   :::pytania
 
+
   ### When do I choose my specialisation?
 
-  In the bachelor's programme at the end of the 4th semester (form C2, by 30 June). The teaching specialisation is declared in the 1st semester (form C1, by 31 December). In the master's programme — in the 1st semester (form C3, by 15 October).
+
+  In the bachelor's programme at the end of the 4th semester (form C2, by 30
+  June). The teaching specialisation is declared in the 1st semester (form C1,
+  by 31 December). In the master's programme — in the 1st semester (form C3, by
+  15 October).
+
 
   ### Which curriculum applies to me?
 
-  It depends on when you started: from 2026/27 the new curriculum applies, between 2022/23 and 2025/26 — the 2022 curriculum. Pick the tab with your curriculum in the “Curriculum” section.
+
+  It depends on when you started: from 2026/27 the new curriculum applies,
+  between 2022/23 and 2025/26 — the 2022 curriculum. Pick the tab with your
+  curriculum in the “Curriculum” section.
+
 
   ### Can I withdraw from a course after registration closes?
 
-  Yes, but only once per degree — by 30 November (winter semester) or 30 April (summer), using form A1 (bachelor's) or A2 (master's).
+
+  Yes, but only once per degree — by 30 November (winter semester) or 30 April
+  (summer), using form A1 (bachelor's) or A2 (master's).
+
 
   ### I don't meet a course's prerequisites. What can I do?
 
-  In the bachelor's programme, submit form B1 by 1 October and register only after a positive decision. In the master's programme, the lecturer's consent is enough.
+
+  In the bachelor's programme, submit form B1 by 1 October and register only
+  after a positive decision. In the master's programme, the lecturer's consent
+  is enough.
+
 
   ### Can I take courses at the Institute of Computer Science?
 
-  Yes, if places are available. You need an account in the Institute of Computer Science registration system — see [Classes and office hours](/studia/zajecia).
+
+  Yes, if places are available. You need an account in the Institute of Computer
+  Science registration system — see [Classes and office hours](/studia/zajecia).
+
 
   ### Where can I get help in my first year?
 
-  In the tutoring room (room 202), where senior students help with problems, from the year coordinator and on the [First year](/studia/pierwszy-rok) page.
+
+  In the tutoring room (room 202), where senior students help with problems,
+  from the year coordinator and on the [First year](/studia/pierwszy-rok) page.
+
 
   ### When are the diploma exams held?
 
-  Three times a year: in February, June and September. Rules, scope and dates: [Exams and diploma](/studia/egzaminy-i-dyplom).
+
+  Three times a year: in February, June and September. Rules, scope and dates:
+  [Exams and diploma](/studia/egzaminy-i-dyplom).
+
 
   :::
+
 
   ## Contact {#kontakt}
 
-  <!-- KONTAKTY: Każdy punkt: *rola*, następnie **osoba**, potem e-mail:, tel.:, pokój:. -->
+
+  <!-- KONTAKTY: Każdy punkt: *rola*, następnie **osoba**, potem e-mail:, tel.:,
+  pokój:. -->
+
 
   :::kontakty
 
+
   - *Teaching office*  
+
   **Justyna Jędrzejewska-Idczak**  
-  e-mail: [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)  
+
+  e-mail:
+  [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)  
+
   phone: 71 375 7436  
+
   room: 315
+
   - *Deputy Director for Teaching*  
+
   **Dr Tomasz Elsner**  
-  e-mail: [Tomasz.Elsner@math.uni.wroc.pl](mailto:Tomasz.Elsner@math.uni.wroc.pl)  
+
+  e-mail:
+  [Tomasz.Elsner@math.uni.wroc.pl](mailto:Tomasz.Elsner@math.uni.wroc.pl)  
+
   room: 305
+
   - *First-year coordinator*  
+
   **Dr Jan Kraszewski**  
+
   e-mail: [jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl)
+
   - *Faculty Office*  
+
   **ul. Joliot-Curie 15**  
+
   e-mail: [dziekanat.wmi@uwr.edu.pl](mailto:dziekanat.wmi@uwr.edu.pl)  
+
   phone: 71 375 7890
 
+
   :::
+
 
   ## Regulations {#akty}
 
+
   <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
+
 
   :::pliki
 
+
   - [Diploma procedure](/studia/procedura-dyplomowania)
-  - [Study regulations (Polish)](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf)
-  - [Minimum requirements for passing a semester](https://bip.uni.wroc.pl/download/attachment/37996/uchwala-nr-10-w-sprawie-okreslenia-minimalnych-warunkow-zaliczenia-semestru-na-kierunku-matematyka.pdf)
-  - [Conditions for repeating a semester](https://bip.uni.wroc.pl/download/attachment/37997/uchwala-nr-11-w-sprawie-okreslenia-warunkow-wymaganych-na-powtorny-wpis-na-semestr-na-kierunku-matematyka.pdf)
+
+  - [Study regulations
+  (Polish)](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf)
+
+  - [Minimum requirements for passing a
+  semester](https://bip.uni.wroc.pl/download/attachment/37996/uchwala-nr-10-w-sprawie-okreslenia-minimalnych-warunkow-zaliczenia-semestru-na-kierunku-matematyka.pdf)
+
+  - [Conditions for repeating a
+  semester](https://bip.uni.wroc.pl/download/attachment/37997/uchwala-nr-11-w-sprawie-okreslenia-warunkow-wymaganych-na-powtorny-wpis-na-semestr-na-kierunku-matematyka.pdf)
+
   - [Thesis guidelines](/pliki/studia/46-2017.pdf)
-  - [Foreign language courses (new curriculum)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437)
-  - [Foreign language courses (previous curriculum)](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf)
-  - [Physical education](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867)
-  - [Teacher training](https://bip.uni.wroc.pl/download/attachment/33781/tekst-ujednolicony-13-2021-ksztalcenie-nauczycieli.pdf?v=1653983960)
-  - [Organisation of teaching placements](https://bip.uni.wroc.pl/download/attachment/30835/nr-122-2021-rektora-uwr-z-dnia-4082021-r-w-sprawie-organizacjii-przebiegu-nauczycielskich-praktyk-zawodowych-przewidzianych-w-programach-studiow-w-uwr.pdf?v=1628079503)
+
+  - [Foreign language courses (new
+  curriculum)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437)
+
+  - [Foreign language courses (previous
+  curriculum)](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf)
+
+  - [Physical
+  education](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867)
+
+  - [Teacher
+  training](https://bip.uni.wroc.pl/download/attachment/33781/tekst-ujednolicony-13-2021-ksztalcenie-nauczycieli.pdf?v=1653983960)
+
+  - [Organisation of teaching
+  placements](https://bip.uni.wroc.pl/download/attachment/30835/nr-122-2021-rektora-uwr-z-dnia-4082021-r-w-sprawie-organizacjii-przebiegu-nauczycielskich-praktyk-zawodowych-przewidzianych-w-programach-studiow-w-uwr.pdf?v=1628079503)
+
 
   :::
 format_tresci: jawne
-opublikowany: true
 baner:
   podtytul: Studia I i II stopnia
-  opis: Trzyletnie studia licencjackie i dwuletnie magisterskie w Instytucie
+  podtytul_en: Bachelor's and master's studies
+  opis: >-
+    Trzyletnie studia licencjackie i dwuletnie magisterskie w Instytucie
     Matematycznym Uniwersytetu Wrocławskiego.
+  opis_en: >-
+    A three-year bachelor's and a two-year master's programme at the
+    Mathematical Institute, University of Wrocław.
   haslo: Od teorii do zastosowań
+  haslo_en: From theory to applications
   liczby:
     - wartosc: 3 lata
-      etykieta: studia I stopnia (licencjackie)
       wartosc_en: 3 years
+      etykieta: studia I stopnia (licencjackie)
       etykieta_en: bachelor's studies
+      pozycja: false
     - wartosc: 2 lata
-      etykieta: studia II stopnia (magisterskie)
       wartosc_en: 2 years
+      etykieta: studia II stopnia (magisterskie)
       etykieta_en: master's studies
+      pozycja: false
     - wartosc: "5"
       etykieta: specjalności do wyboru
       etykieta_en: specialisations
+      pozycja: false
     - wartosc: A+
       etykieta: kategoria naukowa dyscypliny
       etykieta_en: research category of the discipline
-  podtytul_en: Bachelor's and master's studies
-  opis_en: A three-year bachelor's and a two-year master's programme at the
-    Mathematical Institute, University of Wrocław.
-  haslo_en: From theory to applications
+      pozycja: false
 ---
 <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
 
@@ -315,19 +570,6 @@ Matematyka na Uniwersytecie Wrocławskim łączy solidne podstawy matematyki teo
 Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuować naukę na dwuletnich studiach magisterskich.
 
 <!-- KAFELKI: Każdy punkt listy zaczyna się od **Tytułu**, po którym jest — i opis. Jeden punkt to jeden kafelek. -->
-
-## Dlaczego warto {#dlaczego}
-
-<!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-:::kafelki
-
-- **Kategoria A+** — Matematyka na Uniwersytecie Wrocławskim ma najwyższą ocenę naukową w kraju — uczysz się u aktywnych badaczy.
-- **Wrocławska szkoła matematyczna** — Tradycja Hugona Steinhausa i Edwarda Marczewskiego, którzy po wojnie tworzyli wrocławską matematykę.
-- **Pomoc na starcie** — Kurs przygotowawczy przed pierwszym rokiem, tutornia ze starszymi studentami i opiekun roku.
-- **Koła naukowe i wyjazdy** — Dwa koła naukowe, szkoły letnie, a także wymiany Erasmus+, MOST i ISEP.
-
-:::
 
 ## Jak wyglądają studia {#przebieg}
 
