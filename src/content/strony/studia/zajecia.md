@@ -891,7 +891,7 @@ O zaliczeniu przedmiotu z Instytutu Informatyki do puli przedmiotów matematyczn
 
 ### Inne wydziały
 
-Przedmiot prowadzony na innym wydziale Uniwersytetu możesz zrealizować i zaliczyć do toku studiów za zgodą Dziekana Wydziału Matematyki i Informatyki oraz dziekana wydziału, który prowadzi przedmiot (w tej sprawie kontaktuj się z dziekanatem tamtego wydziału). Dotyczy to zwłaszcza przedmiotu z dziedziny nauk humanistycznych lub społecznych, a na studiach II stopnia także przedmiotów z podstaw nauk ścisłych lub przyrodniczych. Sposób uwzględnienia przedmiotu w planie studiów określa Dziekan. Formularze podań: [Formularze podań (WMI)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/).
+Przedmiot prowadzony na innym wydziale Uniwersytetu możesz zrealizować i zaliczyć do toku studiów za zgodą Dziekana Wydziału Matematyki i Informatyki oraz dziekana wydziału, który prowadzi przedmiot (w tej sprawie kontaktuj się z dziekanatem tamtego wydziału). Dotyczy to zwłaszcza przedmiotu z dziedziny nauk humanistycznych lub społecznych, a na studiach II stopnia także przedmiotów z podstaw nauk ścisłych lub przyrodniczych. Sposób uwzględnienia przedmiotu w planie studiów określa Dziekan.
 
 ## Lektoraty i WF {#lektoraty-i-wf}
 
