@@ -791,9 +791,9 @@ Student kierunku *matematyka* lub ISIM może przenieść się z rozszerzonej na 
 
 | Formularz | Do czego służy | Termin |
 | --- | --- | --- |
-| [A1](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u) | wypisanie z przedmiotu po zamknięciu zapisów — studia I stopnia | do 30 listopada / 30 kwietnia |
-| [A2](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNUhCV0NVSUtSUTROQU9VT0ZLQUlRVDhZMC4u) | wypisanie z przedmiotu po zamknięciu zapisów — studia II stopnia | do 30 listopada / 30 kwietnia |
-| [B1](https://forms.cloud.microsoft/e/RTghLnJNC5) | wpis na przedmiot bez spełnionych wymagań wstępnych — studia I stopnia | przed semestrem (zima: do 1 października) |
+| [A1](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u) | wypisanie z przedmiotu po zamknięciu zapisów — studia I stopnia | 30 listopada / 30 kwietnia |
+| [A2](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNUhCV0NVSUtSUTROQU9VT0ZLQUlRVDhZMC4u) | wypisanie z przedmiotu po zamknięciu zapisów — studia II stopnia | 30 listopada / 30 kwietnia |
+| [B1](https://forms.cloud.microsoft/e/RTghLnJNC5) | wpis na przedmiot bez spełnionych wymagań wstępnych — studia I stopnia | przed rozpoczęciem semestru (1 października 2026 / 23 lutego 2027) |
 | [B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) | wpis ponad limit miejsc w grupie zajęciowej | od początku II tury zapisów |
 | [B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) | zmiana wersji rozszerzonej przedmiotu na standardową | w terminie ogłoszonym przez wykładowcę do końca 2. tygodnia zajęć |
 | [H1](https://forms.cloud.microsoft/e/fsh598KCeu) | rejestracja na kurs e-learningowy z Hasselt University | 2–3 dni od początku semestru (zima 2026/27: do 5 października) |
