@@ -742,7 +742,7 @@ Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie �
 
 Każda grupa ma limit miejsc wynikający z pojemności sali, formy zajęć i równego podziału studentów między grupy. Przy dużym zainteresowaniu przedmiotem limit może zostać — jeśli to możliwe — zwiększony albo może powstać dodatkowa grupa. W wyjątkowych sytuacjach możesz złożyć szczegółowo uzasadniony wniosek o wpis ponad limit — [Formularz B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) (dostępny od początku II tury).
 
-> **Uwaga:** USOS (dla dziekanatów i sekretariatów dydaktycznych) i USOSweb (dla studentów) mają osobne bazy danych, synchronizowane raz dziennie, koło północy. Wprowadzane przez sekretariat dydaktyczny zmiany limitów, liczby grup, sal lub terminów zajęć zobaczysz dopiero następnego dnia, a sekretariat widzi stan zapisów w momencie ostatniej synchronizacji.
+> **Uwaga:** USOS (dla dziekanatów i sekretariatów dydaktycznych) i USOSweb (dla studentów) mają osobne bazy danych, synchronizowane raz dziennie, koło północy. Wprowadzane przez sekretariat dydaktyczny zmiany limitów, liczby grup, sal lub terminów zajęć zobaczysz dopiero następnego dnia, a sekretariat widzi stan zapisów z ostatniej synchronizacji.
 
 ### Przedmioty kształcenia nauczycielskiego
 
