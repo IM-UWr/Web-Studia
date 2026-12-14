@@ -619,29 +619,24 @@ Szczegóły egzaminów i prac dyplomowych: [Egzaminy i dyplom](/studia/egzaminy-
 
 - **[Analiza danych](/studia/matematyka/analiza-danych)** — Statystyka matematyczna, modele liniowe, uczenie maszynowe i metody analizy dużych zbiorów danych, a do tego programowanie w R, Pythonie i SQL.  
   Etykieta: AD  
-  Dla kogo: Dla osób, które chcą łączyć matematykę z praktyczną analizą danych.  
   Po studiach: Np. analityk danych (po I stopniu) lub Data Scientist (po II stopniu), także w przemyśle i startupach korzystających z narzędzi data science.  
   Opiekun: prof. dr hab. Małgorzata Bogdan, dr Grzegorz Wyłupek  
   Zakład: [Zakład Statystyki](/instytut/zaklady/statystyka)
 - **[Matematyka stosowana](/studia/matematyka/matematyka-stosowana)** — Modelowanie zjawisk deterministycznych i losowych: równania różniczkowe, procesy stochastyczne, metody numeryczne i symulacje, z elementami analizy danych i nauk przyrodniczych.  
   Etykieta: MS  
-  Dla kogo: Dla osób, które lubią równania różniczkowe i rachunek prawdopodobieństwa, chcą łączyć matematykę z programowaniem i obliczeniami oraz interesują się zastosowaniami w naukach przyrodniczych.  
   Po studiach: Praca w sektorach wymagających wysokich kompetencji, krytycznego myślenia i rozwiązywania nietypowych problemów — m.in. w przemyśle i innowacyjnych startupach.  
   Opiekun: prof. dr hab. Grzegorz Karch  
   Zakład: [Zakład Równań Różniczkowych](/instytut/zaklady/rownania-rozniczkowe)
 - **[Matematyka aktuarialno-finansowa](/studia/matematyka/matematyka-aktuarialno-finansowa)** — Rachunek prawdopodobieństwa i procesy stochastyczne w zastosowaniu do ubezpieczeń i rynków finansowych: wycena instrumentów finansowych, matematyka ubezpieczeń życiowych i majątkowych, ocena ryzyka.  
   Etykieta: MAF  
-  Dla kogo: Dla osób zainteresowanych ryzykiem, ubezpieczeniami i rynkami finansowymi.  
   Po studiach: Sektor finansowy i ubezpieczeniowy, np. praca aktuariusza lub specjalisty ds. ryzyka.  
   Opiekun: dr Marek Arendarczyk  
   Zakład: [Zakład Teorii Prawdopodobieństwa](/instytut/zaklady/teoria-prawdopodobienstwa)
 - **[Matematyka teoretyczna](/studia/matematyka/matematyka-teoretyczna)** — Uporządkowana i pogłębiona wiedza z kluczowych teorii matematycznych — od algebry i analizy, przez topologię i logikę, po rachunek prawdopodobieństwa — oraz biegłość w rygorystycznym dowodzeniu twierdzeń.  
   Etykieta: TEOR  
-  Dla kogo: Dla osób, które chcą poznać matematykę od strony teorii i dowodów oraz myślą o zaawansowanych studiach i pracy badawczej.  
   Po studiach: Przygotowanie do zaawansowanych studiów magisterskich i pracy badawczej; naturalne zaplecze kadr naukowych i dydaktycznych uczelni.  
   Opiekun: dr hab. Jan Dymara, prof. UWr
 - **[Matematyka nauczycielska](/studia/matematyka/matematyka-nauczycielska)** — Matematyka połączona z przygotowaniem psychologicznym, pedagogicznym i dydaktycznym oraz praktykami w szkołach. Po studiach II stopnia pełne kwalifikacje do nauczania matematyki w szkołach.  
-  Dla kogo: Dla przyszłych nauczycielek i nauczycieli matematyki.  
   Po studiach: Praca nauczyciela matematyki w szkołach wszystkich typów  
   Opiekun: .
   Zakład: [Pracownia Dydaktyki i Popularyzacji Matematyki](/instytut/zaklady/dydaktyka)
