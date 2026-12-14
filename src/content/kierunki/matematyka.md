@@ -640,9 +640,9 @@ Szczegóły egzaminów i prac dyplomowych: [Egzaminy i dyplom](/studia/egzaminy-
   Dla kogo: Dla osób, które chcą poznać matematykę od strony teorii i dowodów oraz myślą o zaawansowanych studiach i pracy badawczej.  
   Po studiach: Przygotowanie do zaawansowanych studiów magisterskich i pracy badawczej; naturalne zaplecze kadr naukowych i dydaktycznych uczelni.  
   Opiekun: dr hab. Jan Dymara, prof. UWr
-- **[Matematyka nauczycielska](/studia/matematyka/matematyka-nauczycielska)** — Matematyka połączona z przygotowaniem psychologicznym, pedagogicznym i dydaktycznym oraz praktykami w szkołach. Po studiach II stopnia masz pełne kwalifikacje do nauczania matematyki w szkołach.  
+- **[Matematyka nauczycielska](/studia/matematyka/matematyka-nauczycielska)** — Matematyka połączona z przygotowaniem psychologicznym, pedagogicznym i dydaktycznym oraz praktykami w szkołach. Po studiach II stopnia pełne kwalifikacje do nauczania matematyki w szkołach.  
   Dla kogo: Dla przyszłych nauczycielek i nauczycieli matematyki.  
-  Po studiach: Praca nauczyciela matematyki w szkołach wszystkich typów (pełne kwalifikacje po studiach II stopnia).  
+  Po studiach: Praca nauczyciela matematyki w szkołach wszystkich typów  
   Opiekun:   
   Zakład: [Pracownia Dydaktyki i Popularyzacji Matematyki](/instytut/zaklady/dydaktyka)
 - **Matematyka w ekonomii** — Specjalność wygaszana — dostępna wyłącznie dla studentów studiujących według starego programu.  
