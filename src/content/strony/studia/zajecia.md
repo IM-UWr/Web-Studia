@@ -795,7 +795,7 @@ Student kierunku *matematyka* lub ISIM może przenieść się z rozszerzonej na 
 | [A2](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNUhCV0NVSUtSUTROQU9VT0ZLQUlRVDhZMC4u) | wypisanie z przedmiotu po zamknięciu zapisów — studia II stopnia | 30 listopada / 30 kwietnia |
 | [B1](https://forms.cloud.microsoft/e/RTghLnJNC5) | wpis na przedmiot bez spełnionych wymagań wstępnych — studia I stopnia | przed rozpoczęciem semestru, do końca I tury zapisów |
 | [B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) | wpis ponad limit miejsc w grupie zajęciowej | od początku II tury zapisów |
-| [B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) | zmiana wersji rozszerzonej przedmiotu na standardową | w terminie ogłoszonym przez wykładowcę do końca 2. tygodnia zajęć |
+| [B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) | zmiana wersji rozszerzonej przedmiotu na standardową | w terminie ogłoszonym przez wykładowcę |
 | [H1](https://forms.cloud.microsoft/e/fsh598KCeu) | rejestracja na kurs e-learningowy z Hasselt University | 2–3 dni od początku semestru (zima 2026/27: do 5 października) |
 | H2 | wyrejestrowanie z kursu e-learningowego | ok. miesiąca od początku zajęć (zima 2026/27: do 10 listopada) |
 
