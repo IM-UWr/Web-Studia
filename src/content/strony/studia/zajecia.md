@@ -744,6 +744,14 @@ Każda grupa ma limit miejsc wynikający z pojemności sali, formy zajęć i ró
 
 > **Uwaga:** USOS (dla dziekanatów i sekretariatów dydaktycznych) i USOSweb (dla studentów) mają osobne bazy danych, synchronizowane raz dziennie, koło północy. Wprowadzane przez sekretariat dydaktyczny zmiany limitów, liczby grup, sal lub terminów zajęć zobaczysz dopiero następnego dnia, a sekretariat widzi stan zapisów z ostatniej synchronizacji.
 
+### Wypisanie się po zamknięciu zapisów
+
+Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacjach:
+
+1. zmiana wersji rozszerzonej na standardową — Formularz B3 (zob. wyżej);
+2. wyrejestrowanie z kursu e-learningowego z Hasselt University — Formularz H2 (zob. [E-learning](#e-learning));
+3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): Formularz A1 (studia I stopnia) lub A2 (studia II stopnia). Przy przedmiotach z projektem zespołowym (np. *Zespołowy projekt specjalnościowy*) potrzebna jest dodatkowo zgoda prowadzącego. To prawo przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
+
 ### Przedmioty kształcenia nauczycielskiego
 
 Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci, którzy zadeklarowali specjalność *matematyka nauczycielska* na Formularzu C1 lub C3 ([terminy](/studia/matematyka#terminy)).
@@ -801,14 +809,6 @@ Student kierunku *matematyka* lub ISIM może przenieść się z rozszerzonej na 
 
 Deklaracje specjalności (C1–C3) i zgłoszenie promotora pracy magisterskiej (E): [Matematyka — terminy i formularze](/studia/matematyka#terminy).
 
-### Wypisanie się po zamknięciu zapisów
-
-Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacjach:
-
-1. zmiana wersji rozszerzonej na standardową — Formularz B3 (zob. wyżej);
-2. wyrejestrowanie z kursu e-learningowego z Hasselt University — Formularz H2 (zob. [E-learning](#e-learning));
-3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): Formularz A1 (studia I stopnia) lub A2 (studia II stopnia). Przy przedmiotach z projektem zespołowym (np. *Zespołowy projekt specjalnościowy*) potrzebna jest dodatkowo zgoda prowadzącego. To prawo przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
-
 ## Powtarzanie przedmiotu {#powtarzanie-przedmiotu}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -839,7 +839,6 @@ Terminy egzaminów z wykładów nieujętych w tych harmonogramach ogłasza wykł
 - Do egzaminu dopuszczeni są tylko studenci, którzy zaliczyli pozostałe formy zajęć (ćwiczenia, laboratoria). Zajęcia niekończące się egzaminem zalicza się przed rozpoczęciem sesji (§ 31).
 - Przysługują Ci dwa terminy: podstawowy w sesji egzaminacyjnej i poprawkowy w sesji poprawkowej. Jeśli zdasz w terminie podstawowym, nie możesz przystąpić do poprawkowego. Wcześniejszy termin egzaminu jest możliwy na zasadach ustalonych przez egzaminatora (§ 34).
 - Jeśli usprawiedliwisz nieobecność na egzaminie, egzaminator wyznacza nowy termin; za zgodą dziekana egzaminy mogą się odbyć do 10 dni po zakończeniu sesji (§ 34).
-- Program studiów może przewidywać najwyżej 8 egzaminów w roku akademickim i najwyżej 5 w sesji (§ 30).
 - Sprawdzaj oceny w USOSweb, a błędną lub brakującą ocenę zgłoś prowadzącemu w ciągu 3 dni roboczych. Odwołania i inne procedury: [Sprawy studenckie](/studia/sprawy-studenckie).
 
 ## E-learning {#e-learning}
