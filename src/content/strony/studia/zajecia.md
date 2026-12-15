@@ -728,7 +728,7 @@ Pełne zasady: [Zasady rejestracji na przedmioty w Instytucie Matematycznym (PDF
 
 ### Tury rejestracji
 
-Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie „kto pierwszy, ten lepszy”. Dokładne daty każdej tury: [harmonogram rejestracji w USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28).
+Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie „kto pierwszy, ten lepszy”. Dokładny [harmonogram rejestracji](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28) jest w USOSweb.
 
 | Tura | Kiedy | Co można zrobić |
 | --- | --- | --- |
