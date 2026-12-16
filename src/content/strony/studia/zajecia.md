@@ -891,12 +891,16 @@ Przedmiot prowadzony na innym wydziale Uniwersytetu możesz zrealizować i zalic
 
 Lektoraty prowadzi [Studium Praktycznej Nauki Języków Obcych](https://spnjo.uwr.edu.pl/) (SPNJO) — ono też organizuje zapisy. W programie od 2026/27:
 
-- **Studia I stopnia:** lektorat zaczyna się w 3. semestrze i kończy egzaminem na poziomie B2 II. Przed 3. semestrem trzeba przystąpić do testu kwalifikacyjnego w terminie i miejscu ogłoszonym przez SPNJO — test decyduje, od którego poziomu zaczynasz.
+- **Studia I stopnia:** Lektorat trwa 3 semestry i zaczyna się w 2. lub 3. semestrze (zgodnie z programem studiów). Kończy egzaminem na poziomie B2 II. Przed 3. semestrem trzeba przystąpić do testu kwalifikacyjnego w terminie i miejscu ogłoszonym przez SPNJO — test decyduje, od którego poziomu zaczynasz.
 - **Wybór języka:** na wszystkich specjalnościach poza *matematyką nauczycielską* obowiązuje język angielski; na *matematyce nauczycielskiej* — angielski lub niemiecki; na ścieżce ogólnej (bez specjalności) — dowolny język z oferty SPNJO. Wybranego języka nie można zmienić w trakcie nauki.
-- **Zwolnienia:** certyfikaty językowe uprawniające do zwolnienia wymienia załącznik do zarządzenia o lektoratach; zwolnienie trzeba zgłosić w SPNJO przed testem kwalifikacyjnym.
-- **Studia II stopnia:** program przewiduje lektorat (60 godzin, zakończony egzaminem, 4 ECTS) — semestr podaje [Przewodnik po programie studiów II stopnia (PDF)](/pliki/studia/przewodnik-mt-mgr.pdf).
-
-Zasady: [lektoraty — nowy program (zarządzenie Rektora nr 138/2026)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437), [lektoraty — stary program (zarządzenie Rektora nr 42/2020)](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf).
+- **Zwolnienia:** certyfikaty językowe uprawniające do zwolnienia wymienia załącznik do zarządzenia o lektoratach; zwolnienie trzeba zgłosić w SPNJO **przed** testem kwalifikacyjnym.
+- **Studia II stopnia:** Lektorat trwa 1 semestr.
+  
+Szczegółowe zasady: 
+[Zasady nauczania nowożytnych języków obcych oraz rozliczania studentów
+z lektoratów w SPNJO — nowe](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437), 
+[Zasady nauczania nowożytnych języków obcych oraz rozliczania studentów
+z lektoratów w SPNJO — stare](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf).
 
 ### Wychowanie fizyczne
 
