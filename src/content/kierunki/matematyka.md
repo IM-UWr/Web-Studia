@@ -751,21 +751,21 @@ Praktyki pedagogiczne obowiązują studentów specjalności *matematyka nauczyci
 
 :::pytania
 
-### Kiedy wybieram specjalność?
-
-Na studiach I stopnia pod koniec 4. semestru (formularz C2, do 30 czerwca). Specjalność nauczycielską deklaruje się już na 1. semestrze (formularz C1, do 31 grudnia). Na studiach II stopnia — na 1. semestrze (formularz C3, do 15 października).
-
 ### Który program studiów mnie dotyczy?
 
 To zależy od roku rozpoczęcia studiów: od 2026/27 obowiązuje nowy program, w latach 2022/23–2025/26 — stary program z 2022 roku. Wybierz zakładkę ze swoim programem w sekcji „Program studiów”.
 
-### Czy mogę wypisać się z przedmiotu po zamknięciu zapisów?
+### Kiedy wybieram specjalność?
 
-Tak, ale tylko raz na studiach danego stopnia — do 30 listopada (semestr zimowy) lub 30 kwietnia (letni), na formularzu A1 (licencjat) lub A2 (magisterium).
+Na studiach I stopnia pod koniec 4. semestru (formularz C2, do 30 czerwca). Specjalność nauczycielską deklaruje się już na 1. semestrze (formularz C1, do 31 grudnia). Na studiach II stopnia — na 1. semestrze (formularz C3, do 15 października).
 
 ### Nie spełniam wymagań wstępnych przedmiotu. Co robić?
 
 Na studiach I stopnia złóż do 1 października podanie na formularzu B1 i zarejestruj się dopiero po pozytywnej decyzji dyrektora. Na studiach II stopnia wystarczy zgoda prowadzącego.
+
+### Czy mogę wypisać się z przedmiotu po zamknięciu zapisów?
+
+Tak, ale tylko raz na studiach danego stopnia — do 30 listopada (semestr zimowy) lub 30 kwietnia (letni), na formularzu A1 (licencjat) lub A2 (magisterium).
 
 ### Czy mogę chodzić na zajęcia w Instytucie Informatyki?
 
