@@ -699,22 +699,6 @@ Pełny kalendarz roku jest na stronie [Rok akademicki](/studia/rok-akademicki).
 - **Opisy przedmiotów:** [katalog przedmiotów w USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT) — sylabusy, w tym wymagania wstępne (sekcja „Założenia”).
 - **Plan zajęć 1. roku** i informacje dla nowych studentów: [Pierwszy rok](/studia/pierwszy-rok).
 
-## Konsultacje {#konsultacje}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-Każdy pracownik prowadzący zajęcia przeznacza co tydzień czas na spotkania ze studentami — dwie godziny w tygodniu (doktoranci — godzinę). To najlepsze miejsce, żeby zapytać o niezrozumiały materiał: przyjdź do swojego wykładowcy lub prowadzącego ćwiczenia (możesz też pójść do każdego innego pracownika) i przygotuj wcześniej konkretne pytania.
-
-Wykaz konsultacji publikowany jest na każdy semestr, osobno dla pracowników i dla doktorantów. Dla każdej osoby podaje dzień, godziny i numer pokoju oraz uwagi — np. że konsultacje są możliwe także zdalnie (MS Teams) albo w innym terminie po umówieniu się e-mailem. Wykaz wisi też na tablicy obok sekretariatu Instytutu (poziom 500 budynku Instytutu).
-
-> Wykaz konsultacji na semestr zimowy 2026/27 (pracownicy i doktoranci) zamieścimy w tym miejscu po jego opublikowaniu.
-
-Do tego czasu:
-
-- adresy e-mail i numery pokojów pracowników i doktorantów znajdziesz w [spisie pracowników](/pracownicy); przy wielu osobach jest tam też link do strony domowej, na której warto sprawdzić terminy konsultacji;
-- zajrzyj też do wizytówki prowadzącego w [USOSweb](https://usosweb.uwr.edu.pl/);
-- w razie wątpliwości zapytaj prowadzącego na zajęciach albo umów się z nim e-mailem.
-
 ## Zapisy na zajęcia {#zapisy-na-zajęcia}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
