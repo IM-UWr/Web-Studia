@@ -770,6 +770,8 @@ Komisja może obniżyć progi punktowe. Wyniki są dostępne w USOS (przedmiot �
 
 W programie od 2026/27 zakres pisemnego egzaminu dyplomowego obejmuje treści przedmiotów: Analiza matematyczna 1–3, Algebra liniowa 1–2, Algebra 1, Równania różniczkowe 1 i Rachunek prawdopodobieństwa 1.
 
+W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdziesz testy z odpowiedziami i zadania otwarte z egzaminów licencjackich oraz zadania z części pisemnej egzaminów magisterskich z lat 2002–2026. Najnowsze:
+
 ## Egzamin magisterski {#egzamin-magisterski}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -811,6 +813,10 @@ Zakresy opracowała Komisja Egzaminów Dyplomowych; każdy zawiera wymagane poj�
 
 Specjalności matematyka w ekonomii nie ma w programie od 2026/27 — mogą ją kontynuować studenci studiujący według programu dotychczasowego ([informacja o zmianach w programie](/pliki/studia/zmiany2026.pdf)).
 
+<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdziesz testy z odpowiedziami i zadania otwarte z egzaminów licencjackich oraz zadania z części pisemnej egzaminów magisterskich z lat 2002–2026. Najnowsze:
+
 ### Część ustna
 
 - **Warunki przystąpienia:** zdana część pisemna.
@@ -820,15 +826,6 @@ Specjalności matematyka w ekonomii nie ma w programie od 2026/27 — mogą ją 
 ### Wynik egzaminu
 
 Ocena z egzaminu magisterskiego to ¾ oceny z części pisemnej i ¼ oceny z części ustnej. Warunkiem zdania egzaminu jest pozytywna ocena z części ustnej. Jeśli nie zdasz części ustnej, Dziekan wyznacza drugi termin — bez powtarzania części pisemnej.
-
-## Zadania z poprzednich lat {#zadania-z-poprzednich-lat}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdziesz testy z odpowiedziami i zadania otwarte z egzaminów licencjackich oraz zadania z części pisemnej egzaminów magisterskich z lat 2002–2026. Najnowsze:
-
-- egzamin licencjacki, wrzesień 2026: [test](/pliki/studia/egzaminy/test-2609.pdf), [test z odpowiedziami](/pliki/studia/egzaminy/odp-2609.pdf), [zadania otwarte](/pliki/studia/egzaminy/otw-2609.pdf),
-- egzamin magisterski, luty 2026: [zadania dla wszystkich specjalności](/pliki/studia/egzaminy/mag26-02.pdf).
 
 <!-- PYTANIA ROZWIJANE: Nagłówek ### zakończony ? tworzy pytanie. Odpowiedź trwa do następnego nagłówka. Zachowaj znak zapytania. -->
 
