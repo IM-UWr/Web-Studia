@@ -825,6 +825,10 @@ W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdziesz testy z odpowi
 
 Ocena z egzaminu magisterskiego to ¾ oceny z części pisemnej i ¼ oceny z części ustnej. Warunkiem zdania egzaminu jest pozytywna ocena z części ustnej. Jeśli nie zdasz części ustnej, Dziekan wyznacza drugi termin — bez powtarzania części pisemnej.
 
+## Praca magisterska
+
+...
+
 <!-- PYTANIA ROZWIJANE: Nagłówek ### zakończony ? tworzy pytanie. Odpowiedź trwa do następnego nagłówka. Zachowaj znak zapytania. -->
 
 ## Pytania i odpowiedzi {#pytania}
