@@ -613,7 +613,7 @@ Szczegóły egzaminów i prac dyplomowych: [Egzaminy i dyplom](/studia/egzaminy-
 :::specjalnosci
 
 - **[Analiza danych](/studia/matematyka/analiza-danych)** — Statystyka matematyczna, modele liniowe, uczenie maszynowe i metody analizy dużych zbiorów danych, a do tego programowanie w R, Pythonie i SQL.  
-  Etykieta: AD  
+  Etykieta: Kod USOS: AD  
   Po studiach: Np. analityk danych (po I stopniu) lub Data Scientist (po II stopniu), także w przemyśle i startupach korzystających z narzędzi data science.  
   Opiekun: prof. dr hab. Małgorzata Bogdan, dr Grzegorz Wyłupek  
   Zakład: [Zakład Statystyki](/instytut/zaklady/statystyka)
