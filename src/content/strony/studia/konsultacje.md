@@ -1,6 +1,6 @@
 ---
-tytul: Program MOST
-tytul_en: MOST programme
+tytul: Konsultacje
+tytul_en: Office Hours
 opublikowany: true
 tresc_en: >
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id}
