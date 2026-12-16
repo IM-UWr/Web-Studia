@@ -752,15 +752,11 @@ Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacja
 2. wyrejestrowanie z kursu e-learningowego z Hasselt University — Formularz H2 (zob. [E-learning](#e-learning));
 3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): Formularz A1 (studia I stopnia) lub A2 (studia II stopnia). Przy przedmiotach z projektem zespołowym (np. *Zespołowy projekt specjalnościowy*) potrzebna jest dodatkowo zgoda prowadzącego. To prawo przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
 
+> Zapisuj się tylko na zajęcia, w których naprawdę planujesz uczestniczyć — nie na przedmioty już zaliczone ani na takie, do których nie spełniasz wymagań wstępnych (chyba że masz na to zgodę). Jeśli rezygnujesz z przedmiotu, wypisz się od razu, nie czekając na koniec zapisów — szczególnie z zajęć z ograniczoną liczbą miejsc.
+
 ### Przedmioty kształcenia nauczycielskiego
 
 Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci, którzy zadeklarowali specjalność *matematyka nauczycielska* na Formularzu C1 lub C3 ([terminy](/studia/matematyka#terminy)).
-
-### Dobre obyczaje
-
-- Zapisuj się tylko na zajęcia, w których naprawdę planujesz uczestniczyć — nie na przedmioty już zaliczone ani na takie, do których nie spełniasz wymagań wstępnych (chyba że masz na to zgodę).
-- Na przedmiot prowadzony na dwóch poziomach możesz być zapisany jednocześnie tylko na jednym poziomie.
-- Jeśli rezygnujesz z przedmiotu, wypisz się od razu, nie czekając na koniec zapisów — szczególnie z zajęć z ograniczoną liczbą miejsc.
 
 ## Wymagania wstępne {#wymagania-wstępne}
 
