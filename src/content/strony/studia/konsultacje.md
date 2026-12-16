@@ -121,7 +121,7 @@ Do tego czasu:
 - zajrzyj też do wizytówki prowadzącego w [USOSweb](https://usosweb.uwr.edu.pl/);
 - w razie wątpliwości zapytaj prowadzącego na zajęciach albo umów się z nim e-mailem.
 
-| Imię i nazwisko | Pokój | Konsultacje |
+| Imię i nazwisko | Konsultacje | Pokój |
 | --- | --- | --- |
 |Ludomir Newelski|poniedziałek 17.00-18.00 oraz poniedziałek 18.00-19.00|501|
 |Jan Kraszewski|środa 13.00-14.00 oraz piątek 12.00-13.00|703|
