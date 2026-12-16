@@ -708,7 +708,7 @@ Dla osób, które rozpoczęły studia przed rokiem 2022.
 | Deklaracja wyboru specjalności nauczycielskiej                 | 1. semestr studiów I stopnia         | 31 grudnia                                 | [C1][C1]        |
 | Deklaracja wyboru specjalności (I stopień)                     | 4. semestr studiów I stopnia         | 30 czerwca                                 | [C2][C2]        |
 | Deklaracja wyboru specjalności (II stopień)                    | 1. semestr studiów II stopnia        | 15 października / 15 marca                 | [C3][C3]        |
-| Zgłoszenie promotora i tematyki pracy magisterskiej            | 3. semestr studiów II stopnia        | 30 października / 31 marca                 | [E][E]          |
+| Zgłoszenie promotora i tematyki pracy magisterskiej            | 3. semestr studiów II stopnia        | 31 października / 31 marca                 | [E][E]          |
 
 :::
 
