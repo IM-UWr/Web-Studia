@@ -876,7 +876,7 @@ Trzy razy w roku: w lutym, czerwcu i wrześniu. Zasady, zakres i terminy: [Egzam
 :::kontakty
 
 - *Sekretariat dydaktyczny Instytutu Matematycznego*  
-  **Justyna Jędrzejewska-Idczak**  
+  **mgr Justyna Jędrzejewska-Idczak**  
   e-mail: [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)  
   tel.: 71 375 74 36  
   pokój: 315
