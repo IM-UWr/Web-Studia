@@ -565,7 +565,7 @@ baner:
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-Matematyka na Uniwersytecie Wrocławskim łączy solidne podstawy matematyki teoretycznej z zastosowaniami — od analizy danych i modelowania, przez ubezpieczenia, po nauczanie. Zajęcia prowadzą pracownicy naukowi Instytutu Matematycznego, jednego z najsilniejszych ośrodków matematycznych w Polsce.
+Matematyka na Uniwersytecie Wrocławskim łączy solidne podstawy matematyki teoretycznej z zastosowaniami — od analizy danych i modelowania, przez ubezpieczenia i finanse, po uczenie maszynowe. Zajęcia prowadzą pracownicy naukowi Instytutu Matematycznego, jednego z najsilniejszych ośrodków matematycznych w Polsce.
 
 Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuować naukę na dwuletnich studiach magisterskich.
 
@@ -600,8 +600,6 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
 
 :::
 
-Szczegóły egzaminów i prac dyplomowych: [Egzaminy i dyplom](/studia/egzaminy-i-dyplom).
-
 <!-- SPECJALNOŚCI: Pod tym nagłówkiem strona automatycznie wstawia kafelki specjalności z danych. Brak ręcznej listy jest zamierzony. Zachowaj nagłówek. -->
 
 ## Specjalności {#specjalnosci}
@@ -613,26 +611,26 @@ Szczegóły egzaminów i prac dyplomowych: [Egzaminy i dyplom](/studia/egzaminy-
 :::specjalnosci
 
 - **[Analiza danych](/studia/matematyka/analiza-danych)** — Statystyka matematyczna, modele liniowe, uczenie maszynowe i metody analizy dużych zbiorów danych, a do tego programowanie w R, Pythonie i SQL.  
-  Etykieta: Kod USOS: AD  
+  Etykieta: Kod: AD  
   Po studiach: Np. analityk danych (po I stopniu) lub Data Scientist (po II stopniu), także w przemyśle i startupach korzystających z narzędzi data science.  
   Opiekun: prof. dr hab. Małgorzata Bogdan, dr Grzegorz Wyłupek  
   Zakład: [Zakład Statystyki](/instytut/zaklady/statystyka)
 - **[Matematyka stosowana](/studia/matematyka/matematyka-stosowana)** — Modelowanie zjawisk deterministycznych i losowych: równania różniczkowe, procesy stochastyczne, metody numeryczne i symulacje, z elementami analizy danych i nauk przyrodniczych.  
-  Etykieta: MS  
+  Etykieta: Kod: MS  
   Po studiach: Praca w sektorach wymagających wysokich kompetencji, krytycznego myślenia i rozwiązywania nietypowych problemów — m.in. w przemyśle i innowacyjnych startupach.  
   Opiekun: prof. dr hab. Grzegorz Karch  
   Zakład: [Zakład Równań Różniczkowych](/instytut/zaklady/rownania-rozniczkowe)
 - **[Matematyka aktuarialno-finansowa](/studia/matematyka/matematyka-aktuarialno-finansowa)** — Rachunek prawdopodobieństwa i procesy stochastyczne w zastosowaniu do ubezpieczeń i rynków finansowych: wycena instrumentów finansowych, matematyka ubezpieczeń życiowych i majątkowych, ocena ryzyka.  
-  Etykieta: MAF  
+  Etykieta: Kod: MAF  
   Po studiach: Sektor finansowy i ubezpieczeniowy, np. praca aktuariusza lub specjalisty ds. ryzyka.  
   Opiekun: dr Marek Arendarczyk  
   Zakład: [Zakład Teorii Prawdopodobieństwa](/instytut/zaklady/teoria-prawdopodobienstwa)
 - **[Matematyka teoretyczna](/studia/matematyka/matematyka-teoretyczna)** — Uporządkowana i pogłębiona wiedza z kluczowych teorii matematycznych — od algebry i analizy, przez topologię i logikę, po rachunek prawdopodobieństwa — oraz biegłość w rygorystycznym dowodzeniu twierdzeń.  
-  Etykieta: TEOR  
+  Etykieta: Kod: TEOR  
   Po studiach: Przygotowanie do zaawansowanych studiów magisterskich i pracy badawczej; naturalne zaplecze kadr naukowych i dydaktycznych uczelni.  
   Opiekun: dr hab. Jan Dymara, prof. UWr
 - **[Matematyka nauczycielska](/studia/matematyka/matematyka-nauczycielska)** — Matematyka połączona z przygotowaniem psychologicznym, pedagogicznym i dydaktycznym oraz praktykami w szkołach. Po studiach II stopnia pełne kwalifikacje do nauczania matematyki w szkołach.  
-  Etykieta: N
+  Etykieta: Kod: N
   Po studiach: Praca nauczyciela matematyki w szkołach wszystkich typów  
   Opiekun: .
   Zakład: [Pracownia Dydaktyki i Popularyzacji Matematyki](/instytut/zaklady/dydaktyka)
