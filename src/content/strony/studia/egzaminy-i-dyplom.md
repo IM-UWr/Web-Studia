@@ -674,14 +674,6 @@ Szczegółowe terminy na rok 2026/27 Instytut podaje przed każdą sesją. Poni�
 | Pisemny egzamin magisterski (9:00–11:00) | 18.02 | 26.06 | 9.09 |
 | Ustne egzaminy magisterskie | 20.02 | 30.06 | 11.09 |
 
-## Zadania z poprzednich lat {#zadania-z-poprzednich-lat}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdziesz testy z odpowiedziami i zadania otwarte z egzaminów licencjackich oraz zadania z części pisemnej egzaminów magisterskich z lat 2002–2026. Najnowsze:
-
-- egzamin licencjacki, wrzesień 2026: [test](/pliki/studia/egzaminy/test-2609.pdf), [test z odpowiedziami](/pliki/studia/egzaminy/odp-2609.pdf), [zadania otwarte](/pliki/studia/egzaminy/otw-2609.pdf),
-- egzamin magisterski, luty 2026: [zadania dla wszystkich specjalności](/pliki/studia/egzaminy/mag26-02.pdf).
 
 ## Konkurs na najlepszą pracę dyplomową {#konkurs-na-najlepszą-pracę-dyplomową}
 
