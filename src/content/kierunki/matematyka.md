@@ -581,9 +581,9 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
 
 :::etapy
 
-1. **Semestry 1–2: Podstawy matematyki** — Przedmioty podstawowe, m.in. analiza matematyczna, algebra liniowa i wstęp do matematyki.  
-2. **Semestry 3–4: Przedmioty obowiązkowe i wstępny wybór specjalności** — Kolejne przedmioty podstawowe i pierwsze przedmioty do wyboru. Pod koniec 4. semestru wybierasz specjalność.  
-3. **Semestry 5–6: Przedmioty specjalnościowe** — Przedmioty specjalnościowe. Studia kończy pisemny egzamin licencjacki (nie ma pracy licencjackiej).
+1. **Semestry 1–2: Podstawy matematyki** — Wspólne dla wszyskich specjalności przedmioty podstawowe (m.in. analiza matematyczna, algebra liniowa, wstęp do matematyki) prowadzone na dwóch poziomach zaawansowania.  
+2. **Semestry 3–4: Rozszerzenie wiedzy i wybór ścieżki** — Dalsze przedmioty obowiązkowe (m.in. rachunek prawdopodobieństwa, statystyka, równania różniczkowe) oraz pierwsze zajęcia do wyboru. Do końca 4. semestru wybierasz specjalność.  
+4. **Semestry 5–6: Specjalizacja i dyplom** — Zajęcia profilowane pod wybraną specjalność. Studia kończy pisemny egzamin licencjacki (bez konieczności pisania pracy licencjackiej).
 
 :::
 
