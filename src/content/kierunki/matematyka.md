@@ -595,8 +595,8 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
 
 :::etapy
 
-1. **Semestry 1-2: Przedmioty specjalnościowe** — Na studiach magisterskich od początku realizujesz wybraną specjalność.  
-2. **Semestry 3–4: Seminarium i wybór promotora** — Na początku 3. semestru wybierasz promotora i tematykę pracy. Praca magisterska i egzamin: część pisemna z zakresu specjalności oraz ustna z prezentacją pracy.
+1. **Semestry 1–2: Baza specjalnościowa i pierwsze wybory** — Od początku realizujesz główne przedmioty wybranej specjalności, samodzielnie uzupełniając plan o zaawansowane przedmioty do wyboru.  
+2. **Semestry 3–4: Pogłębianie wiedzy i praca magisterska** — Korzystasz z szerokiej puli zaawansowanych zajęć do wyboru, dopasowując studia do swoich zainteresowań i przygotowujesz pracę magisterską. Studia kończą się dwuczęściowym egzaminem dyplomowym: pisemnym (z zakresu specjalności) oraz ustnym (połączonym z prezentacją pracy).
 
 :::
 
