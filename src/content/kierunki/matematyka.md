@@ -875,22 +875,30 @@ Trzy razy w roku: w lutym, czerwcu i wrześniu. Zasady, zakres i terminy: [Egzam
 
 :::kontakty
 
-- *Sekretariat dydaktyczny*  
+- *Sekretariat dydaktyczny Instytutu Matematycznego*  
   **Justyna Jędrzejewska-Idczak**  
   e-mail: [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)  
-  tel.: 71 375 7436  
+  tel.: 71 375 74 36  
   pokój: 315
-- *Zastępca dyrektora ds. dydaktycznych*  
+- *Zastępca dyrektora IM ds. dydaktycznych*  
   **dr Tomasz Elsner**  
-  e-mail: [Tomasz.Elsner@math.uni.wroc.pl](mailto:Tomasz.Elsner@math.uni.wroc.pl)  
+  e-mail: [Tomasz.Elsner@uwr.edu.pl](mailto:Tomasz.Elsner@uwr.edu.pl)  
   pokój: 305
 - *Opiekun I roku*  
   **dr Jan Kraszewski**  
-  e-mail: [jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl)
-- *Dziekanat WMI*  
-  **ul. Joliot-Curie 15**  
-  e-mail: [dziekanat.wmi@uwr.edu.pl](mailto:dziekanat.wmi@uwr.edu.pl)  
-  tel.: 71 375 7890
+  e-mail: [Jan.Kraszewski@uwr.edu.pl](mailto:Jan.Kraszewski@uwr.edu.pl)
+- *Dziekanat Wydziału Matematyki i Informatyki*  
+  **mgr Krystyna Piekarska**  
+  e-mail: [Krystyna.Piekarska@uwr.edu.pl](mailto:Krystyna.Piekarska@uwr.edu.pl)  
+  tel.: 71 375 78 93
+- *Dziekanat Wydziału Matematyki i Informatyki*  
+  **mgr Ewa Ratajczak**  
+  e-mail: [Ewa.Ratajczak@uwr.edu.pl](mailto:Ewa.Ratajczak@uwr.edu.pl)  
+  tel.: 71 375 78 94
+- *Prodziekan ds. dydaktyki matematyki*  
+  **dr hab. Andrzej Raczyński**  
+  e-mail: [Andrzej.Raczynski@uwr.edu.pl](mailto:Andrzej.Raczynski@uwr.edu.pl)  
+  pokój: 406
 
 :::
 
