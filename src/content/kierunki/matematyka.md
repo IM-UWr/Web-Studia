@@ -595,9 +595,8 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
 
 :::etapy
 
-1. **Semestr 1: Wybór specjalności magisterskiej** — Na studiach magisterskich od początku realizujesz wybraną specjalność.  
-2. **Semestry 2–3: Seminarium i wybór promotora** — Seminarium magisterskie uczy mówienia i pisania o matematyce. Pod koniec 2. lub na początku 3. semestru wybierasz promotora i tematykę pracy.  
-3. **Semestr 4: Praca i egzamin magisterski** — Praca magisterska i egzamin: część pisemna z zakresu specjalności oraz ustna z prezentacją pracy.
+1. **Semestry 1-2: Przedmioty specjalnościowe** — Na studiach magisterskich od początku realizujesz wybraną specjalność.  
+2. **Semestry 3–4: Seminarium i wybór promotora** — Na początku 3. semestru wybierasz promotora i tematykę pracy. Praca magisterska i egzamin: część pisemna z zakresu specjalności oraz ustna z prezentacją pracy.
 
 :::
 
