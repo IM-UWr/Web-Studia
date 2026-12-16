@@ -821,6 +821,15 @@ Specjalności matematyka w ekonomii nie ma w programie od 2026/27 — mogą ją 
 
 Ocena z egzaminu magisterskiego to ¾ oceny z części pisemnej i ¼ oceny z części ustnej. Warunkiem zdania egzaminu jest pozytywna ocena z części ustnej. Jeśli nie zdasz części ustnej, Dziekan wyznacza drugi termin — bez powtarzania części pisemnej.
 
+## Zadania z poprzednich lat {#zadania-z-poprzednich-lat}
+
+<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdziesz testy z odpowiedziami i zadania otwarte z egzaminów licencjackich oraz zadania z części pisemnej egzaminów magisterskich z lat 2002–2026. Najnowsze:
+
+- egzamin licencjacki, wrzesień 2026: [test](/pliki/studia/egzaminy/test-2609.pdf), [test z odpowiedziami](/pliki/studia/egzaminy/odp-2609.pdf), [zadania otwarte](/pliki/studia/egzaminy/otw-2609.pdf),
+- egzamin magisterski, luty 2026: [zadania dla wszystkich specjalności](/pliki/studia/egzaminy/mag26-02.pdf).
+
 <!-- PYTANIA ROZWIJANE: Nagłówek ### zakończony ? tworzy pytanie. Odpowiedź trwa do następnego nagłówka. Zachowaj znak zapytania. -->
 
 ## Pytania i odpowiedzi {#pytania}
