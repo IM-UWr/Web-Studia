@@ -720,7 +720,7 @@ Dla osób, które rozpoczęły studia przed rokiem 2022.
 
 [E]: https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNkVPUVc4SUxCTkQ5MzdSQTYyS0YxTzBHMy4u
 
-Wszystkie formularze i zasady rejestracji: [Zajęcia i konsultacje](/studia/zajecia).
+Formularze związane z zapisami na zajęcia i wypisami z zajęć: [Zajęcia](/studia/zajecia).
 
 
 ## Praktyki pedagogiczne {#praktyki}
