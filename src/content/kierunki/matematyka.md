@@ -895,10 +895,12 @@ Trzy razy w roku: w lutym, czerwcu i wrześniu. Zasady, zakres i terminy: [Egzam
   e-mail: [Jan.Kraszewski@uwr.edu.pl](mailto:Jan.Kraszewski@uwr.edu.pl)
 - *Dziekanat Wydziału Matematyki i Informatyki*  
   **mgr Krystyna Piekarska**  
+  zakres: studia I stopnia
   e-mail: [Krystyna.Piekarska@uwr.edu.pl](mailto:Krystyna.Piekarska@uwr.edu.pl)  
   tel.: 71 375 78 93
 - *Dziekanat Wydziału Matematyki i Informatyki*  
   **mgr Ewa Ratajczak**  
+  zakres: studia II stopnia
   e-mail: [Ewa.Ratajczak@uwr.edu.pl](mailto:Ewa.Ratajczak@uwr.edu.pl)  
   tel.: 71 375 78 94
 - *Prodziekan ds. dydaktyki matematyki*  
