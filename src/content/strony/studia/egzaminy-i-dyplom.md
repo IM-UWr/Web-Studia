@@ -1,6 +1,6 @@
 ---
-tytul: Egzaminy i dyplom
-tytul_en: Exams and diploma
+tytul: Stypendia i wyjazdy
+tytul_en: Scholarships and Mobility
 opublikowany: true
 tresc_en: >
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id}
