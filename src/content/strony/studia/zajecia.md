@@ -706,7 +706,7 @@ Pełny kalendarz roku jest na stronie [Rok akademicki](/studia/rok-akademicki).
 Na zajęcia Instytutu Matematycznego zapisujesz się samodzielnie w [USOSweb](https://usosweb.uwr.edu.pl/). Wyjątki:
 
 - studentów **1. semestru** studiów I stopnia na kierunkach *matematyka* i *sztuczna inteligencja w analizie danych* (SIAD) zapisuje na zajęcia sekretariat dydaktyczny (studenci 1. semestru ISIM zapisują się sami);
-- osobne systemy zapisów obowiązują na kursy e-learningowe z Hasselt University (formularze H1 i H2), zajęcia Instytutu Informatyki (System Zapisów Instytutu Informatyki), lektoraty (Studium Praktycznej Nauki Języków Obcych) i wychowanie fizyczne (Uniwersyteckie Centrum Wychowania Fizycznego i Sportu) — szczegóły niżej.
+- osobne systemy zapisów obowiązują na [kursy e-learningowe](/studia/zajecia#e-learning) z Hasselt University (formularze H1 i H2), zajęcia Instytutu Informatyki (System Zapisów Instytutu Informatyki), [lektoraty i zajęcia wychowania fizycznego](/studia/zajecia#lektoraty-i-wf)
 
 Pełne zasady: [Zasady rejestracji na przedmioty w Instytucie Matematycznym (PDF)](/pliki/studia/zajecia/zasady-rejestracji.pdf).
 
