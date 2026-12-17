@@ -604,7 +604,6 @@ haslo: Co, gdzie i jak załatwić
 haslo_en: What to arrange, where and how
 osoby_ze_spisu: []
 ---
-
 ## Najczęstsze sprawy krok po kroku {#najczęstsze-sprawy-krok-po-kroku}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -774,28 +773,6 @@ Bezpłatna wymiana z uczelniami w Polsce na semestr lub cały rok. Rekrutacja: 1
 - **Oferty pracy, praktyk i staży** publikujemy w [aktualnościach](/aktualnosci) (rodzaj „Kariera”).
 - **Pracodawcy**, którzy chcą zamieścić ogłoszenie, mogą je przesłać do dr. Jana Kraszewskiego ([Jan.Kraszewski@math.uni.wroc.pl](mailto:Jan.Kraszewski@math.uni.wroc.pl)). Koordynatorzy Instytutu ds. kontaktów z biznesem: prof. dr hab. Ewa Damek ([Ewa.Damek@math.uni.wroc.pl](mailto:Ewa.Damek@math.uni.wroc.pl)), dr inż. Przemysław Klusik ([Przemyslaw.Klusik@math.uni.wroc.pl](mailto:Przemyslaw.Klusik@math.uni.wroc.pl)), dr hab. Krzysztof Topolski ([Krzysztof.Topolski@math.uni.wroc.pl](mailto:Krzysztof.Topolski@math.uni.wroc.pl)).
 - [Biuro Karier UWr](https://biurokarier.uwr.edu.pl/) (ul. Kuźnicza 49A) — [oferty pracy](https://biurokarier.uwr.edu.pl/jobs), [programy stażowe](https://biurokarier.uwr.edu.pl/programy-stazowe/), [doradztwo zawodowe](https://biurokarier.uwr.edu.pl/doradztwo-konsultacje/).
-
-## Samorząd i koła naukowe {#samorząd-i-koła-naukowe}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-- **Wydziałowa Rada Samorządu Studentów WMI (WRSS WMI)** — [wrsswmi@uniwroc.onmicrosoft.com](mailto:wrsswmi@uniwroc.onmicrosoft.com), [Facebook](https://www.facebook.com/WRSSWMI/). Reprezentuje studentów wobec władz wydziału.
-- [Samorząd Studentów Uniwersytetu Wrocławskiego](https://samorzadstudentow.uwr.edu.pl/) — [Regulamin Samorządu Studentów](https://samorzadstudentow.uwr.edu.pl/wp-content/uploads/sites/507/2025/09/Nr-157_2019-z-dnia-30.12.2019-r.-REGULAMIN_samorzadu-studentow-1.pdf). Reprezentantem roku lub grupy jest wybrany starosta.
-- [Koło Naukowe Matematyków Teoretyków](https://www.facebook.com/knmtuwr) — współorganizuje m.in. szkołę [Baby Steps Beyond the Horizon](/aktualnosci/2026-07-14-szkola-baby-steps-beyond-the-horizon).
-- [Koło Naukowe Zastosowań Matematyki](https://www.facebook.com/KNZM.UWr/)
-
-## Wsparcie {#wsparcie}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-- **Tutornia** (sala 202) — starsi studenci pomagają w problemach matematycznych, szczególnie studentom pierwszego roku ([szczegóły](/studia/tutornia)).
-- **Rzecznicy akademiccy WMI** — mogą się do nich zwracać studenci, doktoranci i pracownicy w sprawach dotyczących funkcjonowania społeczności instytutu i wydziału. Rzecznik wysłuchuje, diagnozuje problem i udziela porady lub pomocy; działa poufnie, bezstronnie, nieformalnie i niezależnie od władz uczelni. Prof. dr hab. Ewa Damek — [edamek@math.uni.wroc.pl](mailto:edamek@math.uni.wroc.pl), pok. 901 (Instytut Matematyczny); Jarosław Byrka — [jaroslaw.byrka@cs.uni.wroc.pl](mailto:jaroslaw.byrka@cs.uni.wroc.pl), pok. 244 (Instytut Informatyki). Najlepiej najpierw umówić się e-mailem ([szczegóły](https://wmi.uwr.edu.pl/wladze-wydzialu/)).
-- **Rzecznik Praw Studenta** (Samorząd Studentów UWr): [rps@uwr.edu.pl](mailto:rps@uwr.edu.pl); **rzecznik antydyskryminacyjny** UWr: [rownosc@uwr.edu.pl](mailto:rownosc@uwr.edu.pl).
-- **[Biuro Wsparcia i Dostępności](https://uwr.edu.pl/pomocny-uwr/osoby-z-niepelnosprawnosciami/biuro-wsparcia-i-dostepnosci/)** — dla osób z niepełnosprawnościami i ze szczególnymi potrzebami: ul. Kuźnicza 49/55, pok. 19 i 20, czynne 9:00–14:00, [niepelnosprawni@uwr.edu.pl](mailto:niepelnosprawni@uwr.edu.pl), tel. 71 375 2664 (spotkanie najlepiej umówić wcześniej). Formy wsparcia to m.in. asystent dydaktyczny, transport na terenie Wrocławia, indywidualny lektorat języka obcego, adaptacja materiałów dydaktycznych, czasowe użyczenie sprzętu specjalistycznego i konsultacje psychologiczne (zarządzenie Rektora nr 68/2026).
-- **[Pomoc psychologiczna](https://uwr.edu.pl/pomocny-uwr/pomoc-psychologiczna/)** — konsultacje psychologiczne w Biurze Wsparcia i Dostępności dla osób ze społeczności UWr, w szczególności z orzeczoną niepełnosprawnością i w kryzysie psychicznym (zapisy z adresu w domenie uwr.edu.pl: [poradnia.psychologiczna@uwr.edu.pl](mailto:poradnia.psychologiczna@uwr.edu.pl)) oraz bezpłatna pomoc w [Pracowni Konsultacji i Poradnictwa Psychologicznego](https://uwr.edu.pl/pomocny-uwr/pomoc-psychologiczna/pracownia-konsultacji-i-poradnictwa-psychologicznego/) prowadzonej przez studentów psychologii.
-- [Uniwersytecka Poradnia Prawna](https://uwr.edu.pl/pomocny-uwr/pomoc-prawna-i-socjalna/uniwersytecka-poradnia-prawna/)
-
-> W nagłym zagrożeniu życia lub zdrowia dzwoń pod numer alarmowy **112**.
 
 ## Przepisy {#przepisy}
 
