@@ -1144,7 +1144,7 @@ Programy: [matematyka (PDF)](/pliki/studia/pierwszy-rok/adapt2026_matematyka.pdf
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-**Do której grupy należę?** Sprawdź w USOSweb: *Mój USOSweb* → *Grupy zajęciowe*. Na 1. semestrze studentów matematyki i SIAD przydziela do grup sekretariat dydaktyczny.
+**Do której grupy należę?** Sprawdź w USOSweb: *Mój USOSweb* → *Grupy zajęciowe*. Na 1. semestrze studentów matematyki i SIAD przydziela do grup sekretariat dydaktyczny. 
 
 **Jestem na poziomie rozszerzonym i jest mi za trudno. Co robić?** Możesz przejść na wersję standardową każdego przedmiotu osobno, na formularzu B3 — w terminie ogłoszonym przez wykładowców (najpóźniej po pierwszym kolokwium). Zob. [Wersja standardowa czy rozszerzona?](#wersja-standardowa-czy-rozszerzona)
 
