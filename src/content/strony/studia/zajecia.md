@@ -727,6 +727,8 @@ Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie �
 
 > **Uwaga:** odrzucenie wniosku o wpis na jedną z form zajęć oznacza odrzucenie wniosku o wpis na cały przedmiot — np. brak miejsca w grupie laboratoryjnej powoduje odrzucenie także wpisu do grupy ćwiczeniowej. Po zamknięciu II tury wypisać się z przedmiotu można już tylko w sytuacjach opisanych w części [Formularze](#formularze).
 
+> **Uwaga:** student powtarzający przedmiot, z [ważnym zaliczeniem ćwiczeń/laboratorium](/studia/sprawy-studenckie#powtarzanie-przedmiotu) rejestruje się do grupy nr 99 (USOS nie pozwala zarejestrować się tylko na część zajęć w ramach przedmiotu).
+
 ### Limity miejsc
 
 Każda grupa ma limit miejsc wynikający z pojemności sali, formy zajęć i równego podziału studentów między grupy. Przy dużym zainteresowaniu przedmiotem limit może zostać — jeśli to możliwe — zwiększony albo może powstać dodatkowa grupa. W wyjątkowych sytuacjach możesz złożyć szczegółowo uzasadniony wniosek o wpis ponad limit — [Formularz B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) (dostępny od początku II tury).
