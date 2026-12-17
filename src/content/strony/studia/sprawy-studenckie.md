@@ -674,6 +674,15 @@ Legitymacja studencka potwierdza status studenta. Absolwent studiów I stopnia m
 
 Rozstrzygnięcia w sprawach toku studiów podejmuje dziekan (prodziekan). Wniosek składa się w **dziekanacie** w terminie określonym w Regulaminie studiów lub ogłoszonym przez dziekana. Wniosek musi być podpisany i zawierać: imię i nazwisko, kierunek, rok studiów, numer albumu, adres korespondencyjny, telefon i e-mail, czego dotyczy i do kogo jest skierowany (§ 67). Formularze wydziałowe (m.in. podanie o wpis, podanie o uznanie przedmiotu): [Formularze podań (WMI)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/).
 
+## Powtarzanie przedmiotu {#powtarzanie-przedmiotu}
+
+<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+- Student, który nie zaliczył przedmiotu obowiązkowego, musi zapisać się na niego ponownie w pierwszym możliwym terminie; powtarzanie przedmiotu jest odpłatne.
+- Zaliczone wcześniej ćwiczenia lub laboratoria pozostają ważne: jeśli nie zdałeś tylko egzaminu, po ponownym zapisie chodzisz wyłącznie na wykład i przystępujesz do egzaminu. Ponieważ USOS wymaga zapisu na wszystkie formy zajęć, zapisz się wtedy do **grupy nr 99**. Przy przedmiotach z ćwiczeniami i laboratoriami zasadę stosuje się osobno do każdej z tych form.
+- Zasada nie dotyczy nowego toku studiów (np. po ponownej rekrutacji lub na studiach II stopnia). W razie wątpliwości co do ważności zaliczenia skontaktuj się z [dziekanatem](/studia/sprawy-studenckie).
+- Przy przedmiocie prowadzonym na dwóch poziomach możesz wybrać wersję powtarzanego przedmiotu (zalecana jest wersja standardowa).
+
 ### Zajęcia, specjalność i promotor
 
 Sprawy prowadzone przez Instytut załatwia się przez formularze online — terminy i linki są na stronie kierunku: [Matematyka — terminy i formularze](/studia/matematyka#terminy). W szczególności:
