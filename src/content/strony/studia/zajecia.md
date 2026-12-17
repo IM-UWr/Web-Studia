@@ -727,7 +727,7 @@ Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie �
 
 > **Uwaga:** odrzucenie wniosku o wpis na jedną z form zajęć oznacza odrzucenie wniosku o wpis na cały przedmiot, np. brak miejsca w grupie laboratoryjnej powoduje odrzucenie także wpisu do grupy ćwiczeniowej. 
 
-> **Uwaga:** student powtarzający przedmiot, z [ważnym zaliczeniem ćwiczeń/laboratorium](/studia/sprawy-studenckie#powtarzanie-przedmiotu) rejestruje się do grupy nr 99 (USOS nie pozwala zarejestrować się tylko na część zajęć w ramach przedmiotu).
+> **Uwaga:** student powtarzający przedmiot, z [ważnym zaliczeniem ćwiczeń/laboratorium](/studia/sprawy-studenckie#powtarzanie-przedmiotu) rejestruje się do grupy nr 99 (nie ma możliwości rejestracji tylko na część zajęć w ramach przedmiotu).
 
 ### Limity miejsc
 
