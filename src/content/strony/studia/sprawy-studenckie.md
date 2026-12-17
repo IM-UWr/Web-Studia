@@ -722,6 +722,14 @@ Zgodę na studiowanie w jednym z tych trybów wydaje dziekan (§ 23).
 
 Studenci z niepełnosprawnościami i ze szczególnymi potrzebami mają prawo do dostosowania procesu kształcenia — zob. [Wsparcie](#wsparcie).
 
+### Najważniejsze zasady (Regulamin studiów)
+
+- W ciągu 14 dni od rozpoczęcia zajęć prowadzący podaje formę zaliczenia i wymagania (§ 20).
+- Do egzaminu dopuszczeni są tylko studenci, którzy zaliczyli pozostałe formy zajęć (ćwiczenia, laboratoria). Zajęcia niekończące się egzaminem zalicza się przed rozpoczęciem sesji (§ 31).
+- Przysługują Ci dwa terminy: podstawowy w sesji egzaminacyjnej i poprawkowy w sesji poprawkowej. Jeśli zdasz w terminie podstawowym, nie możesz przystąpić do poprawkowego. Wcześniejszy termin egzaminu jest możliwy na zasadach ustalonych przez egzaminatora (§ 34).
+- Jeśli usprawiedliwisz nieobecność na egzaminie, egzaminator wyznacza nowy termin; za zgodą dziekana egzaminy mogą się odbyć do 10 dni po zakończeniu sesji (§ 34).
+- Sprawdzaj oceny w USOSweb, a błędną lub brakującą ocenę zgłoś prowadzącemu w ciągu 3 dni roboczych. Odwołania i inne procedury: [Sprawy studenckie](/studia/sprawy-studenckie).
+
 ### Rezygnacja, skreślenie i wznowienie studiów
 
 - **Rezygnację ze studiów składa się przez USOS** (od 1 października 2026 r., uchwała Senatu nr 35/2026).
