@@ -772,11 +772,10 @@ Absolwenci innych uczelni, którzy nie są pewni, czy spełniają wymagania wst�
 Najważniejsze przedmioty obowiązkowe oraz niektóre przedmioty do wyboru prowadzone są na dwóch poziomach: 
 1. **wersja standardowa** (bez oznaczenia lub oznaczana numerem arabskim, np. *Wstęp do matematyki*, *Algebra liniowa 1*, *Analiza matematyczna 1*)
 2. **wersja rozszerzona** (oznaczana literą R lub numerem rzymskim, np. *Wstęp do matematyki R*, *Algebra liniowa 1R*, *Analiza matematyczna I*).
+
 Obie wersje obejmują porównywalny zakres materiału, ale rozszerzona omawia go głębiej — z pełnymi dowodami większości twierdzeń i z większym naciskiem na trudniejsze zadania.
 
-Szczegółowe informacje dotyczące wyboru wersji znajdują się na stronach kierunków [matematyka](/studia/matematyka) oraz [ISIM](/studia/isim). 
-
-Studenci kierunku SIAD nie mają możliwości wyboru poziomu przedmiotów obowiązkowych - realizują wersję zgodnie z programem studiów. Większość przedmiotów podstawowych ma dedykowaną wersję dla kierunku SIAD oznaczoną symbolem AI (np. *Analiza matematyczna 1 (AI)*)
+Szczegółowe informacje dotyczące wyboru wersji znajdują się na stronach kierunków [matematyka](/studia/matematyka) oraz [ISIM](/studia/isim). Studenci kierunku SIAD nie mają możliwości wyboru poziomu przedmiotów obowiązkowych - realizują wersję zgodnie z programem studiów, przy czym w większości wypadków jest to wersja dedykowana dla SIAD (oznaczana symbolem AI, np. *Analiza matematyczna 1 (AI)*).
 
 Nie można uzyskać punktów ECTS za obie wersje tego samego przedmiotu.
 
