@@ -798,15 +798,6 @@ Można przenieść się z rozszerzonej na standardową wersję przedmiotu także
 
 Deklaracje specjalności na kierunku matematyka (C1–C3) i zgłoszenie promotora i tematyki pracy magisterskiej (E): [Matematyka — terminy i formularze](/studia/matematyka#terminy).
 
-## Powtarzanie przedmiotu {#powtarzanie-przedmiotu}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-- Student, który nie zaliczył przedmiotu obowiązkowego, musi zapisać się na niego ponownie w pierwszym możliwym terminie; powtarzanie przedmiotu jest odpłatne.
-- Zaliczone wcześniej ćwiczenia lub laboratoria pozostają ważne: jeśli nie zdałeś tylko egzaminu, po ponownym zapisie chodzisz wyłącznie na wykład i przystępujesz do egzaminu. Ponieważ USOS wymaga zapisu na wszystkie formy zajęć, zapisz się wtedy do **grupy nr 99**. Przy przedmiotach z ćwiczeniami i laboratoriami zasadę stosuje się osobno do każdej z tych form.
-- Zasada nie dotyczy nowego toku studiów (np. po ponownej rekrutacji lub na studiach II stopnia). W razie wątpliwości co do ważności zaliczenia skontaktuj się z [dziekanatem](/studia/sprawy-studenckie).
-- Przy przedmiocie prowadzonym na dwóch poziomach możesz wybrać wersję powtarzanego przedmiotu (zalecana jest wersja standardowa).
-
 ## Sesja egzaminacyjna {#sesja-egzaminacyjna}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
