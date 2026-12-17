@@ -690,6 +690,8 @@ Semestr zimowy 2026/27:
 
 Pełny kalendarz roku jest na stronie: [Rok akademicki](/studia/rok-akademicki).
 
+[Harmonogram sesji](/studia/zajecia/harmonogram-sesji)
+
 ## Plan zajęć i oferta przedmiotów {#plan-zajęć-i-oferta-przedmiotów}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
