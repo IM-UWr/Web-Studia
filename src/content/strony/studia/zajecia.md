@@ -698,6 +698,10 @@ Pełny kalendarz roku jest na stronie: [Rok akademicki](/studia/rok-akademicki).
 - **Opisy przedmiotów.** Opisy przedmiotów dostępne są poprzez linki ze strony [plan zajęć](/studia/plan-zajec). Pełna lista przedmiotów obecnych oraz archiwalnych (wraz z opisami)  dostępna jest w [katalogu przedmiotów w USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT).
 - **Kolory dni.** Zajęcia odbywające się co drugi tydzień planowane są według [kolorów dni](/studia/rok-akademicki#kolory-dni), a nie parzystości tygodni podawanej w USOSweb.
 
+## Materiały dydaktyczne {#materialy-dydaktyczne}
+
+[Skrypty i zbiory zadań do wykładów](/studia/skrypty)
+
 ## Pierwszy rok {#pierwszy-rok}
 
 Informacje o zajęciach dla studentów pierwszego roku studiów licencjackich (plan zajęć, informacja o przedmiotach, harmonogram egzaminów) dostępny jest na osobnej stronie:
