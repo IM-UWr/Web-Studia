@@ -745,9 +745,9 @@ Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacja
 
 > Zapisuj się tylko na zajęcia, w których planujesz uczestniczyć — nie wolno zapisywać się na przedmioty już zaliczone, bez spełnionych wymagań wstępnych (chyba że masz na to zgodę) ani na dwa poziomy przedmiotu naraz. Jeśli rezygnujesz, wypisz się od razu, nie czekając na koniec zapisów — zwłaszcza z zajęć z ograniczoną liczbą miejsc.
 
-## Przedmioty kształcenia nauczycielskiego
+## Kształcenie nauczycielskie {#ksztalcenie-nauczycielskie}
 
-Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci, którzy zadeklarowali specjalność *matematyka nauczycielska* na Formularzu C1 lub C3 ([terminy](/studia/matematyka#terminy)).
+Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci kierunku matematyka, którzy zadeklarowali wybór specjalności *matematyka nauczycielska* na Formularzu C1 lub C3 ([terminy](/studia/matematyka#terminy)).
 
 ## Wymagania wstępne {#wymagania-wstępne}
 
