@@ -1,6 +1,6 @@
 ---
-tytul: Procedura dyplomowania
-tytul_en: Diploma procedure
+tytul: Dyplomowanie
+tytul_en: Graduation
 opublikowany: true
 tresc_en: >
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id}
