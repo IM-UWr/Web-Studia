@@ -893,6 +893,7 @@ Trzy razy w roku: w lutym, czerwcu i wrześniu. Zasady, zakres i terminy: [Egzam
 - *Opiekun I roku*  
   **dr Jan Kraszewski**  
   e-mail: [Jan.Kraszewski@uwr.edu.pl](mailto:Jan.Kraszewski@uwr.edu.pl)
+  pokój: 703
 - *Dziekanat Wydziału Matematyki i Informatyki*  
   **mgr Krystyna Piekarska**  
   zakres: studia I stopnia
