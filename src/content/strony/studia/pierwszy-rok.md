@@ -1109,25 +1109,6 @@ Zasady ogólnouniwersyteckie: [lektoraty języków obcych (BIP)](https://bip.uni
 
 Szczegóły: [Matematyka — specjalności](/studia/matematyka#specjalnosci) oraz [terminy i formularze](/studia/matematyka#terminy).
 
-## Budynek Instytutu {#budynek-instytutu}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-Instytut (pl. Grunwaldzki 2) składa się z dwóch części. W części, do której wchodzi się z ulicy, są sale seminaryjne i pokoje pracowników; dzieli się ona na półpiętra zwane poziomami, między którymi jeździ winda. Numery sal i pokojów odpowiadają numerowi poziomu. Można chodzić wszędzie — nie ma stref zakazanych dla studentów.
-
-| Miejsce | Gdzie |
-| --- | --- |
-| Portiernia, tutornia (202) | poziom 200 (poziom parkingu) |
-| Sekretariat dydaktyczny (pok. 315) | poziom 300 |
-| Pracownie komputerowe, przejście do części audytoryjnej | poziom 400 |
-| Sale dydaktyczne (6xx) | poziom 600 |
-| Biblioteka Wydziałowa im. Prof. Kazimierza Urbanika | poziom 800 |
-| Sale wykładowe HS (audytorium im. Prof. Hugona Steinhausa) i WS | część audytoryjna, poziom wyższy |
-| Sale A, B i EM | część audytoryjna, poziom niższy |
-| Dziekanat WMI | przez łącznik obok sali A, w budynku Instytutu Informatyki (ul. Joliot-Curie 15) |
-
-Biblioteka jest czynna od poniedziałku do czwartku w godz. 9:00–18:00, w piątek 9:00–17:00. W czytelni są też stanowiska komputerowe dla czytelników.
-
 ## Dzień adaptacyjny 2026 {#dzień-adaptacyjny-2026}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
