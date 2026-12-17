@@ -1,6 +1,6 @@
 ---
-tytul: Zajęcia i konsultacje
-tytul_en: Classes and office hours
+tytul: Zajęcia i egzaminy
+tytul_en: Classes and exams
 opublikowany: true
 tresc_en: >
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id}
