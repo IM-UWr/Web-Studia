@@ -605,18 +605,6 @@ haslo_en: What to arrange, where and how
 osoby_ze_spisu: []
 ---
 
-## USOSweb i komunikacja {#usosweb-i-komunikacja}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-- [USOSweb](https://usosweb.uwr.edu.pl/) — rejestracja na zajęcia, oceny, decyzje i płatności; w USOS prowadzona jest dokumentacja przebiegu studiów.
-- [Poczta uczelniana (Office 365)](https://login.microsoftonline.com/) — konta w USOSweb i Office 365 zakładane są po rekrutacji (zob. [Pierwszy rok](/studia/pierwszy-rok)).
-- [Platforma e-learningowa SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21) — strony wybranych przedmiotów.
-
-> **Pamiętaj:** komunikaty przekazane przez USOS lub na uczelnianą pocztę są wiążące, jeśli zostały umieszczone co najmniej 3 dni robocze przed sytuacją, której dotyczą (§ 7 Regulaminu studiów). Sprawdzaj na bieżąco swoje dane, oceny, stypendia i płatności w USOS, a o zmianie nazwiska, adresu lub sytuacji materialnej zawiadom dziekanat w ciągu 14 dni (§ 9).
-
-Legitymacja studencka potwierdza status studenta. Absolwent studiów I stopnia może ją zachować do 31 października roku ukończenia studiów (§ 3).
-
 ## Najczęstsze sprawy krok po kroku {#najczęstsze-sprawy-krok-po-kroku}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
