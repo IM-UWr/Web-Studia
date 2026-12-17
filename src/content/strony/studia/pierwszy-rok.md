@@ -1075,16 +1075,6 @@ Rady z przewodnika:
 - **Pomoc psychologiczna, Biuro Wsparcia i Dostępności, rzecznicy** — [Sprawy studenckie — wsparcie](/studia/sprawy-studenckie#wsparcie).
 - **Stypendia** — [Sprawy studenckie — stypendia](/studia/sprawy-studenckie#stypendia-i-pomoc-materialna).
 
-## Koła naukowe i samorząd {#koła-naukowe-i-samorząd}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-- [Koło Naukowe Matematyków Teoretyków](https://www.facebook.com/knmtuwr) — współorganizuje m.in. szkołę [Baby Steps Beyond the Horizon](/aktualnosci/2026-07-14-szkola-baby-steps-beyond-the-horizon).
-- [Koło Naukowe Zastosowań Matematyki](https://www.facebook.com/KNZM.UWr/).
-- **Wydziałowa Rada Samorządu Studentów WMI (WRSS WMI)** — [wrsswmi@uniwroc.onmicrosoft.com](mailto:wrsswmi@uniwroc.onmicrosoft.com), [Facebook](https://www.facebook.com/WRSSWMI/). Reprezentantem roku lub grupy jest wybrany starosta.
-
-Więcej: [Sprawy studenckie](/studia/sprawy-studenckie).
-
 ## Warto wiedzieć już teraz: języki i specjalności {#warto-wiedzieć-już-teraz-języki-i-specjalności}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
