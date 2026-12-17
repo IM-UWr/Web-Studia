@@ -673,7 +673,7 @@ osoby_ze_spisu: []
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-Przewodnik po zajęciach w Instytucie Matematycznym: jak i kiedy zapisać się na przedmioty w USOSweb, jaki formularz złożyć w nietypowej sytuacji, gdzie szukać planu zajęć, terminów egzaminów i konsultacji prowadzących. Deklaracje specjalności i zgłoszenie promotora (formularze C1–C3 i E) opisuje strona kierunku: [Matematyka — terminy i formularze](/studia/matematyka#terminy).
+Przewodnik po zajęciach w Instytucie Matematycznym: jak i kiedy zapisać się na przedmioty w USOSweb, jaki formularz złożyć w nietypowej sytuacji, gdzie szukać planu zajęć i terminów egzaminów. 
 
 ## Najbliższe terminy {#najbliższe-terminy}
 
@@ -688,16 +688,23 @@ Semestr zimowy 2026/27:
 | 6–16 lutego 2027 | sesja egzaminacyjna — [harmonogram egzaminów (PDF)](/pliki/studia/zajecia/sesja2027luty.pdf) |
 | 17–23 lutego 2027 | sesja poprawkowa — [harmonogram egzaminów poprawkowych (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf) |
 
-Pełny kalendarz roku jest na stronie [Rok akademicki](/studia/rok-akademicki).
+Pełny kalendarz roku jest na stronie: [Rok akademicki](/studia/rok-akademicki).
 
 ## Plan zajęć i oferta przedmiotów {#plan-zajęć-i-oferta-przedmiotów}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-- **Plan zajęć:** [semestr zimowy 2026/27](/studia/plan-zajec#zimowy), [semestr letni 2026/27](/studia/plan-zajec#letni). Razem z planem przed początkiem semestru publikowana jest pełna lista przedmiotów oferowanych w danym semestrze (z podziałem na kategorie, także przedmioty oferowane jednorazowo).
-- **Kolory dni:** zajęcia odbywające się co drugi tydzień planowane są według kolorów dni, a nie parzystości tygodni podawanej w USOS — zob. [Kolory dni](/studia/rok-akademicki#kolory-dni).
-- **Opisy przedmiotów:** [katalog przedmiotów w USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT) — sylabusy, w tym wymagania wstępne (sekcja „Założenia”).
-- **Plan zajęć 1. roku** i informacje dla nowych studentów kierunku: [matematyka](/studia/zajecia/pierwszy-rok-matematyka), [sztuczna inteligencja w analizie danych (SIAD)](/studia/zajecia/pierwszy-rok-SIAD)
+- **Plan zajęć.** Na stronach: [semestr zimowy](/studia/plan-zajec#zimowy) oraz [semestr letni](/studia/plan-zajec#letni) znajduje się pełna lista przedmiotów oferowanych w danym semestrze (z podziałem na kategorie) oraz terminy i miejsce zajęć.
+- **Opisy przedmiotów.** Opisy przedmiotów dostępne są poprzez linki ze strony [plan zajęć](/studia/plan-zajec). Pełna lista przedmiotów obecnych oraz archiwalnych (wraz z opisami)  dostępna jest w [katalogu przedmiotów w USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT).
+- **Kolory dni.** Zajęcia odbywające się co drugi tydzień planowane są według [kolorów dni](/studia/rok-akademicki#kolory-dni), a nie parzystości tygodni podawanej w USOSweb.
+
+## Pierwszy rok {#pierwszy-rok}
+
+Informacje o zajęciach dla studentów pierwszego roku studiów licencjackich (plan zajęć, informacja o przedmiotach, harmonogram egzaminów) dostępny jest na osobnej stronie:
+- **Plan zajęć 1. roku** dla kierunku [matematyka](/studia/zajecia/pierwszy-rok-matematyka),
+- **Plan zajęć 1. roku** dla kierunku [sztuczna inteligencja w analizie danych (SIAD)](/studia/zajecia/pierwszy-rok-SIAD)
+
+Pozostałe informacje dla studentów pierwszego roku studiów licencjackich znajdują się na stronie [pierwszy rok](/studia/pierwszy-rok)
 
 ## Zapisy na zajęcia {#zapisy-na-zajęcia}
 
@@ -707,8 +714,6 @@ Na zajęcia Instytutu Matematycznego zapisujesz się samodzielnie w [USOSweb](ht
 
 - studentów **1. semestru** studiów I stopnia na kierunkach *matematyka* i *sztuczna inteligencja w analizie danych* (SIAD) zapisuje na zajęcia sekretariat dydaktyczny (studenci 1. semestru ISIM zapisują się sami);
 - osobne systemy zapisów obowiązują na [kursy e-learningowe](/studia/zajecia#e-learning) z Hasselt University (formularze H1 i H2), zajęcia Instytutu Informatyki (System Zapisów Instytutu Informatyki), [lektoraty i zajęcia wychowania fizycznego](/studia/zajecia#lektoraty-i-wf)
-
-Pełne zasady: [Zasady rejestracji na przedmioty w Instytucie Matematycznym (PDF)](/pliki/studia/zajecia/zasady-rejestracji.pdf).
 
 ### Tury rejestracji
 
@@ -738,7 +743,7 @@ Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacja
 
 > Zapisuj się tylko na zajęcia, w których planujesz uczestniczyć — nie wolno zapisywać się na przedmioty już zaliczone, bez spełnionych wymagań wstępnych (chyba że masz na to zgodę) ani na dwa poziomy przedmiotu naraz. Jeśli rezygnujesz, wypisz się od razu, nie czekając na koniec zapisów — zwłaszcza z zajęć z ograniczoną liczbą miejsc.
 
-### Przedmioty kształcenia nauczycielskiego
+## Przedmioty kształcenia nauczycielskiego
 
 Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci, którzy zadeklarowali specjalność *matematyka nauczycielska* na Formularzu C1 lub C3 ([terminy](/studia/matematyka#terminy)).
 
@@ -762,12 +767,16 @@ Absolwenci innych uczelni, którzy nie są pewni, czy spełniają wymagania wst�
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-Najważniejsze przedmioty obowiązkowe pierwszych semestrów prowadzone są na dwóch poziomach: w **wersji standardowej** i **rozszerzonej** (oznaczanej literą R lub numerem rzymskim, np. *Algebra liniowa 1R*, *Analiza matematyczna I*). Obie wersje obejmują porównywalny zakres materiału, ale rozszerzona omawia go głębiej — z pełnymi dowodami większości twierdzeń i z większym naciskiem na trudniejsze zadania.
+Najważniejsze przedmioty obowiązkowe oraz niektóre przedmioty do wyboru prowadzone są na dwóch poziomach: 
+1. **wersja standardowa** (bez oznaczenia lub oznaczana numerem arabskim, np. *Wstęp do matematyki*, *Algebra liniowa 1*, *Analiza matematyczna 1*)
+2. **wersja rozszerzona** (oznaczana literą R lub numerem rzymskim, np. *Wstęp do matematyki R*, *Algebra liniowa 1R*, *Analiza matematyczna I*).
+Obie wersje obejmują porównywalny zakres materiału, ale rozszerzona omawia go głębiej — z pełnymi dowodami większości twierdzeń i z większym naciskiem na trudniejsze zadania.
 
-- **1. semestr (matematyka):** przydział do wersji odbywa się na podstawie wyników matury i testu kwalifikacyjnego, z uwzględnieniem preferencji podanych podczas testu.
-- **Od 2. semestru:** wersję wybierasz sam, osobno dla każdego przedmiotu. Wybór wersji rozszerzonej przedmiotu z cyklu *Analiza matematyczna* lub *Algebra liniowa* po zrealizowaniu wersji standardowej poprzedniego przedmiotu z tego cyklu wymaga wcześniejszej konsultacji z wykładowcą wersji rozszerzonej.
-- Wybór wersji standardowej przedmiotów obowiązkowych semestrów 1–3 nie zamyka żadnej ścieżki, ale wersja standardowa niektórych dalszych przedmiotów może ograniczyć wybór specjalności. Rekomendacje opiekunów specjalności: Tabela 7 w [Przewodniku po programie studiów I stopnia (PDF)](/pliki/studia/przewodnik-mt-lic.pdf) (program od 2026/27).
-- Nie można uzyskać punktów ECTS za obie wersje tego samego przedmiotu.
+Szczegółowe informacje dotyczące wyboru wersji znajdują się na stronach kierunków [matematyka](/studia/matematyka) oraz [ISIM](/studia/isim). 
+
+Studenci kierunku SIAD nie mają możliwości wyboru poziomu przedmiotów obowiązkowych - realizują wersję zgodnie z programem studiów. Większość przedmiotów podstawowych ma dedykowaną wersję dla kierunku SIAD oznaczoną symbolem AI (np. *Analiza matematyczna 1 (AI)*)
+
+Nie można uzyskać punktów ECTS za obie wersje tego samego przedmiotu.
 
 ### Zmiana wersji rozszerzonej na standardową
 
@@ -787,7 +796,7 @@ Student kierunku *matematyka* lub ISIM może przenieść się z rozszerzonej na 
 | [H1](https://forms.cloud.microsoft/e/fsh598KCeu) | rejestracja na kurs e-learningowy z Hasselt University | 2–3 dni od początku semestru (zima 2026/27: do 5 października) |
 | H2 | wyrejestrowanie z kursu e-learningowego | ok. miesiąca od początku zajęć (zima 2026/27: do 10 listopada) |
 
-Deklaracje specjalności (C1–C3) i zgłoszenie promotora pracy magisterskiej (E): [Matematyka — terminy i formularze](/studia/matematyka#terminy).
+Deklaracje specjalności na kierunku matematyka (C1–C3) i zgłoszenie promotora i tematyki pracy magisterskiej (E): [Matematyka — terminy i formularze](/studia/matematyka#terminy).
 
 ## Powtarzanie przedmiotu {#powtarzanie-przedmiotu}
 
