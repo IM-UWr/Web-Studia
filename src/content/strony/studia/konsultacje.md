@@ -113,9 +113,11 @@ Każdy pracownik prowadzący zajęcia przeznacza co tydzień czas na spotkania z
 
 Wykaz konsultacji publikowany jest na każdy semestr, osobno dla pracowników i dla doktorantów. Adresy e-mail i numery pokojów pracowników i doktorantów znajdziesz też w [spisie pracowników](/pracownicy); przy wielu osobach jest tam też link do strony domowej.
 
-## Konsultacje pracowników w semestrze zimowym 2026/27 {#konsultacje-pracownikow}
+## Konsultacje pracowników {#konsultacje-pracownikow}
 
-| Imię i nazwisko | Konsultacje1 | Konsultacje2 | Pokój |
+Konsultacje pracowników w semestrze zimowym 2026/27
+
+| Imię i nazwisko | Konsultacje (1. godzina) | Konsultacje (2. godzina) | Pokój |
 | --- | --- | --- | --- |
 |Marek Arendarczyk|środa 14.30-15.30|środa 15.30-16.30|504|
 |Piotr Biler|poniedziałek 14.00-15.00|piątek 11.00-12.00|404|
@@ -182,7 +184,9 @@ Wykaz konsultacji publikowany jest na każdy semestr, osobno dla pracowników i 
 |Janusz Wysoczański|wtorek 12.00-13.00|czwartek 13.00-14.00|10.5|
 |Liudmyla Zaitseva|wtorek 10.00-11.00|wtorek 11.00-12.00|515|
 
-## Konsultacje doktorantów w semestrze zimowym 2026/27 {#konsultacje-doktorantow}
+## Konsultacje doktorantów {#konsultacje-doktorantow}
+
+Konsultacje doktorantów w semestrze zimowym 2026/27
 
 | Imię i nazwisko | Konsultacje | Pokój |
 | --- | --- | --- |
