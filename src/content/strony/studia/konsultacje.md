@@ -111,17 +111,9 @@ osoby_ze_spisu: []
 
 Każdy pracownik prowadzący zajęcia przeznacza co tydzień czas na spotkania ze studentami — dwie godziny w tygodniu (doktoranci — godzinę). To najlepsze miejsce, żeby zapytać o niezrozumiały materiał: przyjdź do swojego wykładowcy lub prowadzącego ćwiczenia (możesz też pójść do każdego innego pracownika) i przygotuj wcześniej konkretne pytania.
 
-Wykaz konsultacji publikowany jest na każdy semestr, osobno dla pracowników i dla doktorantów. Dla każdej osoby podaje dzień, godziny i numer pokoju oraz uwagi — np. że konsultacje są możliwe także zdalnie (MS Teams) albo w innym terminie po umówieniu się e-mailem. Wykaz wisi też na tablicy obok sekretariatu Instytutu (poziom 500 budynku Instytutu).
+Wykaz konsultacji publikowany jest na każdy semestr, osobno dla pracowników i dla doktorantów. Adresy e-mail i numery pokojów pracowników i doktorantów znajdziesz też w [spisie pracowników](/pracownicy); przy wielu osobach jest tam też link do strony domowej.
 
-> Wykaz konsultacji na semestr zimowy 2026/27 (pracownicy i doktoranci) zamieścimy w tym miejscu po jego opublikowaniu.
-
-Do tego czasu:
-
-- adresy e-mail i numery pokojów pracowników i doktorantów znajdziesz w [spisie pracowników](/pracownicy); przy wielu osobach jest tam też link do strony domowej, na której warto sprawdzić terminy konsultacji;
-- zajrzyj też do wizytówki prowadzącego w [USOSweb](https://usosweb.uwr.edu.pl/);
-- w razie wątpliwości zapytaj prowadzącego na zajęciach albo umów się z nim e-mailem.
-
-## Konsultacje pracowników
+## Konsultacje pracowników w semestrze zimowym 2026/27 {#konsultacje-pracownikow}
 
 | Imię i nazwisko | Konsultacje1 | Konsultacje2 | Pokój |
 | --- | --- | --- | --- |
@@ -190,7 +182,7 @@ Do tego czasu:
 |Janusz Wysoczański|wtorek 12.00-13.00|czwartek 13.00-14.00|10.5|
 |Liudmyla Zaitseva|wtorek 10.00-11.00|wtorek 11.00-12.00|515|
 
-## Konsultacje doktorantów
+## Konsultacje doktorantów w semestrze zimowym 2026/27 {#konsultacje-doktorantow}
 
 | Imię i nazwisko | Konsultacje | Pokój |
 | --- | --- | --- |
