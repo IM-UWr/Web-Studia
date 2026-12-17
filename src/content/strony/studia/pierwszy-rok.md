@@ -1,365 +1,930 @@
 ---
 tytul: Pierwszy rok
-opis: "Przewodnik dla osób zaczynających studia w Instytucie Matematycznym (matematyka, SIAD, ISIM): pierwsze kroki, opiekun roku, przedmioty i zapisy, zaliczenie roku, terminy i wsparcie."
 tytul_en: First year
-opis_en: "A guide for students starting their studies at the Mathematical Institute (mathematics, AI in Data Science, ISIM): first steps, the year coordinator, courses and registration, passing the first year, key dates and support."
-haslo: Pierwsze kroki na studiach
-haslo_en: Your first steps at university
-tresc_en: |
-  <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
+opublikowany: true
+tresc_en: >
+  <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id}
+  zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko
+  instrukcjami dla redaktora. -->
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  A guide for students starting bachelor's studies at the Mathematical Institute: in **mathematics**, in **artificial intelligence in data science** (SIAD) and — for the mathematical part of the programme — in **ISIM**. The most important information is at the top; full details are in the [Guide for new students (PDF, Polish)](/pliki/studia/pierwszy-rok/poradnik_26_27.pdf), prepared by the year coordinator.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  A guide for students starting bachelor's studies at the Mathematical
+  Institute: in **mathematics**, in **artificial intelligence in data science**
+  (SIAD) and — for the mathematical part of the programme — in **ISIM**. The
+  most important information is at the top; full details are in the [Guide for
+  new students (PDF, Polish)](/pliki/studia/pierwszy-rok/poradnik_26_27.pdf),
+  prepared by the year coordinator.
+
 
   ## Announcements {#ogłoszenia}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  > The **health and safety (BHP) training** must be completed by **31 October 2026**. It is an online course; the details were sent to you by e-mail.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  - [Guide for new mathematics students (PDF, Polish)](/pliki/studia/pierwszy-rok/poradnik_26_27.pdf) — required reading, please read it carefully.
-  - [First-semester timetable for mathematics — corrected version of 9 October 2026 (PDF)](/pliki/studia/pierwszy-rok/plan_26_27z_popr3.pdf). If in doubt, the most up-to-date (though less convenient) version is the [winter-semester timetable](/studia/plan-zajec#zimowy).
-  - The [tutoring room](/studia/tutornia) has been open in room 202 since 19 October — the duty schedule is on the tutoring room page.
+
+  > The **health and safety (BHP) training** must be completed by **31 October
+  2026**. It is an online course; the details were sent to you by e-mail.
+
+
+  - [Guide for new mathematics students (PDF,
+  Polish)](/pliki/studia/pierwszy-rok/poradnik_26_27.pdf) — required reading,
+  please read it carefully.
+
+  - [First-semester timetable for mathematics — corrected version of 9 October
+  2026 (PDF)](/pliki/studia/pierwszy-rok/plan_26_27z_popr3.pdf). If in doubt,
+  the most up-to-date (though less convenient) version is the [winter-semester
+  timetable](/studia/plan-zajec#zimowy).
+
+  - The [tutoring room](/studia/tutornia) has been open in room 202 since 19
+  October — the duty schedule is on the tutoring room page.
+
   - The [winter exam timetable](#first-year-exams) is available.
-  - Accounts in the University systems (USOSweb and Office 365) have been created for you, and the login details were sent to the e-mail address you gave during admission. Please activate these accounts.
+
+  - Accounts in the University systems (USOSweb and Office 365) have been
+  created for you, and the login details were sent to the e-mail address you
+  gave during admission. Please activate these accounts.
+
 
   ## First steps {#pierwsze-kroki}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  1. **Activate your USOSweb account** — the activation e-mail was sent to the address you gave in the IRK admission system. [USOSweb](https://usosweb.uwr.edu.pl/) is the online student office: class groups, grades, course registration, decisions and payments.
-  2. **Activate your Office 365 account** (e-mail in the uwr.edu.pl domain) — the second activation e-mail; [details in USOSweb](https://usosweb.uni.wroc.pl/kontroler.php?_action=news/default&panel=DOMYSLNY&file=office365.html). Messages sent to this mailbox by USOS, the Faculty Office, the Institute's management and lecturers are considered delivered — check it regularly or set up forwarding.
-  3. **Submit your oath and declaration in USOSweb.** After logging in to your student account you submit, electronically, the student oath and a statement that you have read the basic documents on your studies. This is the basis for the Faculty Office to issue your student ID card. The Faculty Office sees the submitted oath only on the following day. Failing to submit the oath in USOS within 14 days of the start of the semester is grounds for removal from the list of students (§ 56 of the [Study Regulations](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf)).
-  4. **Collect your student ID card** at the Faculty Office (dziekanat WMI, Mon–Thu 11:00–14:00), bringing your identity card. This applies to those who paid for the card in time. Certificates of student status are also issued there.
-  5. **Complete the BHP training** — an online course, available in 2026 from 15 September to 31 October. It is compulsory.
-  6. **Check your groups** in USOSweb: *Mój USOSweb* (My USOSweb) → *Grupy zajęciowe* (Class groups).
-  7. **Connect to eduroam Wi-Fi** — login `student_ID_number@uwr.edu.pl` and your Office 365 password; instructions: [Wi-Fi (eduroam)](/instytut/infrastruktura-informatyczna/eduroam).
-  8. **Get a library account** — complete the [library training](https://wmi.uwr.edu.pl/biblioteka-wydzialowa-szkolenie/) (an online course and a test; the access key is given on the training page).
-  9. **Get a locker key** from the porter's desk. There is usually one locker for two students.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  1. **Activate your USOSweb account** — the activation e-mail was sent to the
+  address you gave in the IRK admission system.
+  [USOSweb](https://usosweb.uwr.edu.pl/) is the online student office: class
+  groups, grades, course registration, decisions and payments.
+
+  2. **Activate your Office 365 account** (e-mail in the uwr.edu.pl domain) —
+  the second activation e-mail; [details in
+  USOSweb](https://usosweb.uni.wroc.pl/kontroler.php?_action=news/default&panel=DOMYSLNY&file=office365.html).
+  Messages sent to this mailbox by USOS, the Faculty Office, the Institute's
+  management and lecturers are considered delivered — check it regularly or set
+  up forwarding.
+
+  3. **Submit your oath and declaration in USOSweb.** After logging in to your
+  student account you submit, electronically, the student oath and a statement
+  that you have read the basic documents on your studies. This is the basis for
+  the Faculty Office to issue your student ID card. The Faculty Office sees the
+  submitted oath only on the following day. Failing to submit the oath in USOS
+  within 14 days of the start of the semester is grounds for removal from the
+  list of students (§ 56 of the [Study
+  Regulations](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf)).
+
+  4. **Collect your student ID card** at the Faculty Office (dziekanat WMI,
+  Mon–Thu 11:00–14:00), bringing your identity card. This applies to those who
+  paid for the card in time. Certificates of student status are also issued
+  there.
+
+  5. **Complete the BHP training** — an online course, available in 2026 from 15
+  September to 31 October. It is compulsory.
+
+  6. **Check your groups** in USOSweb: *Mój USOSweb* (My USOSweb) → *Grupy
+  zajęciowe* (Class groups).
+
+  7. **Connect to eduroam Wi-Fi** — login `student_ID_number@uwr.edu.pl` and
+  your Office 365 password; instructions: [Wi-Fi
+  (eduroam)](/instytut/infrastruktura-informatyczna/eduroam).
+
+  8. **Get a library account** — complete the [library
+  training](https://wmi.uwr.edu.pl/biblioteka-wydzialowa-szkolenie/) (an online
+  course and a test; the access key is given on the training page).
+
+  9. **Get a locker key** from the porter's desk. There is usually one locker
+  for two students.
+
 
   | Account | What for | How to log in |
+
   | --- | --- | --- |
-  | USOSweb | groups, grades, registration from semester 2, oath, decisions | account activated from the IRK e-mail |
-  | Office 365 (uwr.edu.pl e-mail) | official correspondence | details from the activation e-mail |
-  | eduroam | Wi-Fi at the University and at other universities | `student_ID_number@uwr.edu.pl` + Office 365 password |
-  | Institute student network | computers in the computer labs | login and password sent by e-mail to mathematics students ([details](/instytut/infrastruktura-informatyczna/im-home)) |
-  | Library account | borrowing from University libraries | after the library training |
+
+  | USOSweb | groups, grades, registration from semester 2, oath, decisions |
+  account activated from the IRK e-mail |
+
+  | Office 365 (uwr.edu.pl e-mail) | official correspondence | details from the
+  activation e-mail |
+
+  | eduroam | Wi-Fi at the University and at other universities |
+  `student_ID_number@uwr.edu.pl` + Office 365 password |
+
+  | Institute student network | computers in the computer labs | login and
+  password sent by e-mail to mathematics students
+  ([details](/instytut/infrastruktura-informatyczna/im-home)) |
+
+  | Library account | borrowing from University libraries | after the library
+  training |
+
 
   ## Year coordinator and key people {#opiekun-roku-i-ważne-osoby}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  The year coordinator is the first person to contact with questions and problems — in person or by e-mail. Before writing, check whether the answer is on this page, in the guide or on the [Mathematics](/studia/matematyka) and [Classes and office hours](/studia/zajecia) pages. The Faculty Office can also answer many questions.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  The year coordinator is the first person to contact with questions and
+  problems — in person or by e-mail. Before writing, check whether the answer is
+  on this page, in the guide or on the [Mathematics](/studia/matematyka) and
+  [Classes and office hours](/studia/zajecia) pages. The Faculty Office can also
+  answer many questions.
+
 
   | Role | Person | When to contact |
-  | --- | --- | --- |
-  | First-year coordinator (mathematics and SIAD) | Dr Jan Kraszewski, room 703, [jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl) | questions and problems of first-year students |
-  | Support for first-year students, academic ombudsperson | Prof. Ewa Damek, room 901, [Ewa.Damek@math.uni.wroc.pl](mailto:Ewa.Damek@math.uni.wroc.pl) | organisational matters, choosing courses, problems at the start of your studies — you can talk even anonymously |
-  | Vice-Dean for Mathematics Teaching and Student Affairs | Dr hab. Andrzej Raczyński | passes semesters, recognises grades; office hours at the Faculty Office on Mondays 11:00–12:00 |
-  | Deputy Director for Teaching | Dr Tomasz Elsner, room 305 | all teaching at the Institute; decides on form requests (e.g. B1, B3) |
-  | Director of the Institute | Prof. Grzegorz Karch | |
-  | SIAD programme coordinator | Dr hab. Michał Marcinkowski, room 713 | matters concerning the SIAD programme |
-  | ISIM tutors | see the [ISIM page](/studia/isim#kontakt) | choice of courses on ISIM |
 
-  Contact details of the teaching office and the Faculty Office are in the [Contact](#kontakt) section.
+  | --- | --- | --- |
+
+  | First-year coordinator (mathematics and SIAD) | Dr Jan Kraszewski, room 703,
+  [jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl) | questions and
+  problems of first-year students |
+
+  | Support for first-year students, academic ombudsperson | Prof. Ewa Damek,
+  room 901, [Ewa.Damek@math.uni.wroc.pl](mailto:Ewa.Damek@math.uni.wroc.pl) |
+  organisational matters, choosing courses, problems at the start of your
+  studies — you can talk even anonymously |
+
+  | Vice-Dean for Mathematics Teaching and Student Affairs | Dr hab. Andrzej
+  Raczyński | passes semesters, recognises grades; office hours at the Faculty
+  Office on Mondays 11:00–12:00 |
+
+  | Deputy Director for Teaching | Dr Tomasz Elsner, room 305 | all teaching at
+  the Institute; decides on form requests (e.g. B1, B3) |
+
+  | Director of the Institute | Prof. Grzegorz Karch | |
+
+  | SIAD programme coordinator | Dr hab. Michał Marcinkowski, room 713 | matters
+  concerning the SIAD programme |
+
+  | ISIM tutors | see the [ISIM page](/studia/isim#kontakt) | choice of courses
+  on ISIM |
+
+
+  Contact details of the teaching office and the Faculty Office are in the
+  [Contact](#kontakt) section.
+
 
   ## Key dates (winter semester 2026/27) {#ważne-terminy-semestr-zimowy-202627}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   | Date | What |
+
   | --- | --- |
+
   | 29 Sep 2026 | orientation day and matriculation (held) |
+
   | 1 Oct 2026 | inauguration of the academic year |
+
   | 2 Oct 2026 | classes begin |
-  | within 14 days of the start of the semester | oath and declaration in USOSweb |
-  | by the end of the 2nd week of classes | lecturers announce the deadline for switching from an extended to a standard course (form B3) |
+
+  | within 14 days of the start of the semester | oath and declaration in
+  USOSweb |
+
+  | by the end of the 2nd week of classes | lecturers announce the deadline for
+  switching from an extended to a standard course (form B3) |
+
   | 19 Oct 2026 | the tutoring room opens |
+
   | **31 Oct 2026** | **end of the BHP training** |
+
   | 12 and 13 Nov 2026 | Rector's days (13 Nov — University Day) |
-  | 30 Nov 2026 | deadline for withdrawing from a course (form A1, once per degree) |
+
+  | 30 Nov 2026 | deadline for withdrawing from a course (form A1, once per
+  degree) |
+
   | 18 Dec 2026 (Friday) | Wednesday classes are held |
+
   | 21 Dec 2026 – 6 Jan 2027 | Christmas break |
+
   | 31 Dec 2026 | declaration of the teaching specialisation (form C1) |
+
   | 5 Feb 2027 | last day of classes |
+
   | 6–16 Feb 2027 | exam session |
+
   | 17–23 Feb 2027 | resit session |
-  | 24 Feb 2027 | summer semester begins (registration for semester 2 opens 2–4 days earlier) |
+
+  | 24 Feb 2027 | summer semester begins (registration for semester 2 opens 2–4
+  days earlier) |
+
 
   The full calendar of the year: [Academic year](/studia/rok-akademicki).
 
+
   ### First-year exams
 
-  Exam timetable for the winter session of 2026/27 (version of October 2026). The current timetable is always on the [Classes and office hours](/studia/zajecia#sesja-egzaminacyjna) page.
+
+  Exam timetable for the winter session of 2026/27 (version of October 2026).
+  The current timetable is always on the [Classes and office
+  hours](/studia/zajecia#sesja-egzaminacyjna) page.
+
 
   | Course | Main session | Resit session |
-  | --- | --- | --- |
-  | Analiza matematyczna 1 (Advanced calculus 1) | Mon 8 Feb, 8:30–13:00, HS, WS | Wed 17 Feb, 9:00–13:30, HS |
-  | Analiza matematyczna I (Advanced calculus I) | Wed 10 Feb, 9:00–13:00, HS | Wed 17 Feb, 9:00–13:00, WS |
-  | Analiza matematyczna 1 (AI) | Tue 9 Feb, 9:00–13:00, WS | Wed 17 Feb, 9:00–13:00, EM |
-  | Wstęp do matematyki R (Introduction to abstract mathematics R) | Thu 11 Feb, 9:00–12:00, WS | Tue 23 Feb, 9:00–12:00, 601 |
-  | Wstęp do matematyki (Introduction to abstract mathematics) | Fri 12 Feb, 9:00–12:00, HS, WS, EM | Tue 23 Feb, 9:00–12:00, HS |
-  | Algebra liniowa 1R (Linear algebra 1R) | Mon 15 Feb, 14:30–17:30, HS | Fri 19 Feb, 9:00–12:00, WS |
-  | Algebra liniowa 1 (Linear algebra 1) and Algebra liniowa 1 (AI) | Tue 16 Feb, 9:00–12:30, HS, WS, EM | Algebra liniowa 1: Fri 19 Feb, 9:00–12:30, HS |
 
-  The label (AI) in the timetable marks the versions of courses for the SIAD programme.
+  | --- | --- | --- |
+
+  | Analiza matematyczna 1 (Advanced calculus 1) | Mon 8 Feb, 8:30–13:00, HS, WS
+  | Wed 17 Feb, 9:00–13:30, HS |
+
+  | Analiza matematyczna I (Advanced calculus I) | Wed 10 Feb, 9:00–13:00, HS |
+  Wed 17 Feb, 9:00–13:00, WS |
+
+  | Analiza matematyczna 1 (AI) | Tue 9 Feb, 9:00–13:00, WS | Wed 17 Feb,
+  9:00–13:00, EM |
+
+  | Wstęp do matematyki R (Introduction to abstract mathematics R) | Thu 11 Feb,
+  9:00–12:00, WS | Tue 23 Feb, 9:00–12:00, 601 |
+
+  | Wstęp do matematyki (Introduction to abstract mathematics) | Fri 12 Feb,
+  9:00–12:00, HS, WS, EM | Tue 23 Feb, 9:00–12:00, HS |
+
+  | Algebra liniowa 1R (Linear algebra 1R) | Mon 15 Feb, 14:30–17:30, HS | Fri
+  19 Feb, 9:00–12:00, WS |
+
+  | Algebra liniowa 1 (Linear algebra 1) and Algebra liniowa 1 (AI) | Tue 16
+  Feb, 9:00–12:30, HS, WS, EM | Algebra liniowa 1: Fri 19 Feb, 9:00–12:30, HS |
+
+
+  The label (AI) in the timetable marks the versions of courses for the SIAD
+  programme.
+
 
   ## First-year courses {#przedmioty-pierwszego-roku}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   ### Semester 1 (mathematics)
 
-  The main courses are taught at two levels: standard and extended. In the first semester you are enrolled either in all three courses at the extended level or in all three at the standard level.
+
+  The main courses are taught at two levels: standard and extended. In the first
+  semester you are enrolled either in all three courses at the extended level or
+  in all three at the standard level.
+
 
   | Course | Standard level | Extended level |
+
   | --- | --- | --- |
+
   | Mathematical analysis | Analiza matematyczna 1 | Analiza matematyczna I |
+
   | Linear algebra | Algebra liniowa 1 | Algebra liniowa 1R |
+
   | Introduction to mathematics | Wstęp do matematyki | Wstęp do matematyki R |
+
 
   Common to everyone:
 
-  - **Wstęp do kombinatoryki** (Introduction to combinatorics) — compulsory for everyone except students of the *theoretical mathematics* specialisation. Everyone is enrolled in it, but those who already declare that they plan to take the theoretical specialisation may drop it.
-  - **Warsztat informatyczny matematyka** (Computing Workshop for Mathematicians) — teaches the basic tools for using the Institute's computer network efficiently; held remotely in two groups.
 
-  The lectures Analiza matematyczna I and Algebra liniowa 1R are shared with ISIM students; mathematics students have separate exercise groups.
+  - **Wstęp do kombinatoryki** (Introduction to combinatorics) — compulsory for
+  everyone except students of the *theoretical mathematics* specialisation.
+  Everyone is enrolled in it, but those who already declare that they plan to
+  take the theoretical specialisation may drop it.
+
+  - **Warsztat informatyczny matematyka** (Computing Workshop for
+  Mathematicians) — teaches the basic tools for using the Institute's computer
+  network efficiently; held remotely in two groups.
+
+
+  The lectures Analiza matematyczna I and Algebra liniowa 1R are shared with
+  ISIM students; mathematics students have separate exercise groups.
+
 
   ### Semester 2 (mathematics)
 
-  - Analiza matematyczna 2 (Advanced calculus 2) or Analiza matematyczna II (Advanced calculus II)
-  - Algebra liniowa 2 (Linear algebra 2) or Algebra liniowa 2R (Linear algebra 2R)
-  - Programowanie 1 (Python) (Programming 1 in Python) — compulsory for everyone
-  - Topologia or Topologia R — compulsory except for those who have declared the teaching specialisation (they have a different list of courses) and those who choose the general module (a humanities course is recommended for them, though they can also take Topology)
-  - Przegląd aktuarialno-finansowy (actuarial and financial overview, as workshops) — compulsory for the actuarial and financial specialisation, an elective for everyone else
 
-  Details: the [Guide to the bachelor's curriculum (PDF, Polish)](/pliki/studia/przewodnik-mt-lic.pdf) and the [Mathematics — curriculum](/studia/matematyka#program) page.
+  - Analiza matematyczna 2 (Advanced calculus 2) or Analiza matematyczna II
+  (Advanced calculus II)
+
+  - Algebra liniowa 2 (Linear algebra 2) or Algebra liniowa 2R (Linear algebra
+  2R)
+
+  - Programowanie 1 (Python) (Programming 1 in Python) — compulsory for everyone
+
+  - Topologia or Topologia R — compulsory except for those who have declared the
+  teaching specialisation (they have a different list of courses) and those who
+  choose the general module (a humanities course is recommended for them, though
+  they can also take Topology)
+
+  - Przegląd aktuarialno-finansowy (actuarial and financial overview, as
+  workshops) — compulsory for the actuarial and financial specialisation, an
+  elective for everyone else
+
+
+  Details: the [Guide to the bachelor's curriculum (PDF,
+  Polish)](/pliki/studia/przewodnik-mt-lic.pdf) and the [Mathematics —
+  curriculum](/studia/matematyka#program) page.
+
 
   ### SIAD and ISIM
 
-  - **SIAD:** in semesters 1–2 — mathematical analysis and linear algebra (in a version for this programme), introduction to mathematics, Python programming and data visualisation, and the basic AI workshop. Classes are in the Institute's timetable (groups marked "tylko dla SIAD", i.e. SIAD students only). In the first semester you are enrolled by the teaching office. More: [AI in Data Science](/studia/siad).
-  - **ISIM:** the compulsory courses are Logic for Computer Science and Analiza matematyczna I; recommended ones include Algebra liniowa 1R. In the first semester you register for the Institute's courses yourself in USOSweb, and the tutors review your choices. Students admitted to both ISIM and mathematics did not take the qualifying test. More: [ISIM](/studia/isim).
+
+  - **SIAD:** in semesters 1–2 — mathematical analysis and linear algebra (in a
+  version for this programme), introduction to mathematics, Python programming
+  and data visualisation, and the basic AI workshop. Classes are in the
+  Institute's timetable (groups marked "tylko dla SIAD", i.e. SIAD students
+  only). In the first semester you are enrolled by the teaching office. More:
+  [AI in Data Science](/studia/siad).
+
+  - **ISIM:** the compulsory courses are Logic for Computer Science and Analiza
+  matematyczna I; recommended ones include Algebra liniowa 1R. In the first
+  semester you register for the Institute's courses yourself in USOSweb, and the
+  tutors review your choices. Students admitted to both ISIM and mathematics did
+  not take the qualifying test. More: [ISIM](/studia/isim).
+
 
   ## Standard or extended level? {#wersja-standardowa-czy-rozszerzona}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - **Standard level** courses are more elementary: more examples are presented and less emphasis is placed on theory. **Extended level** courses treat the material more deeply, place more emphasis on theory and require you to absorb new material faster.
-  - In the first semester you were assigned to a level on the basis of the qualifying test and the extended-level matura in mathematics (taking into account the declarations made during the test).
-  - **Switching from extended to standard** is possible for each course separately — via [form B3](https://forms.cloud.microsoft/e/h0HMFkuYvb). The lecturers of both versions set the deadline and announce it by the end of the second week of classes; you have to decide at the latest after the first test in the extended course.
-  - In semester 2 students almost always continue analysis and linear algebra at the same level. You can move to a less advanced level; a move in the other direction is very rare but allowed. A prerequisite of a standard course is also met by its extended version.
-  - Students who are even considering the *theoretical mathematics* specialisation should take all courses at the extended level from the start (and Topology in semester 2). The curricula of the other specialisations (except teaching) are similar in semesters 1–4, but differ slightly in the choice of standard or extended versions of some courses — see the [Guide to the bachelor's curriculum (PDF, Polish)](/pliki/studia/przewodnik-mt-lic.pdf).
-  - In USOSweb you can be registered for only one level of a given course at a time.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  > Your first-semester level and group apply only to first-semester courses. They do not limit your choice of courses in later semesters or your choice of specialisation.
+
+  - **Standard level** courses are more elementary: more examples are presented
+  and less emphasis is placed on theory. **Extended level** courses treat the
+  material more deeply, place more emphasis on theory and require you to absorb
+  new material faster.
+
+  - In the first semester you were assigned to a level on the basis of the
+  qualifying test and the extended-level matura in mathematics (taking into
+  account the declarations made during the test).
+
+  - **Switching from extended to standard** is possible for each course
+  separately — via [form B3](https://forms.cloud.microsoft/e/h0HMFkuYvb). The
+  lecturers of both versions set the deadline and announce it by the end of the
+  second week of classes; you have to decide at the latest after the first test
+  in the extended course.
+
+  - In semester 2 students almost always continue analysis and linear algebra at
+  the same level. You can move to a less advanced level; a move in the other
+  direction is very rare but allowed. A prerequisite of a standard course is
+  also met by its extended version.
+
+  - Students who are even considering the *theoretical mathematics*
+  specialisation should take all courses at the extended level from the start
+  (and Topology in semester 2). The curricula of the other specialisations
+  (except teaching) are similar in semesters 1–4, but differ slightly in the
+  choice of standard or extended versions of some courses — see the [Guide to
+  the bachelor's curriculum (PDF, Polish)](/pliki/studia/przewodnik-mt-lic.pdf).
+
+  - In USOSweb you can be registered for only one level of a given course at a
+  time.
+
+
+  > Your first-semester level and group apply only to first-semester courses.
+  They do not limit your choice of courses in later semesters or your choice of
+  specialisation.
+
 
   ## Course registration {#zapisy-na-zajęcia}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - **Semester 1:** mathematics and SIAD students are enrolled by the Institute's teaching office (the groups are visible in USOSweb: *Mój USOSweb* → *Grupy zajęciowe*). ISIM students register for the Institute's courses themselves in USOSweb.
-  - **From semester 2:** you register yourself in USOSweb, on a first come, first served basis. Registration starts 2–4 days before the semester; the detailed [registration schedule](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28) is announced in USOS.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  - **Semester 1:** mathematics and SIAD students are enrolled by the
+  Institute's teaching office (the groups are visible in USOSweb: *Mój USOSweb*
+  → *Grupy zajęciowe*). ISIM students register for the Institute's courses
+  themselves in USOSweb.
+
+  - **From semester 2:** you register yourself in USOSweb, on a first come,
+  first served basis. Registration starts 2–4 days before the semester; the
+  detailed [registration
+  schedule](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28)
+  is announced in USOS.
+
 
   | Round | When | What you can do |
+
   | --- | --- | --- |
-  | Round I (with queues) | 1–2 days before classes start | join a queue; the system then enrols people from the front of the queue until the places run out |
+
+  | Round I (with queues) | 1–2 days before classes start | join a queue; the
+  system then enrols people from the front of the queue until the places run out
+  |
+
   | Round II | first two weeks of the semester | register and withdraw freely |
-  | Round III | 1–2 days | register only for places freed up in round II; no withdrawals |
 
-  - Changes made by the teaching office (limits, new groups, manual enrolment) appear in USOSweb only on the next day — the data are migrated once a day, around midnight.
-  - After round II you can withdraw only by switching from an extended to a standard course (B3) or, **once per degree**, via form A1 — by 30 November (winter) or 30 April (summer).
-  - To take a course without meeting its prerequisites, submit form B1 before the semester; to join a full group — form B2 (from round II). Forms: [Classes and office hours](/studia/zajecia).
-  - Plan your timetable in *Mój USOSweb* → *Plany użytkownika* (User timetables), check the prerequisites of courses (in USOS, section *Założenia*) and do not take on too much.
-  - First-year students do not register for physical education in the first semester. Foreign language courses in the mathematics programme start in semester 3.
+  | Round III | 1–2 days | register only for places freed up in round II; no
+  withdrawals |
 
-  Rules: [Course registration rules at the Mathematical Institute (PDF, Polish)](https://www.math.uni.wroc.pl/sites/default/files/zasady-rejestracji.pdf).
 
-  ## Passing the first year (mathematics) {#zaliczenie-pierwszego-roku-matematyka}
+  - Changes made by the teaching office (limits, new groups, manual enrolment)
+  appear in USOSweb only on the next day — the data are migrated once a day,
+  around midnight.
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+  - After round II you can withdraw only by switching from an extended to a
+  standard course (B3) or, **once per degree**, via form A1 — by 30 November
+  (winter) or 30 April (summer).
 
-  To pass a course you need a positive grade in every form of classes — usually the exercise classes and the exam. The rules below are set by the Vice-Dean on the basis of the curriculum and resolutions of the Faculty Council.
+  - To take a course without meeting its prerequisites, submit form B1 before
+  the semester; to join a full group — form B2 (from round II). Forms: [Classes
+  and office hours](/studia/zajecia).
+
+  - Plan your timetable in *Mój USOSweb* → *Plany użytkownika* (User
+  timetables), check the prerequisites of courses (in USOS, section *Założenia*)
+  and do not take on too much.
+
+  - First-year students do not register for physical education in the first
+  semester. Foreign language courses in the mathematics programme start in
+  semester 3.
+
+
+  Rules: [Course registration rules at the Mathematical Institute (PDF,
+  Polish)](https://www.math.uni.wroc.pl/sites/default/files/zasady-rejestracji.pdf).
+
+
+  ## Passing the first year (mathematics)
+  {#zaliczenie-pierwszego-roku-matematyka}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  To pass a course you need a positive grade in every form of classes — usually
+  the exercise classes and the exam. The rules below are set by the Vice-Dean on
+  the basis of the curriculum and resolutions of the Faculty Council.
+
 
   ### After semester 1
 
+
   | Result | Decision |
+
   | --- | --- |
-  | Analiza matematyczna 1 (or I), Algebra liniowa 1 (or 1R) and Wstęp do matematyki (or R) passed, at least 28 ECTS | semester passed |
-  | only Analiza matematyczna 1 (or I) passed (minimum requirements) | semester passed; failed Algebra liniowa 1 and/or Wstęp do matematyki must be retaken in the next semester |
-  | Analiza matematyczna 1 (or I) not passed | removal from the list of students |
+
+  | Analiza matematyczna 1 (or I), Algebra liniowa 1 (or 1R) and Wstęp do
+  matematyki (or R) passed, at least 28 ECTS | semester passed |
+
+  | only Analiza matematyczna 1 (or I) passed (minimum requirements) | semester
+  passed; failed Algebra liniowa 1 and/or Wstęp do matematyki must be retaken in
+  the next semester |
+
+  | Analiza matematyczna 1 (or I) not passed | removal from the list of students
+  |
+
 
   ### After semester 2
 
+
   | Result | Decision |
+
   | --- | --- |
-  | at least 59 ECTS in total and Analiza matematyczna 1 and 2, Algebra liniowa 1 and 2 and Wstęp do matematyki passed (or their extended versions) | semester passed |
-  | at least 54 ECTS in total and the same courses passed | semester passed; the ECTS deficit must be made up in later semesters |
-  | Analiza matematyczna 1 and 2, Algebra liniowa 1 and Wstęp do matematyki passed (or their extended versions), but the conditions above not met | re-enrolment in semester 2 — requires an application at the Faculty Office; anyone without Algebra liniowa 2 (or 2R) must take Algebra liniowa 2 in the next semester |
+
+  | at least 59 ECTS in total and Analiza matematyczna 1 and 2, Algebra liniowa
+  1 and 2 and Wstęp do matematyki passed (or their extended versions) | semester
+  passed |
+
+  | at least 54 ECTS in total and the same courses passed | semester passed; the
+  ECTS deficit must be made up in later semesters |
+
+  | Analiza matematyczna 1 and 2, Algebra liniowa 1 and Wstęp do matematyki
+  passed (or their extended versions), but the conditions above not met |
+  re-enrolment in semester 2 — requires an application at the Faculty Office;
+  anyone without Algebra liniowa 2 (or 2R) must take Algebra liniowa 2 in the
+  next semester |
+
   | other cases | removal from the list of students |
 
-  > Students who pass the semester do not submit any applications. Students who meet the conditions for re-enrolment in semester 2 must submit an [application for re-enrolment (DOC)](https://wmi.uwr.edu.pl/wp-content/uploads/sites/288/2022/07/podanie_o_wpis_mat.doc) at the Faculty Office — failing to do so counts as failing the semester and is grounds for removal from the list of students.
 
-  - The re-enrolment rule does not apply to students who have failed a compulsory course twice or are taking semester 2 for the second time — they are usually removed from the list of students; in special cases the Dean considers a separate application individually.
-  - A student repeating semester 2 may register for courses of later years, but not for any course whose prerequisite is a course they have failed.
-  - When you retake a course, exercise classes or labs you have already passed remain valid — you attend only the lecture and take the exam (in USOS you register for group 99).
+  > Students who pass the semester do not submit any applications. Students who
+  meet the conditions for re-enrolment in semester 2 must submit an [application
+  for re-enrolment
+  (DOC)](https://wmi.uwr.edu.pl/wp-content/uploads/sites/288/2022/07/podanie_o_wpis_mat.doc)
+  at the Faculty Office — failing to do so counts as failing the semester and is
+  grounds for removal from the list of students.
+
+
+  - The re-enrolment rule does not apply to students who have failed a
+  compulsory course twice or are taking semester 2 for the second time — they
+  are usually removed from the list of students; in special cases the Dean
+  considers a separate application individually.
+
+  - A student repeating semester 2 may register for courses of later years, but
+  not for any course whose prerequisite is a course they have failed.
+
+  - When you retake a course, exercise classes or labs you have already passed
+  remain valid — you attend only the lecture and take the exam (in USOS you
+  register for group 99).
+
   - Cases not covered by these rules are decided individually by the Dean.
 
-  Documents: [decisions for students finishing semester 1 (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok1sem.pdf), [decisions for students finishing semester 2 (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok2sem.pdf). The deadline for applications and the rules for repeating a semester: [Student affairs](/studia/sprawy-studenckie).
 
-  These decisions apply to the mathematics programme. On ISIM you need at least 27 ECTS and the compulsory courses to pass semester 1 (see [ISIM](/studia/isim)); on SIAD the requirements are set by the programme's curriculum — if in doubt, ask the Faculty Office.
+  Documents: [decisions for students finishing semester 1
+  (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok1sem.pdf), [decisions for
+  students finishing semester 2
+  (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok2sem.pdf). The deadline for
+  applications and the rules for repeating a semester: [Student
+  affairs](/studia/sprawy-studenckie).
+
+
+  These decisions apply to the mathematics programme. On ISIM you need at least
+  27 ECTS and the compulsory courses to pass semester 1 (see
+  [ISIM](/studia/isim)); on SIAD the requirements are set by the programme's
+  curriculum — if in doubt, ask the Faculty Office.
+
 
   ## Classes and how to study {#jak-wyglądają-zajęcia-i-jak-się-uczyć}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - **Lecture** — the lecturer presents the theory with examples; you listen, take notes and ask questions (this is welcome).
-  - **Exercise classes** — solving problems from lists published online by the lecturer. You are expected to try to solve the problems before the class and to take an active part (at the board).
-  - **Konwersatorium** — an extra hour at the lecturer's disposal: a test for all groups, an additional exercise hour or extra material.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  - **Lecture** — the lecturer presents the theory with examples; you listen,
+  take notes and ask questions (this is welcome).
+
+  - **Exercise classes** — solving problems from lists published online by the
+  lecturer. You are expected to try to solve the problems before the class and
+  to take an active part (at the board).
+
+  - **Konwersatorium** — an extra hour at the lecturer's disposal: a test for
+  all groups, an additional exercise hour or extra material.
+
   - **Lab** — work in one of the computer labs.
 
-  In the first year the main courses (Analiza matematyczna 1, Algebra liniowa 1, Wstęp do matematyki) have frequent written tests (*kolokwia*). The tests are scored and the exercise-class grade is based on the total score (activity can only raise a grade that is already positive). The grading scale is 2, 3, 3.5, 4, 4.5, 5; 2 is a fail. In principle there is no procedure for retaking a single test — you simply have to do better in the next one (although some courses have a resit test at the end of the semester). Lecturers give the detailed rules at the beginning of the course.
 
-  Only students who have passed the exercise classes may take the **exam** in the exam session. If you fail it, you have a second attempt in the resit session (in winter right after the main session, in summer at the beginning of September). Failing the resit means failing the course.
+  In the first year the main courses (Analiza matematyczna 1, Algebra liniowa 1,
+  Wstęp do matematyki) have frequent written tests (*kolokwia*). The tests are
+  scored and the exercise-class grade is based on the total score (activity can
+  only raise a grade that is already positive). The grading scale is 2, 3, 3.5,
+  4, 4.5, 5; 2 is a fail. In principle there is no procedure for retaking a
+  single test — you simply have to do better in the next one (although some
+  courses have a resit test at the end of the semester). Lecturers give the
+  detailed rules at the beginning of the course.
 
-  > Failing the same compulsory course twice usually results in removal from the list of students, and repeating a course has to be paid for.
 
-  The Institute does not use the week parity shown in USOS but **day colours**: for classes held every other week, one group meets on orange days and the other on blue days — see [Day colours](/studia/rok-akademicki#kolory-dni).
+  Only students who have passed the exercise classes may take the **exam** in
+  the exam session. If you fail it, you have a second attempt in the resit
+  session (in winter right after the main session, in summer at the beginning of
+  September). Failing the resit means failing the course.
+
+
+  > Failing the same compulsory course twice usually results in removal from the
+  list of students, and repeating a course has to be paid for.
+
+
+  The Institute does not use the week parity shown in USOS but **day colours**:
+  for classes held every other week, one group meets on orange days and the
+  other on blue days — see [Day colours](/studia/rok-akademicki#kolory-dni).
+
 
   Advice from the guide:
 
-  - Plan **20–25 hours a week** of independent work — roughly as much as you spend in class.
-  - Attend lectures and exercise classes (not only the tests), and come prepared: revise the definitions and theorems from the previous lecture and work on the problem list yourself before the class.
-  - Aim to understand, not to memorise solutions — the question "why is it so?" matters more than "how do I do it?". There are few routine methods in university mathematics.
-  - If you get stuck, keep trying — an honest attempt teaches you more than copying someone else's solution, and at worst you will know what to ask about.
+
+  - Plan **20–25 hours a week** of independent work — roughly as much as you
+  spend in class.
+
+  - Attend lectures and exercise classes (not only the tests), and come
+  prepared: revise the definitions and theorems from the previous lecture and
+  work on the problem list yourself before the class.
+
+  - Aim to understand, not to memorise solutions — the question "why is it so?"
+  matters more than "how do I do it?". There are few routine methods in
+  university mathematics.
+
+  - If you get stuck, keep trying — an honest attempt teaches you more than
+  copying someone else's solution, and at worst you will know what to ask about.
+
   - Ask questions — in class, during office hours and in the tutoring room.
-  - Be careful with AI tools: having a language model solve the problem list will not teach you mathematical thinking, and it will not help you in tests and exams.
-  - Mathematics is learned in a spiral — first-year topics come back in later years, so the goal is understanding, not just passing the exam.
+
+  - Be careful with AI tools: having a language model solve the problem list
+  will not teach you mathematical thinking, and it will not help you in tests
+  and exams.
+
+  - Mathematics is learned in a spiral — first-year topics come back in later
+  years, so the goal is understanding, not just passing the exam.
+
 
   ## Support {#wsparcie}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - **Tutoring room** (room 202, level 200) — a room for studying together, where senior students (tutors) help with problems. In the winter semester of 2026/27 it has been open since 19 October — [tutors' schedule](/studia/tutornia).
-  - **Office hours** — every member of the teaching staff has two hours of office hours a week (doctoral students — one hour). The easiest is to go to your lecturer or exercise-class teacher; come prepared and know what you do not understand. Schedule: [Office hours](/studia/zajecia#konsultacje).
-  - **Year coordinator** and **Prof. Ewa Damek** — see [Year coordinator and key people](#opiekun-roku-i-ważne-osoby).
-  - **Lecture notes** — free lecture notes and problem collections, including for Analiza matematyczna 1–2 and Wstęp do matematyki: [Lecture notes](/studia/skrypty).
-  - **Preparatory course** — before the start of the academic year the Faculty runs a preparatory course for admitted students (in 2026 from 25 September): [drop-in.cs.uni.wroc.pl](https://drop-in.cs.uni.wroc.pl/).
-  - **Psychological support, the Support and Accessibility Office, ombudspersons** — [Student affairs — support](/studia/sprawy-studenckie#wsparcie).
-  - **Scholarships** — [Student affairs — scholarships](/studia/sprawy-studenckie#stypendia-i-pomoc-materialna).
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  - **Tutoring room** (room 202, level 200) — a room for studying together,
+  where senior students (tutors) help with problems. In the winter semester of
+  2026/27 it has been open since 19 October — [tutors'
+  schedule](/studia/tutornia).
+
+  - **Office hours** — every member of the teaching staff has two hours of
+  office hours a week (doctoral students — one hour). The easiest is to go to
+  your lecturer or exercise-class teacher; come prepared and know what you do
+  not understand. Schedule: [Office hours](/studia/zajecia#konsultacje).
+
+  - **Year coordinator** and **Prof. Ewa Damek** — see [Year coordinator and key
+  people](#opiekun-roku-i-ważne-osoby).
+
+  - **Lecture notes** — free lecture notes and problem collections, including
+  for Analiza matematyczna 1–2 and Wstęp do matematyki: [Lecture
+  notes](/studia/skrypty).
+
+  - **Preparatory course** — before the start of the academic year the Faculty
+  runs a preparatory course for admitted students (in 2026 from 25 September):
+  [drop-in.cs.uni.wroc.pl](https://drop-in.cs.uni.wroc.pl/).
+
+  - **Psychological support, the Support and Accessibility Office,
+  ombudspersons** — [Student affairs —
+  support](/studia/sprawy-studenckie#wsparcie).
+
+  - **Scholarships** — [Student affairs —
+  scholarships](/studia/sprawy-studenckie#stypendia-i-pomoc-materialna).
+
 
   ## Student clubs and student government {#koła-naukowe-i-samorząd}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - [Theoretical Mathematicians' Club](https://www.facebook.com/knmtuwr) (Koło Naukowe Matematyków Teoretyków) — among others co-organises the school [Baby Steps Beyond the Horizon](/aktualnosci/2026-07-14-szkola-baby-steps-beyond-the-horizon).
-  - [Applied Mathematics Club](https://www.facebook.com/KNZM.UWr/) (Koło Naukowe Zastosowań Matematyki).
-  - **Faculty Student Government Council (WRSS WMI)** — [wrsswmi@uniwroc.onmicrosoft.com](mailto:wrsswmi@uniwroc.onmicrosoft.com), [Facebook](https://www.facebook.com/WRSSWMI/). A year or group is represented by its elected *starosta* (class representative).
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  - [Theoretical Mathematicians' Club](https://www.facebook.com/knmtuwr) (Koło
+  Naukowe Matematyków Teoretyków) — among others co-organises the school [Baby
+  Steps Beyond the
+  Horizon](/aktualnosci/2026-07-14-szkola-baby-steps-beyond-the-horizon).
+
+  - [Applied Mathematics Club](https://www.facebook.com/KNZM.UWr/) (Koło Naukowe
+  Zastosowań Matematyki).
+
+  - **Faculty Student Government Council (WRSS WMI)** —
+  [wrsswmi@uniwroc.onmicrosoft.com](mailto:wrsswmi@uniwroc.onmicrosoft.com),
+  [Facebook](https://www.facebook.com/WRSSWMI/). A year or group is represented
+  by its elected *starosta* (class representative).
+
 
   More: [Student affairs](/studia/sprawy-studenckie).
 
-  ## Worth knowing now: languages and specialisations {#warto-wiedzieć-już-teraz-języki-i-specjalności}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+  ## Worth knowing now: languages and specialisations
+  {#warto-wiedzieć-już-teraz-języki-i-specjalności}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
 
   ### Foreign languages (mathematics)
 
-  - Language courses start in **semester 3** and are run by the [School of Foreign Languages (SPNJO)](https://spnjo.uwr.edu.pl/). They must end with an exam at level **B2 II**.
-  - You choose the language yourself (English, French, Spanish, German, Russian or Italian). The chosen language becomes compulsory and cannot be changed later.
-  - A placement test decides where you start: below B1 — you must make up the gap on your own; B2 I or B2 II — you start at that level; C1 I — you may be exempt from classes, but you must pass the final exam (B2 II).
-  - The University provides three semesters of free tuition. Unused free hours can be used to learn another language.
-  - You may be exempt from classes and/or the final exam on the basis of certain [documents listed by SPNJO](https://spnjo.uwr.edu.pl/studenci-studiow-stacjonarnych/zwolnienia-z-lektoratu/) — this must be reported before the placement test.
 
-  > The basic language of mathematical studies is English: the specialisations *data analysis*, *applied mathematics*, *actuarial and financial mathematics* and *theoretical mathematics* require **English**, and *mathematics teaching* — English or German. With a different choice you follow the general module and graduate without a named specialisation.
+  - Language courses start in **semester 3** and are run by the [School of
+  Foreign Languages (SPNJO)](https://spnjo.uwr.edu.pl/). They must end with an
+  exam at level **B2 II**.
 
-  University rules: [foreign language courses (BIP, Polish)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437).
+  - You choose the language yourself (English, French, Spanish, German, Russian
+  or Italian). The chosen language becomes compulsory and cannot be changed
+  later.
+
+  - A placement test decides where you start: below B1 — you must make up the
+  gap on your own; B2 I or B2 II — you start at that level; C1 I — you may be
+  exempt from classes, but you must pass the final exam (B2 II).
+
+  - The University provides three semesters of free tuition. Unused free hours
+  can be used to learn another language.
+
+  - You may be exempt from classes and/or the final exam on the basis of certain
+  [documents listed by
+  SPNJO](https://spnjo.uwr.edu.pl/studenci-studiow-stacjonarnych/zwolnienia-z-lektoratu/)
+  — this must be reported before the placement test.
+
+
+  > The basic language of mathematical studies is English: the specialisations
+  *data analysis*, *applied mathematics*, *actuarial and financial mathematics*
+  and *theoretical mathematics* require **English**, and *mathematics teaching*
+  — English or German. With a different choice you follow the general module and
+  graduate without a named specialisation.
+
+
+  University rules: [foreign language courses (BIP,
+  Polish)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437).
+
 
   ### Specialisations (mathematics)
 
-  - There are five specialisations: data analysis, applied mathematics, actuarial and financial mathematics, theoretical mathematics and mathematics teaching; you can also study without a specialisation (the general path).
-  - You declare your specialisation by the end of semester 4 (form C2, by 30 June). The exception is **mathematics teaching** — you declare it by **31 December of semester 1** (form C1). You can change your declaration until the end of your studies.
-  - It is worth preparing for the decision from the beginning of semester 2. To work as a teacher you need a master's degree, so you have to complete both the bachelor's and the master's programme.
 
-  Details: [Mathematics — specialisations](/studia/matematyka#specjalnosci) and [deadlines and forms](/studia/matematyka#terminy).
+  - There are five specialisations: data analysis, applied mathematics,
+  actuarial and financial mathematics, theoretical mathematics and mathematics
+  teaching; you can also study without a specialisation (the general path).
+
+  - You declare your specialisation by the end of semester 4 (form C2, by 30
+  June). The exception is **mathematics teaching** — you declare it by **31
+  December of semester 1** (form C1). You can change your declaration until the
+  end of your studies.
+
+  - It is worth preparing for the decision from the beginning of semester 2. To
+  work as a teacher you need a master's degree, so you have to complete both the
+  bachelor's and the master's programme.
+
+
+  Details: [Mathematics — specialisations](/studia/matematyka#specjalnosci) and
+  [deadlines and forms](/studia/matematyka#terminy).
+
 
   ## The Institute building {#budynek-instytutu}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  The Institute (pl. Grunwaldzki 2) has two parts. In the one you enter from the street there are seminar rooms and staff offices; it is divided into half-floors called levels, served by a lift. Room numbers match the level they are on. You may go anywhere — no area is off-limits for students.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  The Institute (pl. Grunwaldzki 2) has two parts. In the one you enter from the
+  street there are seminar rooms and staff offices; it is divided into
+  half-floors called levels, served by a lift. Room numbers match the level they
+  are on. You may go anywhere — no area is off-limits for students.
+
 
   | Place | Where |
-  | --- | --- |
-  | Porter's desk, tutoring room (202) | level 200 (car-park level) |
-  | Teaching office (room 315) | level 300 |
-  | Computer labs, passage to the lecture-hall part | level 400 |
-  | Teaching rooms (600s) | level 600 |
-  | Faculty Library named after Prof. Kazimierz Urbanik | level 800 |
-  | Lecture halls HS (Hugo Steinhaus auditorium) and WS | lecture-hall part, upper level |
-  | Lecture halls A, B and EM | lecture-hall part, lower level |
-  | Faculty Office (dziekanat WMI) | through the connector next to room A, in the Institute of Computer Science building (ul. Joliot-Curie 15) |
 
-  The library is open Monday to Thursday 9:00–18:00 and on Friday 9:00–17:00. The reading room also has computer workstations for readers.
+  | --- | --- |
+
+  | Porter's desk, tutoring room (202) | level 200 (car-park level) |
+
+  | Teaching office (room 315) | level 300 |
+
+  | Computer labs, passage to the lecture-hall part | level 400 |
+
+  | Teaching rooms (600s) | level 600 |
+
+  | Faculty Library named after Prof. Kazimierz Urbanik | level 800 |
+
+  | Lecture halls HS (Hugo Steinhaus auditorium) and WS | lecture-hall part,
+  upper level |
+
+  | Lecture halls A, B and EM | lecture-hall part, lower level |
+
+  | Faculty Office (dziekanat WMI) | through the connector next to room A, in
+  the Institute of Computer Science building (ul. Joliot-Curie 15) |
+
+
+  The library is open Monday to Thursday 9:00–18:00 and on Friday 9:00–17:00.
+  The reading room also has computer workstations for readers.
+
 
   ## Orientation day 2026 {#dzień-adaptacyjny-2026}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  The orientation day for first-year students took place on Tuesday **29 September 2026**:
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  - **9:00** — compulsory qualifying test for mathematics (hall HS). Its results were used only to assign students to levels (standard or extended) and exercise groups in semester 1. Olympiad laureates and finalists and students admitted to both ISIM and mathematics were exempt.
-  - **12:00** — matriculation in the Leopoldina Hall (Main Building, pl. Uniwersytecki 1): the formal admission to the student body combined with taking the oath. You acquire student rights at the moment of matriculation and taking the oath (§ 1 of the Study Regulations).
-  - **14:00** — at the Institute: a meeting with the Institute's management (for mathematics also with the year coordinator and the Dean's representatives for safety and for equal treatment), followed by a meeting with senior students (mathematics in hall HS; SIAD first in hall EM, then in HS).
 
-  Programmes: [mathematics (PDF)](/pliki/studia/pierwszy-rok/adapt2026_matematyka.pdf), [AI in data science (PDF)](/pliki/studia/pierwszy-rok/adapt2026_siad.pdf). See also: [Welcome, first-year students](/aktualnosci/2026-10-01-witamy-studentow-pierwszego-roku).
+  The orientation day for first-year students took place on Tuesday **29
+  September 2026**:
+
+
+  - **9:00** — compulsory qualifying test for mathematics (hall HS). Its results
+  were used only to assign students to levels (standard or extended) and
+  exercise groups in semester 1. Olympiad laureates and finalists and students
+  admitted to both ISIM and mathematics were exempt.
+
+  - **12:00** — matriculation in the Leopoldina Hall (Main Building, pl.
+  Uniwersytecki 1): the formal admission to the student body combined with
+  taking the oath. You acquire student rights at the moment of matriculation and
+  taking the oath (§ 1 of the Study Regulations).
+
+  - **14:00** — at the Institute: a meeting with the Institute's management (for
+  mathematics also with the year coordinator and the Dean's representatives for
+  safety and for equal treatment), followed by a meeting with senior students
+  (mathematics in hall HS; SIAD first in hall EM, then in HS).
+
+
+  Programmes: [mathematics
+  (PDF)](/pliki/studia/pierwszy-rok/adapt2026_matematyka.pdf), [AI in data
+  science (PDF)](/pliki/studia/pierwszy-rok/adapt2026_siad.pdf). See also:
+  [Welcome, first-year
+  students](/aktualnosci/2026-10-01-witamy-studentow-pierwszego-roku).
+
 
   ## FAQ {#pytania-i-odpowiedzi}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  **Which group am I in?** Check USOSweb: *Mój USOSweb* → *Grupy zajęciowe*. In semester 1 mathematics and SIAD students are assigned to groups by the teaching office.
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
 
-  **I am at the extended level and it is too hard. What can I do?** You can switch to the standard version of each course separately via form B3 — by the deadline announced by the lecturers (at the latest after the first test). See [Standard or extended level?](#wersja-standardowa-czy-rozszerzona)
 
-  **Does my first-semester level affect my choice of specialisation?** No. The assignment applies only to first-semester courses.
+  **Which group am I in?** Check USOSweb: *Mój USOSweb* → *Grupy zajęciowe*. In
+  semester 1 mathematics and SIAD students are assigned to groups by the
+  teaching office.
 
-  **What are orange and blue days?** The Institute uses day colours instead of the week parity shown in USOS — see [Day colours](/studia/rok-akademicki#kolory-dni).
 
-  **My test went badly. Can I retake it?** In principle there are no retakes of individual tests — you have to do better in the next one. Some lecturers hold a resit test at the end of the semester; the rules are given at the beginning of the course.
+  **I am at the extended level and it is too hard. What can I do?** You can
+  switch to the standard version of each course separately via form B3 — by the
+  deadline announced by the lecturers (at the latest after the first test). See
+  [Standard or extended level?](#wersja-standardowa-czy-rozszerzona)
 
-  **Do I register for physical education and a language course in the first year?** You do not register for physical education in the first semester. Language courses in the mathematics programme start in semester 3.
 
-  **When do I choose my specialisation?** By the end of semester 4; mathematics teaching — by 31 December of semester 1. See [Specialisations](#specialisations-mathematics).
+  **Does my first-semester level affect my choice of specialisation?** No. The
+  assignment applies only to first-semester courses.
 
-  **Who should I write to when I do not know what to do?** To the year coordinator, Dr Jan Kraszewski ([jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl)). If he does not know the answer, he knows who does.
+
+  **What are orange and blue days?** The Institute uses day colours instead of
+  the week parity shown in USOS — see [Day
+  colours](/studia/rok-akademicki#kolory-dni).
+
+
+  **My test went badly. Can I retake it?** In principle there are no retakes of
+  individual tests — you have to do better in the next one. Some lecturers hold
+  a resit test at the end of the semester; the rules are given at the beginning
+  of the course.
+
+
+  **Do I register for physical education and a language course in the first
+  year?** You do not register for physical education in the first semester.
+  Language courses in the mathematics programme start in semester 3.
+
+
+  **When do I choose my specialisation?** By the end of semester 4; mathematics
+  teaching — by 31 December of semester 1. See
+  [Specialisations](#specialisations-mathematics).
+
+
+  **Who should I write to when I do not know what to do?** To the year
+  coordinator, Dr Jan Kraszewski
+  ([jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl)). If he does
+  not know the answer, he knows who does.
+
 
   ## Documents {#dokumenty}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - [Guide for new mathematics students, 2026 (PDF, Polish)](/pliki/studia/pierwszy-rok/poradnik_26_27.pdf)
-  - [First-semester timetable for mathematics, 2026/27 (PDF)](/pliki/studia/pierwszy-rok/plan_26_27z_popr3.pdf)
-  - [Decisions for first-year mathematics students finishing semester 1 (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok1sem.pdf)
-  - [Decisions for first-year mathematics students finishing semester 2 (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok2sem.pdf)
-  - [Guide to the bachelor's curriculum (PDF, Polish)](/pliki/studia/przewodnik-mt-lic.pdf)
-  - [Course registration rules (PDF, Polish)](https://www.math.uni.wroc.pl/sites/default/files/zasady-rejestracji.pdf)
-  - [University rules for foreign language courses (BIP, Polish)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437)
-  - [Study Regulations of the University of Wrocław (Polish)](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf)
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  - [Guide for new mathematics students, 2026 (PDF,
+  Polish)](/pliki/studia/pierwszy-rok/poradnik_26_27.pdf)
+
+  - [First-semester timetable for mathematics, 2026/27
+  (PDF)](/pliki/studia/pierwszy-rok/plan_26_27z_popr3.pdf)
+
+  - [Decisions for first-year mathematics students finishing semester 1
+  (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok1sem.pdf)
+
+  - [Decisions for first-year mathematics students finishing semester 2
+  (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok2sem.pdf)
+
+  - [Guide to the bachelor's curriculum (PDF,
+  Polish)](/pliki/studia/przewodnik-mt-lic.pdf)
+
+  - [Course registration rules (PDF,
+  Polish)](https://www.math.uni.wroc.pl/sites/default/files/zasady-rejestracji.pdf)
+
+  - [University rules for foreign language courses (BIP,
+  Polish)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437)
+
+  - [Study Regulations of the University of Wrocław
+  (Polish)](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf)
+
 
   ## Contact {#kontakt}
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-  - **First-year coordinator:** Dr Jan Kraszewski, room 703, [jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl).
-  - **Teaching office of the Mathematical Institute** (room 315) — registration and withdrawals, timetable, declarations: Justyna Jędrzejewska-Idczak, tel. 71 375 7436, [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl).
-  - **Faculty Office (dziekanat WMI)** — ul. Joliot-Curie 15, open Monday–Thursday 11:00–14:00 (closed on Fridays), [dziekanat.wmi@uwr.edu.pl](mailto:dziekanat.wmi@uwr.edu.pl), tel. 71 375 7890:
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  - **First-year coordinator:** Dr Jan Kraszewski, room 703,
+  [jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl).
+
+  - **Teaching office of the Mathematical Institute** (room 315) — registration
+  and withdrawals, timetable, declarations: Justyna Jędrzejewska-Idczak, tel. 71
+  375 7436,
+  [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl).
+
+  - **Faculty Office (dziekanat WMI)** — ul. Joliot-Curie 15, open
+  Monday–Thursday 11:00–14:00 (closed on Fridays),
+  [dziekanat.wmi@uwr.edu.pl](mailto:dziekanat.wmi@uwr.edu.pl), tel. 71 375 7890:
     - mathematics, bachelor's — Krystyna Piekarska, MSc, tel. 71 375 7893, [Krystyna.Piekarska@uwr.edu.pl](mailto:Krystyna.Piekarska@uwr.edu.pl),
     - SIAD — Monika Retmaniak, MSc, [monika.retmaniak@uwr.edu.pl](mailto:monika.retmaniak@uwr.edu.pl),
     - ISIM — Joanna Jędrzejkowska, MSc, tel. 71 375 7892, [Joanna.Jedrzejkowska@uwr.edu.pl](mailto:Joanna.Jedrzejkowska@uwr.edu.pl).
 
-  Worth following regularly: the news on the Institute's home page, this page, the [Institute's Facebook page](https://www.facebook.com/IMUWr), the [Mathematics](/studia/matematyka) page and the [Classes and office hours](/studia/zajecia) page.
-opublikowany: true
+  Worth following regularly: the news on the Institute's home page, this page,
+  the [Institute's Facebook page](https://www.facebook.com/IMUWr), the
+  [Mathematics](/studia/matematyka) page and the [Classes and office
+  hours](/studia/zajecia) page.
 format_tresci: jawne
+opis: >-
+  Przewodnik dla osób zaczynających studia w Instytucie Matematycznym
+  (matematyka, SIAD, ISIM): pierwsze kroki, opiekun roku, przedmioty i zapisy,
+  zaliczenie roku, terminy i wsparcie.
+opis_en: >-
+  A guide for students starting their studies at the Mathematical Institute
+  (mathematics, AI in Data Science, ISIM): first steps, the year coordinator,
+  courses and registration, passing the first year, key dates and support.
+haslo: Pierwsze kroki na studiach
+haslo_en: Your first steps at university
+osoby_ze_spisu: []
 ---
 <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
 
@@ -418,31 +983,6 @@ Opiekun roku to pierwsza osoba, do której warto zwracać się z pytaniami i pro
 | Tutorzy ISIM | zob. [stronę ISIM](/studia/isim#kontakt) | wybór przedmiotów na ISIM |
 
 Dane kontaktowe sekretariatu dydaktycznego i dziekanatu są w sekcji [Kontakt](#kontakt).
-
-## Ważne terminy (semestr zimowy 2026/27) {#ważne-terminy-semestr-zimowy-202627}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-| Termin | Co |
-| --- | --- |
-| 29.09.2026 | dzień adaptacyjny i immatrykulacja (odbyły się) |
-| 1.10.2026 | uroczysta inauguracja roku akademickiego |
-| 2.10.2026 | początek zajęć |
-| w ciągu 14 dni od rozpoczęcia semestru | ślubowanie i oświadczenie w USOSweb |
-| do końca 2. tygodnia zajęć | wykładowcy ogłaszają termin przejścia z wersji rozszerzonej na standardową (formularz B3) |
-| 19.10.2026 | początek działania tutorni |
-| **31.10.2026** | **koniec szkolenia BHP** |
-| 12.11 i 13.11.2026 | dni rektorskie (13.11 — Święto Uniwersytetu) |
-| 30.11.2026 | ostatni dzień na wypisanie się z przedmiotu (formularz A1, raz na studiach) |
-| 18.12.2026 (piątek) | odbywają się zajęcia środowe |
-| 21.12.2026 – 6.01.2027 | przerwa świąteczna |
-| 31.12.2026 | deklaracja specjalności nauczycielskiej (formularz C1) |
-| 5.02.2027 | koniec zajęć |
-| 6.02 – 16.02.2027 | sesja egzaminacyjna |
-| 17.02 – 23.02.2027 | sesja poprawkowa |
-| 24.02.2027 | początek semestru letniego (zapisy na 2. semestr ruszają 2–4 dni wcześniej) |
-
-Pełny kalendarz roku: [Rok akademicki](/studia/rok-akademicki).
 
 ### Egzaminy pierwszego roku
 
@@ -509,26 +1049,6 @@ Szczegóły: [Przewodnik po programie studiów I stopnia (PDF)](/pliki/studia/pr
 
 > Przydział do poziomu i grupy na 1. semestrze dotyczy wyłącznie przedmiotów pierwszego semestru. Nie ogranicza wyboru przedmiotów na kolejnych semestrach ani wyboru specjalności.
 
-## Zapisy na zajęcia {#zapisy-na-zajęcia}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-- **Semestr 1:** studentów matematyki i SIAD zapisuje na zajęcia sekretariat dydaktyczny Instytutu (grupy widać w USOSweb: *Mój USOSweb* → *Grupy zajęciowe*). Studenci ISIM zapisują się na zajęcia Instytutu sami, w USOSweb.
-- **Od 2. semestru:** zapisujesz się sam w USOSweb, według zasady „kto pierwszy, ten lepszy”. Rejestracja rusza 2–4 dni przed rozpoczęciem semestru; szczegółowy [harmonogram rejestracji](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28) jest ogłaszany w USOS.
-
-| Tura | Kiedy | Co można |
-| --- | --- | --- |
-| I tura (z kolejkami) | 1–2 dni przed rozpoczęciem zajęć | ustawić się w kolejce; potem system zapisuje osoby z początku kolejki do wyczerpania limitu miejsc |
-| II tura | pierwsze dwa tygodnie semestru | swobodnie zapisywać się i wypisywać |
-| III tura | 1–2 dni | zapisać się tylko na miejsca zwolnione w II turze; bez wypisów |
-
-- Zmiany wprowadzone przez sekretariat (limity, nowe grupy, ręczne dopisanie) są widoczne w USOSweb dopiero następnego dnia — dane migrują raz na dobę, około północy.
-- Po II turze można się wypisać tylko przez przejście z wersji rozszerzonej na standardową (B3) albo — **raz na studiach danego stopnia** — na formularzu A1, do 30 listopada (zima) lub 30 kwietnia (lato).
-- Zapis na przedmiot bez spełnionych wymogów wstępnych — formularz B1 przed rozpoczęciem semestru; zapis ponad limit miejsc — formularz B2 (od II tury). Formularze: [Zajęcia i konsultacje](/studia/zajecia).
-- Plan ułożysz w *Mój USOSweb* → *Plany użytkownika*. Sprawdzaj wymagania wstępne przedmiotów (w USOS, sekcja *Założenia*) i nie bierz na siebie zbyt wiele.
-- Na 1. semestrze nie zapisujesz się na wychowanie fizyczne. Lektoraty na kierunku matematyka zaczynają się na 3. semestrze.
-
-Zasady: [Zasady rejestracji na przedmioty w Instytucie Matematycznym (PDF)](https://www.math.uni.wroc.pl/sites/default/files/zasady-rejestracji.pdf).
 
 ## Zaliczenie pierwszego roku (matematyka) {#zaliczenie-pierwszego-roku-matematyka}
 
