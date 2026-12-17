@@ -725,7 +725,7 @@ Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie �
 | II (bez kolejek) | pierwsze dwa tygodnie semestru | zapisywać się bezpośrednio do grup z wolnymi miejscami i swobodnie się wypisywać |
 | III (bez kolejek) | 1–2 dni | tylko zapisać się na wolne miejsca — wypisać się już nie można |
 
-> **Uwaga:** odrzucenie wniosku o wpis na jedną z form zajęć oznacza odrzucenie wniosku o wpis na cały przedmiot — np. brak miejsca w grupie laboratoryjnej powoduje odrzucenie także wpisu do grupy ćwiczeniowej. Po zamknięciu II tury wypisać się z przedmiotu można już tylko w sytuacjach opisanych w części [Formularze](#formularze).
+> **Uwaga:** odrzucenie wniosku o wpis na jedną z form zajęć oznacza odrzucenie wniosku o wpis na cały przedmiot, np. brak miejsca w grupie laboratoryjnej powoduje odrzucenie także wpisu do grupy ćwiczeniowej. 
 
 > **Uwaga:** student powtarzający przedmiot, z [ważnym zaliczeniem ćwiczeń/laboratorium](/studia/sprawy-studenckie#powtarzanie-przedmiotu) rejestruje się do grupy nr 99 (USOS nie pozwala zarejestrować się tylko na część zajęć w ramach przedmiotu).
 
