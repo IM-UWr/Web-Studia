@@ -780,7 +780,7 @@ Nie można uzyskać punktów ECTS za obie wersje tego samego przedmiotu.
 
 ### Zmiana wersji rozszerzonej na standardową
 
-Student kierunku *matematyka* lub ISIM może przenieść się z rozszerzonej na standardową wersję przedmiotu obowiązkowego także po zamknięciu zapisów: składa [Formularz B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) w terminie ustalonym wspólnie przez wykładowców obu wersji i ogłoszonym do końca drugiego tygodnia zajęć. Taka zmiana nie wykorzystuje jednorazowego prawa do wypisania się z przedmiotu (A1/A2).
+Można przenieść się z rozszerzonej na standardową wersję przedmiotu także po zamknięciu zapisów, składając [Formularz B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) . Termin przenosin ogłasza w ciągu 2 tygodni od rozpoczęcia zajęć wykładowca wersji rozszerzonej przedmiotu (po konsultacji z wykładowcą wersji standardowej). 
 
 ## Formularze {#formularze}
 
@@ -821,14 +821,6 @@ Terminy egzaminów z wykładów dla studentów semestrów 1–3 studiów licencj
 - [harmonogram sesji poprawkowej, luty 2027 (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf)
 
 Terminy egzaminów z wykładów nieujętych w tych harmonogramach ogłasza wykładowca. W harmonogramach są też terminy pisemnych egzaminów licencjackiego i magisterskiego — więcej na stronie [Egzaminy i dyplom](/studia/egzaminy-i-dyplom).
-
-### Najważniejsze zasady (Regulamin studiów)
-
-- W ciągu 14 dni od rozpoczęcia zajęć prowadzący podaje formę zaliczenia i wymagania (§ 20).
-- Do egzaminu dopuszczeni są tylko studenci, którzy zaliczyli pozostałe formy zajęć (ćwiczenia, laboratoria). Zajęcia niekończące się egzaminem zalicza się przed rozpoczęciem sesji (§ 31).
-- Przysługują Ci dwa terminy: podstawowy w sesji egzaminacyjnej i poprawkowy w sesji poprawkowej. Jeśli zdasz w terminie podstawowym, nie możesz przystąpić do poprawkowego. Wcześniejszy termin egzaminu jest możliwy na zasadach ustalonych przez egzaminatora (§ 34).
-- Jeśli usprawiedliwisz nieobecność na egzaminie, egzaminator wyznacza nowy termin; za zgodą dziekana egzaminy mogą się odbyć do 10 dni po zakończeniu sesji (§ 34).
-- Sprawdzaj oceny w USOSweb, a błędną lub brakującą ocenę zgłoś prowadzącemu w ciągu 3 dni roboczych. Odwołania i inne procedury: [Sprawy studenckie](/studia/sprawy-studenckie).
 
 ## E-learning {#e-learning}
 
