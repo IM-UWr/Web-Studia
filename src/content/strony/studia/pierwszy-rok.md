@@ -958,14 +958,6 @@ Przewodnik dla osób zaczynających studia licencjackie w Instytucie Matematyczn
 8. **Załóż konto biblioteczne** — przejdź [szkolenie biblioteczne](https://wmi.uwr.edu.pl/biblioteka-wydzialowa-szkolenie/) (kurs na platformie e-learningowej i test; klucz dostępu podano na stronie szkolenia).
 9. **Odbierz kluczyk do szafki** na portierni. Zazwyczaj jedna szafka przypada na dwie osoby.
 
-| Konto | Do czego | Jak się zalogować |
-| --- | --- | --- |
-| USOSweb | grupy, oceny, zapisy od 2. semestru, ślubowanie, decyzje | konto aktywowane z maila z IRK |
-| Office 365 (poczta @uwr.edu.pl) | oficjalna korespondencja | dane z maila aktywacyjnego |
-| eduroam | Wi-Fi na uczelni i na innych uczelniach | `numer_indeksu@uwr.edu.pl` + hasło z Office 365 |
-| Sieć studencka Instytutu | komputery w pracowniach komputerowych | login i hasło przesyłane mailem studentom matematyki ([szczegóły](/instytut/infrastruktura-informatyczna/im-home)) |
-| Konto biblioteczne | wypożyczenia w bibliotekach UWr | po szkoleniu bibliotecznym |
-
 ## Kanały komunikacji {#komunikacja}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -977,6 +969,16 @@ Przewodnik dla osób zaczynających studia licencjackie w Instytucie Matematyczn
 > **Pamiętaj:** komunikaty przekazane przez USOS lub na uczelnianą pocztę są wiążące, jeśli zostały umieszczone co najmniej 3 dni robocze przed sytuacją, której dotyczą (§ 7 Regulaminu studiów). Sprawdzaj na bieżąco swoje dane, oceny, stypendia i płatności w USOS, a o zmianie nazwiska, adresu lub sytuacji materialnej zawiadom dziekanat w ciągu 14 dni (§ 9).
 
 Legitymacja studencka potwierdza status studenta. Absolwent studiów I stopnia może ją zachować do 31 października roku ukończenia studiów (§ 3).
+
+### Konta
+
+| Konto | Do czego | Jak się zalogować |
+| --- | --- | --- |
+| USOSweb | grupy, oceny, zapisy od 2. semestru, ślubowanie, decyzje | konto aktywowane z maila z IRK |
+| Office 365 (poczta @uwr.edu.pl) | oficjalna korespondencja | dane z maila aktywacyjnego |
+| eduroam | Wi-Fi na uczelni i na innych uczelniach | `numer_indeksu@uwr.edu.pl` + hasło z Office 365 |
+| Sieć studencka Instytutu | komputery w pracowniach komputerowych | login i hasło przesyłane mailem studentom matematyki ([szczegóły](/instytut/infrastruktura-informatyczna/im-home)) |
+| Konto biblioteczne | wypożyczenia w bibliotekach UWr | po szkoleniu bibliotecznym |
 
 ## Opiekun roku i ważne osoby {#opiekun-roku-i-ważne-osoby}
 
