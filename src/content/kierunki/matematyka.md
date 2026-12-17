@@ -722,6 +722,12 @@ Dla osób, które rozpoczęły studia przed rokiem 2022.
 
 Formularze związane z zapisami na zajęcia i wypisami z zajęć: [Zajęcia](/studia/zajecia).
 
+## Wersja standardowa i rozszerzona
+
+- **1. semestr (matematyka):** przydział do wersji odbywa się na podstawie wyników matury i testu kwalifikacyjnego, z uwzględnieniem preferencji podanych podczas testu.
+- **Od 2. semestru:** wersję wybierasz sam, osobno dla każdego przedmiotu. Wybór wersji rozszerzonej przedmiotu z cyklu *Analiza matematyczna* lub *Algebra liniowa* po zrealizowaniu wersji standardowej poprzedniego przedmiotu z tego cyklu wymaga wcześniejszej konsultacji z wykładowcą wersji rozszerzonej.
+- Wybór wersji standardowej przedmiotów obowiązkowych semestrów 1–3 nie zamyka żadnej ścieżki, ale wersja standardowa niektórych dalszych przedmiotów może ograniczyć wybór specjalności. Rekomendacje opiekunów specjalności: Tabela 7 w [Przewodniku po programie studiów I stopnia (PDF)](/pliki/studia/przewodnik-mt-lic.pdf) (program od 2026/27).
+
 
 ## Praktyki pedagogiczne {#praktyki}
 
