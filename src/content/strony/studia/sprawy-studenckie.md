@@ -1,6 +1,6 @@
 ---
-tytul: Sprawy studenckie
-tytul_en: Student affairs
+tytul: Przebieg studiów
+tytul_en: Course Progression
 opublikowany: true
 tresc_en: >
   <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id}
