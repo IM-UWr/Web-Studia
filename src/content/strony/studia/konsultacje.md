@@ -119,7 +119,7 @@ osoby_ze_spisu: []
 
 Każdy pracownik prowadzący zajęcia przeznacza co tydzień czas na spotkania ze studentami — dwie godziny w tygodniu (doktoranci — godzinę). To najlepsze miejsce, żeby zapytać o niezrozumiały materiał: można przyjść z pytaniami do swojego wykładowcy lub prowadzącego ćwiczenia (a także do każdego innego pracownika).
 
-Wykaz konsultacji publikowany jest na każdy semestr, osobno dla pracowników i dla doktorantów. Adresy e-mail i numery pokojów pracowników i doktorantów znajdziesz też w [spisie pracowników](/pracownicy); przy wielu osobach jest tam też link do strony domowej.
+Wykaz konsultacji publikowany jest na każdy semestr, osobno dla pracowników i dla doktorantów. Adresy e-mail i numery pokojów pracowników i doktorantów znajdują się też w [spisie pracowników](/pracownicy); przy wielu osobach jest tam też link do strony domowej.
 
 ## Konsultacje pracowników {#konsultacje-pracownikow}
 
