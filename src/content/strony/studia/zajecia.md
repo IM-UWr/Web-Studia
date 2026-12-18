@@ -690,6 +690,8 @@ Semestr zimowy 2026/27:
 
 Pełny kalendarz roku jest na stronie: [Rok akademicki](/studia/rok-akademicki).
 
+Formularze dotyczące zapisów na zajęcia i wypisów zajęć są na dole strony: [Formularze](#formularze)
+
 ## Plan zajęć i oferta przedmiotów {#plan-zajęć-i-oferta-przedmiotów}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -877,8 +879,8 @@ Terminy sesji egzaminacyjnych podane są na stronie: ([rok akademicki](/studia/r
 
 Terminy egzaminów z przedmiotów obowiązkowych dla studentów semestrów 1–3 studiów licencjackich oraz wybranych egzaminów z innych przedmiotów znajdują się poniżej:
 
-- **sesja podstawowa** (6–16 lutego 2027) — [harmonogram sesji podstawowej](/studia/zajecia/harmonogram-sesji#sesja-podstawowa) |
-- **sesja poprawkowa** (17–23 lutego 2027) — [harmonogram sesji poprawkowej](/studia/zajecia/harmonogram-sesji#sesja-poprawkowa) |
+- **sesja podstawowa** (6–16 lutego 2027) — [harmonogram sesji podstawowej](/studia/zajecia/harmonogram-sesji#sesja-podstawowa)
+- **sesja poprawkowa** (17–23 lutego 2027) — [harmonogram sesji poprawkowej](/studia/zajecia/harmonogram-sesji#sesja-poprawkowa)
 
 Terminy egzaminów z wykładów nieujętych w powyższych harmonogramach ogłasza wykładowca. 
 
