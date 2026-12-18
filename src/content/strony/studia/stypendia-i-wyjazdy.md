@@ -559,7 +559,6 @@ liczby:
     pozycja: false
 osoby_ze_spisu: []
 ---
-
 ## Stypendia i pomoc materialna {#stypendia-i-pomoc-materialna}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -590,21 +589,6 @@ Część studiów możesz zrealizować na innej uczelni w kraju lub za granicą.
 
 MOST to program mobilności studentów i doktorantów. Od 1999 r. cieszy się niesłabnącym zainteresowaniem, umożliwiając studiowanie przez semestr lub cały rok akademicki na jednej z dwudziestu dziewięciu polskich uczelni partnerskich. Udział w programie jest bezpłatny i niezależny od trybu studiów.
 
-## Kto może wziąć udział {#kto-może-wziąć-udział}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-O miejsce z oferty programu MOST mogą się ubiegać:
-
-- studenci po ukończeniu drugiego semestru **jednolitych studiów magisterskich**,
-- studenci po ukończeniu drugiego semestru **studiów I stopnia**,
-- studenci po ukończeniu pierwszego semestru **studiów II stopnia**,
-- doktoranci po ukończeniu pierwszego roku **studiów doktoranckich**.
-
-## Rekrutacja {#rekrutacja}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
 Rekrutacja do programu MOST odbywa się dwa razy w roku:
 
 - od **15 kwietnia** do **15 maja** — na semestr zimowy i na cały rok akademicki,
@@ -612,20 +596,10 @@ Rekrutacja do programu MOST odbywa się dwa razy w roku:
 
 Wszystkie szczegóły są dostępne na [stronie programu MOST](http://www.most.amu.edu.pl/). Przebieg rekrutacji opisano w zakładce *Rekrutacja krok po kroku*, osobno dla [studentów](http://most.amu.edu.pl/index.php/rekrutacja/rekrutacja-krok-po-kroku) i [doktorantów](http://most.amu.edu.pl/index.php/doc/rekrutacjadoc). Warto też obejrzeć [film informacyjny](https://www.youtube.com/watch?v=rGdurDxx-I0) o programie.
 
-## MOST a Erasmus {#most-a-erasmus}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-Myślisz, że MOST nie jest dla Ciebie, bo już byłaś/eś na Erasmusie? To żadna przeszkoda! Zasada działa też w drugą stronę — to, że wybierzesz się na MOST, nie zdyskwalifikuje Cię przy ubieganiu się o miejsce w programie Erasmus.
-
-## Koordynatorzy {#koordynatorzy}
-
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
 - Koordynator programu MOST w Instytucie Matematycznym UWr (dla studentów I, II i III stopnia): prof. dr hab. Wojciech Młotkowski, [wojciech.mlotkowski@math.uni.wroc.pl](mailto:wojciech.mlotkowski@math.uni.wroc.pl)
 - Koordynator uczelniany dla doktorantów: mgr Jolanta Żukiewicz, [jolanta.zukiewicz@uwr.edu.pl](mailto:jolanta.zukiewicz@uwr.edu.pl)
-
-Bezpłatna wymiana z uczelniami w Polsce na semestr lub cały rok. Rekrutacja: 15 kwietnia – 15 maja (semestr zimowy lub cały rok) oraz **31 października – 30 listopada** (semestr letni). Koordynator: prof. dr hab. Wojciech Młotkowski. Szczegóły: [Program MOST](/studia/program-most).
 
 ### ISEP i inne programy
 
