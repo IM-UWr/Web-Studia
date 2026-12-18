@@ -658,15 +658,6 @@ Jeśli nie spełniasz warunków:
 - Urlop przesuwa planowany termin ukończenia studiów. Za zgodą dziekana możesz w jego trakcie uczestniczyć w niektórych zajęciach i zdawać egzaminy (§ 52).
 - **Najpóźniej 10 dni przed końcem urlopu** złóż wniosek o wpis na właściwy semestr — w przeciwnym razie nastąpi skreślenie z listy studentów (§ 52, § 56).
 
-### Indywidualny plan lub organizacja studiów
-
-Zgodę na studiowanie w jednym z tych trybów wydaje dziekan (§ 23).
-
-- **Indywidualny plan studiów (IPS)** — przede wszystkim dla studentów wyróżniających się w nauce lub uczestniczących w badaniach; pozwala dobrać przedmioty składające się na wymaganą liczbę ECTS lub realizować dodatkowe przedmioty, we współpracy z opiekunem naukowym. Wniosek z propozycją planu i kandydaturą opiekuna składa się przed rozpoczęciem semestru (§ 24).
-- **Indywidualna organizacja studiów (IOS)** — w uzasadnionych i udokumentowanych przypadkach, np. studia na dwóch kierunkach, praca zawodowa, sytuacja rodzinna, problemy zdrowotne. Realizujesz wszystkie przedmioty, ale niektóre możesz zaliczać eksternistycznie lub w zmienionym terminie i formie — zmiany wymagają uzgodnienia z prowadzącymi. Wniosek z wykazem przedmiotów i rodzajem zmian składa się przed semestrem, w terminie wyznaczonym przez dziekana (§ 25).
-
-Studenci z niepełnosprawnościami i ze szczególnymi potrzebami mają prawo do dostosowania procesu kształcenia — zob. [Wsparcie](#wsparcie).
-
 ### Najważniejsze zasady (Regulamin studiów)
 
 - W ciągu 14 dni od rozpoczęcia zajęć prowadzący podaje formę zaliczenia i wymagania (§ 20).
