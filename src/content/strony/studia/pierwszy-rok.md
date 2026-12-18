@@ -1119,5 +1119,3 @@ Programy: [matematyka (PDF)](/pliki/studia/pierwszy-rok/adapt2026_matematyka.pdf
   - matematyka, studia I stopnia — mgr Krystyna Piekarska, tel. 71 375 7893, [Krystyna.Piekarska@uwr.edu.pl](mailto:Krystyna.Piekarska@uwr.edu.pl),
   - SIAD — mgr Monika Retmaniak, [monika.retmaniak@uwr.edu.pl](mailto:monika.retmaniak@uwr.edu.pl),
   - ISIM — mgr Joanna Jędrzejkowska, tel. 71 375 7892, [Joanna.Jedrzejkowska@uwr.edu.pl](mailto:Joanna.Jedrzejkowska@uwr.edu.pl).
-
-Warto regularnie sprawdzać: aktualności na stronie głównej Instytutu, tę stronę, [stronę Instytutu na Facebooku](https://www.facebook.com/IMUWr), stronę [Matematyka](/studia/matematyka) i stronę [Zajęcia i konsultacje](/studia/zajecia).
