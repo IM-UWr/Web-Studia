@@ -17,7 +17,7 @@ Przewodnik dla studentów Instytutu Matematycznego: kto czym się zajmuje, jak z
 
 | Sprawa | Gdzie |
 | --- | --- |
-| Zapisy i wypisy z zajęć, plan zajęć, deklaracja wyboru specjalności i promotora | Sekretariat dydaktyczny IM (pok. 315) |
+| Zapisy i wypisy z zajęć, plan zajęć, deklaracja wyboru specjalności i promotora | Sekretariat dydaktyczny IM |
 | Zaliczenie semestru, przepisanie przedmiotu, status studenta, urlopy, wznowienia, stypendia, praca i egzamin dyplomowy | Dziekanat WMI |
 | Szkoła doktorska | Kolegium Doktorskie Matematyki |
 | Konflikty i problemy w społeczności wydziału | Rzecznicy akademiccy WMI |
@@ -30,15 +30,12 @@ Przewodnik dla studentów Instytutu Matematycznego: kto czym się zajmuje, jak z
 
 ul. Joliot-Curie 15 (budynek Instytutu Informatyki), [dziekanat.wmi@uwr.edu.pl](mailto:dziekanat.wmi@uwr.edu.pl), tel. 71 375 7890. **Godziny otwarcia: poniedziałek–czwartek 11:00–14:00, w piątki dziekanat jest nieczynny.**
 
-| Zakres | Osoba | Kontakt |
-| --- | --- | --- |
-| Matematyka — studia I stopnia | mgr Krystyna Piekarska | 71 375 7893, [Krystyna.Piekarska@uwr.edu.pl](mailto:Krystyna.Piekarska@uwr.edu.pl) |
-| Matematyka, Informatyka, Data Science — studia II stopnia | mgr Ewa Ratajczak | 71 375 7894, [Ewa.Ratajczak@uwr.edu.pl](mailto:Ewa.Ratajczak@uwr.edu.pl) |
-| Informatyka, ISIM — studia I stopnia | mgr Joanna Jędrzejkowska | 71 375 7892, [Joanna.Jedrzejkowska@uwr.edu.pl](mailto:Joanna.Jedrzejkowska@uwr.edu.pl) |
-| Pomoc materialna (stypendia, zapomogi) | mgr Monika Retmaniak | 71 375 7890, [Monika.Retmaniak@uwr.edu.pl](mailto:Monika.Retmaniak@uwr.edu.pl) |
-| Kierownik dziekanatu | mgr Małgorzata Pielużek | 71 375 7895, [Malgorzata.Pieluzek@uwr.edu.pl](mailto:Malgorzata.Pieluzek@uwr.edu.pl) |
-
-Studenci kierunku *sztuczna inteligencja w analizie danych* — kontakty na [stronie kierunku](/studia/siad).
+| Zakres | Osoba | Telefon | E-mail |
+| --- | --- | --- | --- |
+| Matematyka I stopień | mgr Krystyna Piekarska | 71 375 7893 | [Krystyna.Piekarska@uwr.edu.pl](mailto:Krystyna.Piekarska@uwr.edu.pl) |
+| Matematyka II stopień | mgr Ewa Ratajczak | 71 375 7894 | [Ewa.Ratajczak@uwr.edu.pl](mailto:Ewa.Ratajczak@uwr.edu.pl) |
+| Informatyka, ISIM — studia I stopnia | mgr Joanna Jędrzejkowska | 71 375 7892 | [Joanna.Jedrzejkowska@uwr.edu.pl](mailto:Joanna.Jedrzejkowska@uwr.edu.pl) |
+| Pomoc materialna (stypendia, zapomogi) | mgr Monika Retmaniak | 71 375 7890 | [Monika.Retmaniak@uwr.edu.pl](mailto:Monika.Retmaniak@uwr.edu.pl) |
 
 **Prodziekan ds. dydaktyki matematyki i spraw studenckich:** dr hab. Andrzej Raczyński, [Andrzej.Raczynski@uwr.edu.pl](mailto:Andrzej.Raczynski@uwr.edu.pl) — dyżur w poniedziałki 11:00–12:00. Zmiany i odwołania dyżurów: [Dyżury dziekańskie](https://wmi.uwr.edu.pl/dziekanat/dyzury-dziekanskie/).
 
