@@ -759,10 +759,6 @@ Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacja
 2. wyrejestrowanie z kursu e-learningowego z Hasselt University — [Formularz H2](#formularze);
 3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): [Formularz A1](#formularze) (studia I stopnia) lub [A2](#formularze) (studia II stopnia). Przy przedmiotach z projektem zespołowym (np. *Zespołowy projekt specjalnościowy*) potrzebna jest dodatkowo zgoda prowadzącego. Prawo to przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
 
-## Kształcenie nauczycielskie {#ksztalcenie-nauczycielskie}
-
-Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci kierunku matematyka, którzy zadeklarowali wybór specjalności *matematyka nauczycielska* na Formularzu C1 lub C3 ([terminy](/studia/matematyka#terminy)).
-
 ## Wymagania wstępne {#wymagania-wstępne}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -778,6 +774,10 @@ Jeśli nie spełniasz wymagań, w wyjątkowych przypadkach możesz mimo to zreal
 - **studia II stopnia** — za zgodą prowadzącego: po jej uzyskaniu zapisujesz się sam, bez składania podania.
 
 Absolwenci innych uczelni, którzy nie są pewni, czy spełniają wymagania wstępne, ustalają to z prowadzącym zajęcia — to on podejmuje ostateczną decyzję.
+
+### Kształcenie nauczycielskie {#ksztalcenie-nauczycielskie}
+
+Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci kierunku matematyka, którzy zadeklarowali wybór specjalności *matematyka nauczycielska* na Formularzu C1 lub C3 ([terminy](/studia/matematyka#terminy)).
 
 ## Wersja standardowa i rozszerzona {#wersja-standardowa-i-rozszerzona}
 
