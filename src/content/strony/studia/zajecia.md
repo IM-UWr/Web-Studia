@@ -700,6 +700,12 @@ Pełny kalendarz roku jest na stronie: [Rok akademicki](/studia/rok-akademicki).
 
 ## Materiały dydaktyczne {#materialy-dydaktyczne}
 
+### Platforma SKOS
+
+Strony wybranych przedmiotów Instytutu Matematycznego są na platformie Moodle [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
+
+### Skrypty
+
 [Skrypty i zbiory zadań do wykładów](/studia/skrypty)
 
 ## Pierwszy rok {#pierwszy-rok}
@@ -845,10 +851,6 @@ Każdy kurs obejmuje konsultacje online — sesje Q&A (Questions & Answers), na 
 - *Bayesian Data Analysis*: pon. 19.10 (20:00–21:30), pt. 20.11 (19:00–20:00), wt. 1.12 (20:00–21:30), pon. 21.12 (20:00–21:30)
 
 Szczegóły: [E-learning courses (PDF, po angielsku)](/pliki/studia/zajecia/e-learnings.pdf).
-
-### Platforma SKOS
-
-Strony wybranych przedmiotów Instytutu Matematycznego są na platformie Moodle [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
 
 ## Inne instytuty i wydziały {#inne-instytuty-i-wydziały}
 
