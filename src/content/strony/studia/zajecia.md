@@ -845,13 +845,13 @@ Szczegóły: [E-learning courses (PDF, po angielsku)](/pliki/studia/zajecia/e-le
 
 ### Instytut Informatyki
 
-Studenci matematyki mogą zapisywać się na zajęcia Instytutu Informatyki, jeśli są wolne miejsca — sprawdzisz to w [Systemie Zapisów Instytutu Informatyki](https://zapisy.ii.uni.wroc.pl/courses/). Potrzebne jest konto w tym systemie: napisz na adres [zapisy@cs.uni.wroc.pl](mailto:zapisy@cs.uni.wroc.pl) z kopią do zastępcy dyrektora ds. dydaktycznych Instytutu Informatyki ([filip.chudy@cs.uni.wroc.pl](mailto:filip.chudy@cs.uni.wroc.pl)), podając imię i nazwisko, numer albumu, kierunek i semestr studiów.
+Studenci matematyki mogą zapisywać się na zajęcia Instytutu Informatyki w miarę wolnych miejsc — stan zapisów można sprawdzić w [Systemie Zapisów Instytutu Informatyki](https://zapisy.ii.uni.wroc.pl/courses/). Aby założyć konto w tym systemie należy napisać na adres [zapisy@cs.uni.wroc.pl](mailto:zapisy@cs.uni.wroc.pl) z kopią do zastępcy dyrektora ds. dydaktycznych Instytutu Informatyki ([filip.chudy@cs.uni.wroc.pl](mailto:filip.chudy@cs.uni.wroc.pl)), podając imię i nazwisko, numer albumu, kierunek i semestr studiów.
 
 O zaliczeniu przedmiotu z Instytutu Informatyki do puli przedmiotów matematycznych do wyboru (kategoria L lub M) decyduje Dziekan.
 
 ### Inne wydziały
 
-Przedmiot prowadzony na innym wydziale Uniwersytetu możesz zrealizować i zaliczyć do toku studiów za zgodą Dziekana Wydziału Matematyki i Informatyki oraz dziekana wydziału, który prowadzi przedmiot (w tej sprawie kontaktuj się z dziekanatem tamtego wydziału). Dotyczy to zwłaszcza przedmiotu z dziedziny nauk humanistycznych lub społecznych, a na studiach II stopnia także przedmiotów z podstaw nauk ścisłych lub przyrodniczych. Sposób uwzględnienia przedmiotu w planie studiów określa Dziekan.
+Przedmiot prowadzony na innym wydziale Uniwersytetu można realizować i zaliczyć do toku studiów za zgodą Dziekana Wydziału Matematyki i Informatyki oraz dziekana wydziału, który prowadzi przedmiot (należy się kontaktować z dziekanatem tamtego wydziału). Dotyczy to zwłaszcza przedmiotu z dziedziny nauk humanistycznych lub społecznych, a na studiach II stopnia (specjalność *matematyka stosowana*) także przedmiotów z podstaw nauk ścisłych lub przyrodniczych. Sposób uwzględnienia przedmiotu w planie studiów określa Dziekan.
 
 ## Lektoraty i WF {#lektoraty-i-wf}
 
@@ -859,10 +859,10 @@ Przedmiot prowadzony na innym wydziale Uniwersytetu możesz zrealizować i zalic
 
 ### Lektoraty
 
-Lektoraty prowadzi [Studium Praktycznej Nauki Języków Obcych](https://spnjo.uwr.edu.pl/) (SPNJO) — ono też organizuje zapisy. W programie od 2026/27:
+Lektoraty prowadzi [Studium Praktycznej Nauki Języków Obcych](https://spnjo.uwr.edu.pl/) (SPNJO) — ono też organizuje zapisy.
 
-- **Studia I stopnia:** Lektorat trwa 3 semestry i zaczyna się w 2. lub 3. semestrze (zgodnie z programem studiów). Kończy egzaminem na poziomie B2 II. Na początku 1. semestru (zazwyczaj w listopadzie) trzeba przystąpić do testu kwalifikacyjnego w terminie i miejscu ogłoszonym przez SPNJO — test decyduje, od którego poziomu zaczynasz.
-- **Wybór języka:** możliwość wyboru języka zależy od programu studiów danego kierunku i wybranej specjalności (na kierunku matematyka) - w większości przypadków obowiązkowy jest wybór języka angielskiego. Wybranego języka nie można zmienić w trakcie nauki.
+- **Studia I stopnia:** Lektorat trwa 3 semestry i zaczyna się w 2. lub 3. semestrze (zgodnie z programem studiów). Kończy egzaminem na poziomie B2 II. Na początku 1. semestru (zazwyczaj w listopadzie) trzeba przystąpić do testu kwalifikacyjnego w terminie i miejscu ogłoszonym przez SPNJO.
+- **Wybór języka:** Możliwość wyboru języka zależy od programu studiów danego kierunku i wybranej specjalności (na kierunku matematyka) - w większości przypadków obowiązkowy jest wybór języka angielskiego. Wybranego języka nie można zmienić w trakcie nauki.
 - **Zwolnienia:** certyfikaty językowe uprawniające do zwolnienia wymienia załącznik do zarządzenia o lektoratach; zwolnienie trzeba zgłosić w SPNJO **przed** testem kwalifikacyjnym.
 - **Studia II stopnia:** Lektorat trwa 1 semestr.
   
