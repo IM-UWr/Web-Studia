@@ -811,16 +811,14 @@ Deklaracje specjalności na kierunku matematyka (C1–C3) i zgłoszenie promotor
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-W roku akademickim 2026/27 zimowa sesja egzaminacyjna trwa od 6 do 16 lutego 2027 r., a sesja poprawkowa od 17 do 23 lutego 2027 r.; w semestrze letnim — od 18 czerwca do 1 lipca 2027 r. oraz od 1 do 9 września 2027 r. ([Rok akademicki](/studia/rok-akademicki)).
+Terminy sesji egzaminacyjnych podane są na stronie: ([rok akademicki](/studia/rok-akademicki)).
 
-### Terminy egzaminów z wykładów
+Terminy egzaminów z przedmiotów obowiązkowych dla studentów semestrów 1–3 studiów licencjackich oraz wybranych egzaminów z innych przedmiotów znajdują się poniżej:
 
-Terminy egzaminów z wykładów dla studentów semestrów 1–3 studiów licencjackich na kierunkach matematyka, SIAD i ISIM ogłaszane są w pierwszej połowie października:
+- **sesja podstawowa** (6–16 lutego 2027) — [harmonogram sesji](/studia/zajecia/harmonogram-sesji#sesja-podstawowa) |
+- **sesja poprawkowa** (17–23 lutego 2027) — [harmonogram sesji](/studia/zajecia/harmonogram-sesji#sesja-poprawkowa) |
 
-- [harmonogram sesji podstawowej, luty 2027 (PDF)](/pliki/studia/zajecia/sesja2027luty.pdf)
-- [harmonogram sesji poprawkowej, luty 2027 (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf)
-
-Terminy egzaminów z wykładów nieujętych w tych harmonogramach ogłasza wykładowca. W harmonogramach są też terminy pisemnych egzaminów licencjackiego i magisterskiego — więcej na stronie [Egzaminy i dyplom](/studia/egzaminy-i-dyplom).
+Terminy egzaminów z wykładów nieujętych w powyższych harmonogramach ogłasza wykładowca. 
 
 ## E-learning {#e-learning}
 
