@@ -676,6 +676,8 @@ Dla osób, które rozpoczęły studia w latach 2022/23–2025/26.
 - [Matematyka stosowana — przedmioty z podstaw nauk ścisłych i przyrodniczych](/pliki/studia/spec-matematyka-stosowana.pdf)
 - [Uwagi do programu studiów magisterskich](/pliki/studia/stary-program-mt-mgr.pdf)
 - [Harmonogram wygaszania przedmiotów](/pliki/studia/zmiany2026.pdf) — Niektóre dotychczasowe przedmioty są wygaszane w związku ze zmianą programu.
+- [Minimalne warunki zaliczenia semestru](https://bip.uni.wroc.pl/download/attachment/37996/uchwala-nr-10-w-sprawie-okreslenia-minimalnych-warunkow-zaliczenia-semestru-na-kierunku-matematyka.pdf)
+- [Warunki powtórnego wpisu na semestr](https://bip.uni.wroc.pl/download/attachment/37997/uchwala-nr-11-w-sprawie-okreslenia-warunkow-wymaganych-na-powtorny-wpis-na-semestr-na-kierunku-matematyka.pdf)
 
 :::
 
@@ -927,13 +929,7 @@ Trzy razy w roku: w lutym, czerwcu i wrześniu. Zasady, zakres i terminy: [Egzam
 :::pliki
 
 - [Procedura dyplomowania](/studia/procedura-dyplomowania)
-- [Regulamin studiów](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf)
-- [Minimalne warunki zaliczenia semestru](https://bip.uni.wroc.pl/download/attachment/37996/uchwala-nr-10-w-sprawie-okreslenia-minimalnych-warunkow-zaliczenia-semestru-na-kierunku-matematyka.pdf)
-- [Warunki powtórnego wpisu na semestr](https://bip.uni.wroc.pl/download/attachment/37997/uchwala-nr-11-w-sprawie-okreslenia-warunkow-wymaganych-na-powtorny-wpis-na-semestr-na-kierunku-matematyka.pdf)
 - [Wytyczne dla prac dyplomowych](/pliki/studia/46-2017.pdf)
-- [Lektoraty (nowy program)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437)
-- [Lektoraty (stary program)](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf)
-- [Wychowanie fizyczne](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867)
 - [Kształcenie przygotowujące do zawodu nauczyciela](https://bip.uni.wroc.pl/download/attachment/33781/tekst-ujednolicony-13-2021-ksztalcenie-nauczycieli.pdf?v=1653983960)
 - [Organizacja praktyk nauczycielskich](https://bip.uni.wroc.pl/download/attachment/30835/nr-122-2021-rektora-uwr-z-dnia-4082021-r-w-sprawie-organizacjii-przebiegu-nauczycielskich-praktyk-zawodowych-przewidzianych-w-programach-studiow-w-uwr.pdf?v=1628079503)
 
