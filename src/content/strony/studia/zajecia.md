@@ -706,11 +706,9 @@ Lokalizacja materiałów dydaktycznych zależy od przedmiotu. Wykorzystywane są
 
 1. **Platforma SKOS** Strony wybranych przedmiotów Instytutu Matematycznego są na platformie Moodle [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
 
-2. **Strona prowadzącego zajęcia** Strony prowadzących zajęć znajdują się na 
+2. **Strona prowadzącego zajęcia** Linki do stron pracowników i doktorantów znajdują się w [spisie pracowników](/pracownicy). 
 
-### Skrypty
-
-[Skrypty i zbiory zadań do wykładów](/studia/skrypty)
+3. **Skrypty** Niektóre skrypty i zbiory zadań są dostępne na stronie: [Skrypty i zbiory zadań do wykładów](/studia/skrypty).
 
 ## Pierwszy rok {#pierwszy-rok}
 
