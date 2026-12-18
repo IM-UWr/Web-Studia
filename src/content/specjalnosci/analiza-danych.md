@@ -1,305 +1,762 @@
 ---
+nazwa: Analiza danych
+nazwa_en: Data analysis
+opublikowany: false
+tresc_en: >
+  <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można
+  zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
+
+
+  ## About {#o-specjalnosci}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  Data analysis lies where mathematical statistics, probability and computing
+  meet: the aim is to draw reliable conclusions from data — often large and
+  high-dimensional — and to know how far those conclusions can be trusted. The
+  data analysis (AD) specialisation teaches both sides of this work: the
+  mathematical theory behind statistical methods and the practical skills of
+  programming and working with data. It is offered in the mathematics programme
+  at both the first-cycle (bachelor's) and second-cycle (master's) level.
+
+
+  ### What you do in class
+
+
+  The programming and statistics courses of the specialisation include computer
+  labs. In *Programming and data analysis in R* you learn to import, clean and
+  transform data, visualise it with ggplot2, build simple interactive shiny apps
+  and write reproducible code under version control with git. In *Databases* you
+  work in a relational database system such as PostgreSQL and design a database
+  of your own, also as part of a team. In *Linear models* and *Advanced linear
+  models* you analyse data with regression models and present the results, and
+  in *Analysis of large data sets* you meet principal component analysis,
+  regularisation for problems with more variables than observations,
+  classification methods and neural networks, and you learn to write a
+  professional analysis report for non-specialists.
+
+
+  ### Theory, not just tools
+
+
+  The specialisation does not stop at software. In *Statistics* you study
+  maximum likelihood, the Cramér–Rao inequality and the Neyman–Pearson lemma. In
+  the master's programme *Statistical inference*, *Theory of the analysis of
+  large data sets* (testing thousands of hypotheses at once, FWER and FDR
+  control) and *Bayesian statistics* follow. The study programme describes the
+  master's graduate as someone who not only uses ready-made tools but, above
+  all, understands how mathematical theories are built, constructs models
+  independently and verifies hypotheses.
+
+
+  ### Close to the Institute's research
+
+
+  The coordinators, Prof. Małgorzata Bogdan and Dr Grzegorz Wyłupek, work in the
+  [Department of Statistics](/instytut/zaklady/statystyka). The department works
+  on methods for high-dimensional data (including SLOPE and FDR control),
+  statistical testing and Bayesian statistics, and on the analysis of biological
+  and medical data. Its members have led [NCN grants](/nauka/granty) on model
+  selection with SLOPE (2017–2020), adaptive tests for censored data
+  (2018–2023), protein identification and quantification (2021–2024) and feature
+  selection for k-mer representations of biological sequences (2022–2026). The
+  open *Statistics* seminar meets on Thursdays, and survey seminars give
+  master's students a look at current research. One example is *Graphical models
+  and causal inference* led by Prof. Bogdan. Some students' theses deal with
+  problems close to these topics, for example goodness-of-fit testing for
+  right-censored data.
+
+
+  ### How it differs from other specialisations
+
+
+  Applied mathematics focuses on differential equations, deterministic and
+  stochastic modelling and numerical analysis. Actuarial and financial
+  mathematics focuses on financial engineering and insurance mathematics. Data
+  analysis centres on statistics and learning from data. Do not confuse it with
+  the separate degree programme [Artificial Intelligence in Data
+  Science](/studia/siad): data analysis is a specialisation within mathematics,
+  built on the full mathematics curriculum.
+
+
+  ### Organisation
+
+
+  In the first cycle you declare the specialisation at the end of semester 4 and
+  take its courses mainly in semesters 3–6. You also choose mathematics
+  electives from categories L, M or T worth at least 11 ECTS, and your foreign
+  language course is English. In the second cycle the plan consists of five
+  compulsory specialisation courses and two survey seminars, plus mathematics
+  electives (at least 48 ECTS from categories M or T and 8 ECTS from L, M or T)
+  and the master's thesis. Students who started their studies in February 2026
+  or earlier follow the previous programme (see the list of courses below).
+
+
+  <!-- RAMKA: Treść ramki; etykietę zmień w atrybucie tytul. -->
+
+
+  :::ramka{tytul="Who it is for"}
+
+
+  For students who enjoy probability and statistics, want to program and work
+  with data, and want to understand the mathematical foundations of statistical
+  methods and machine learning. At the second-cycle level the specialisation
+  assumes knowledge of the first-cycle courses **Programming and data analysis
+  in R**, **Linear models** and **Statistics**.
+
+
+  :::
+
+
+  ## Useful pages {#linki}
+
+
+  <!-- LINKI: Jeden link na punkt; po — można dopisać opis. -->
+
+
+  :::linki
+
+
+  - [Course catalogue
+  (USOS)](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT)
+
+  - [Department of Statistics](/instytut/zaklady/statystyka)
+
+  - [Research grants](/nauka/granty)
+
+  - [Master's examination](/studia/egzaminy-i-dyplom#egzamin-magisterski)
+
+
+  :::
+
+
+  ## Why choose it {#dlaczego}
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Statistics in practice** — The programming and statistics courses include
+  computer labs. You analyse data in R and Python, work with a database in SQL
+  and learn to present the results of your analyses.
+
+  - **You understand why the methods work** — From estimation and testing,
+  through linear models, to the theory of multiple testing and Bayesian
+  statistics: you learn the mathematical foundations of the tools you use.
+
+  - **Close to research** — The coordinators work in the Department of
+  Statistics, whose members have led NCN grants on topics such as the SLOPE
+  method, tests for censored data and the analysis of biological data.
+
+  - **No need to decide early** — In semesters 1–4 the plans of the AD, MAF, MS
+  and TEOR specialisations are very similar. You declare your specialisation
+  only at the end of semester 4.
+
+  - **Continued in the master's programme** — In the master's programme the
+  specialisation continues with machine learning, multivariate statistical
+  analysis, Bayesian statistics and the theory of large-scale data analysis.
+
+  - **Data analyst, Data Scientist** — These positions are named in the study
+  programme. The Institute also publishes job and internship offers on its
+  website, including in data analysis.
+
+
+  :::
+
+
+  ## How the specialisation works {#przebieg}
+
+
+  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte
+  3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
+
+
+  :::etapy
+
+
+  1. **Semesters 1–3: Foundations of mathematics and programming** — Courses
+  common to the whole programme (including mathematical analysis, linear algebra
+  and Programming 1 in Python), plus Introduction to combinatorics, Topology
+  (sem. 2), Measure and integral, Programming 2 (Python) and Programming and
+  data analysis in R (sem. 3).
+
+  2. **Semester 4: First statistics course and choosing the specialisation** —
+  Foundations of practical statistics and Probability 1 (the extended version is
+  recommended). By 30 June you declare the specialisation using Form C2.
+
+  3. **Semesters 5–6: Specialisation courses** — Databases, Linear models and
+  Statistics (sem. 5), followed by Advanced linear models and Analysis of large
+  data sets (sem. 6). Plus the Team project and electives.
+
+  4. **End of the first cycle: Diploma examination** — A written diploma
+  examination on the compulsory courses of the programme. No thesis is written
+  in the first cycle.
+
+  5. **Second cycle, semester 1: Declaration and statistical inference** — By 15
+  October you declare the specialisation using Form C3. You start with
+  Statistical inference. (Semesters are given for the summer intake; for the
+  winter intake some courses swap places.)
+
+  6. **Second cycle, semester 2: Machine learning and choosing a supervisor** —
+  Multivariate statistical analysis, Machine learning and Master's seminar 1. At
+  the end of the semester (or at the start of the next one) you choose a
+  supervisor and a thesis topic.
+
+  7. **Second cycle, semester 3: Theory of large data sets and Bayesian
+  statistics** — Theory of the analysis of large data sets and Bayesian
+  statistics. At the start of the semester you register your supervisor and
+  thesis topic using Form E.
+
+  8. **Second cycle, semester 4: Thesis and master's examination** — Master's
+  seminar 2 and finishing the thesis. The master's examination has a written
+  part (on the compulsory courses of the specialisation) and an oral part (on
+  your thesis).
+
+
+  :::
+
+
+  <!-- WYBOR: Automatyczna ramka z linkiem do terminów kierunku. -->
+
+
+  ::wybor
+
+
+  ## What you will learn {#przedmioty}
+
+
+  ### Specialisation courses — first cycle (programme from 2026/27)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Introduction to combinatorics** — Semester 1. Counting combinatorial
+  objects and first steps in probability: independence, conditional probability,
+  Bayes' formula.
+
+  - **Topology / Topology R** — Semester 2, standard or extended version. Metric
+  spaces, convergence, continuous functions and basic topological properties.
+
+  - **Measure and integral / Measure and integral R** — Semester 3, standard or
+  extended version. The Lebesgue measure and integral, limit theorems, product
+  measures — the language in which probability theory is written.
+
+  - **Programming 2 (Python)** — Semester 3. Basics of algorithms and data
+  structures, computational complexity, and object-oriented programming and
+  design.
+
+  - **Programming and data analysis in R** — Semester 3. Programming in R and
+  working with data: importing, cleaning and transforming data, visualisation
+  with ggplot2, simple shiny apps, git and reproducible code.
+
+  - **Foundations of practical statistics** — Semester 4. Practical methods of
+  statistical analysis: descriptive statistics, confidence intervals, Student's
+  t-test, nonparametric and chi-squared tests, basics of experimental design.
+
+  - **Databases** — Semester 5. Relational databases and SQL queries in an
+  environment such as PostgreSQL; designing and normalising a database yourself,
+  and teamwork.
+
+  - **Linear models** — Semester 5. Simple and multiple linear regression and
+  analysis of variance: estimation, tests, diagnostics, variable selection and
+  practical data analysis with presentation of results.
+
+  - **Statistics** — Semester 5. Foundations of mathematical statistics: maximum
+  likelihood, Fisher information, confidence intervals, the Neyman–Pearson lemma
+  and likelihood ratio tests.
+
+  - **Advanced linear models** — Semester 6. Logistic and Poisson regression,
+  generalised linear models, repeated measurements and random-effects models,
+  nonparametric regression.
+
+  - **Analysis of large data sets** — Semester 6. Principal component analysis,
+  linear models with more variables than observations, classification and
+  smoothing methods, neural networks; a data analysis report for
+  non-specialists.
+
+
+  :::
+
+
+  ### Specialisation courses — second cycle (programme from 2026/27)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Statistical inference** — Semester 1 (semester 2 for the winter intake).
+  Advanced mathematical statistics: Bayesian and minimax estimation, sufficient
+  statistics, unbiased tests, goodness-of-fit and homogeneity tests.
+
+  - **Multivariate statistical analysis** — Semester 2 (semester 1 for the
+  winter intake). The multivariate normal and Wishart distributions, hypothesis
+  tests for mean vectors, principal component analysis and discriminant
+  analysis.
+
+  - **Machine learning** — Semester 2 (semester 1 for the winter intake).
+  Dimension reduction, neural networks (including autoencoders and convolutional
+  networks), logistic regression, decision trees and SVMs, ensemble methods, the
+  EM algorithm, clustering.
+
+  - **Theory of the analysis of large data sets** — Semester 3 (semester 4 for
+  the winter intake). How to test thousands of hypotheses at once: the global
+  null test, limits of signal detectability, procedures controlling FWER and
+  FDR, estimation of the mean vector.
+
+  - **Bayesian statistics** — Semester 3 (semester 4 for the winter intake). The
+  Bayesian approach, choice of the prior, exploring posterior distributions,
+  Bayesian regression models (linear, hierarchical, mixtures).
+
+  - **Survey seminars (2 courses)** — A survey of current research directions in
+  selected areas of mathematics and practice in oral presentations. The list of
+  seminars is published before each semester; an example is “Graphical models
+  and causal inference” by Prof. Małgorzata Bogdan (winter 2024/25).
+
+
+  :::
+
+
+  ### Examples of data-related electives (categories L and M)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Data science and AI in banking** — Category L. A practical machine
+  learning course in banking: credit risk models and their interpretability,
+  customer segmentation and anomaly detection. Requires Foundations of practical
+  statistics.
+
+  - **Statistical modelling in mass debt management** — Category L. Data methods
+  used, among others, in a debt collection company: in the lab you work on one
+  analytical task throughout the semester. Requires Foundations of practical
+  statistics.
+
+  - **Time series** — Category M. Time series models, estimating trend and
+  seasonality, forecasting stationary processes and fitting models to data.
+
+  - **Introduction to simulation and Monte Carlo methods** — Category M.
+  Simulating random variables, Monte Carlo estimation, variance reduction,
+  basics of MCMC (the Metropolis–Hastings algorithm, the Gibbs sampler).
+
+  - **Simulations and algorithmic applications of Markov chains** — Category M.
+  Markov chains and their computer simulation, stationary distributions, random
+  walks on graphs, MCMC methods.
+
+  - **Mathematical programming and optimisation** — Category M. The simplex
+  method, Lagrange multipliers and the Karush–Kuhn–Tucker conditions, the
+  perceptron, logistic and linear regression, gradient methods.
+
+
+  :::
+
+
+  ### Compulsory courses — second cycle (previous programme, studies started by
+  February 2026)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Statistical learning** — The relation between ℓ1 minimisation and
+  sparsity; the LASSO and SLOPE estimators.
+
+  - **Theoretical foundations of the analysis of large data sets** — Testing
+  single and multiple hypotheses, FWER and FDR control, model selection.
+
+  - **Statistical inference**
+
+  - **Multivariate statistical analysis**
+
+  - **Methods of classification and dimensionality reduction** — No longer
+  offered; it can be replaced by the course Machine learning.
+
+
+  :::
+
+
+  ## Skills {#umiejetnosci}
+
+
+  <!-- KRESKI: Zwykła lista; jeden punkt na pozycję. -->
+
+
+  :::kreski
+
+
+  - You program in R and Python, and import, clean, transform and visualise
+  data.
+
+  - You design a relational database and retrieve information from it with SQL
+  queries.
+
+  - You estimate parameters, construct confidence intervals and test hypotheses,
+  understanding the theory behind them.
+
+  - You build and diagnose regression and analysis-of-variance models, including
+  generalised linear models and random-effects models.
+
+  - You choose a method for multivariate data — dimension reduction,
+  classification, regularisation — and interpret the results.
+
+  - You turn statistical results into conclusions and prepare a data analysis
+  report that non-specialists can understand.
+
+  - In the second cycle: you apply machine learning methods, including neural
+  networks, decision trees and ensemble methods.
+
+  - In the second cycle: you control errors in multiple testing (FWER, FDR) and
+  carry out Bayesian inference.
+
+  - You build mathematical models of random phenomena and verify hypotheses.
+
+  - You adapt existing analytical methods or develop new ones, and interpret the
+  results proficiently.
+
+
+  :::
+
+
+  ## Careers {#po-studiach}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  According to the study programme, graduates of the data analysis
+  specialisation are prepared to work in sectors of the economy that require
+  high professional competence, critical thinking and the ability to solve
+  non-standard problems. They can work, for example, as **data analysts**. The
+  programme stresses that today's economy, built on the analysis of large data
+  sets, needs specialists in statistics, stochastic modelling and advanced
+  computational techniques. Graduates of specialisations such as data analysis
+  are needed in industry and in innovative start-ups, where a thorough
+  understanding of data science tools is essential.
+
+
+  After the second cycle, graduates' competences are particularly sought after
+  in positions requiring the highest level of specialisation, such as **Data
+  Scientist**. Graduates can not only use ready-made tools but also adapt
+  existing methods or develop new ones. They are also prepared to continue at a
+  doctoral school.
+
+
+  The Institute publishes job and internship offers from employers on its
+  website. In 2022–2026 these included positions such as Junior Data Scientist
+  and Data Scientist, credit risk modelling and model validation specialists at
+  banks, a data and modelling analyst at the Ministry of Health, and internships
+  in the DATA START programme.
+
+
+  ## Sample thesis topics {#tematy}
+
+
+  <!-- TEMATY: Jeden temat na punkt. Opis po separatorze — jest przygaszony. -->
+
+
+  :::tematy
+
+
+  - Zastosowanie operatora Steina do testowania zgodności z rozkładem Weibulla w
+  obecności prawostronnego cenzurowania — Zuzanna Nogala, bachelor’s thesis
+  (supervisor: Dr Grzegorz Wyłupek); prize in the Faculty competition for the
+  best diploma thesis, 2024
+
+  - Charakterystyka dominacji oraz krzywych Lorenza z zastosowaniem do testów
+  ilorazu wiarogodności — Antoni Bieniasz, bachelor’s thesis (supervisor: Dr
+  Grzegorz Wyłupek); honourable mention in the Faculty competition for the best
+  diploma thesis, 2024
+
+  - Zastosowanie ukrytych modeli Markowa do klasyfikacji szeregów czasowych —
+  Filip Gaj, bachelor’s thesis (supervisor: Dr hab. Paweł Lorek); finalist in
+  the Faculty competition for the best diploma thesis, 2024
+
+  - Statystyczna analiza danych z użyciem pakietu nparLD — Magda Kozajda,
+  bachelor’s thesis (supervisor: Dr Grzegorz Wyłupek); honourable mention in the
+  Faculty competition for the best diploma thesis, 2023
+
+  - Optymalny próg wykrycia w modelach typu: „igła w stogu siana” — Kamil
+  Zaborniak, bachelor’s thesis (supervisor: Dr Liudmyla Zaitseva); prize in the
+  Faculty competition for the best diploma thesis, 2023
+
+  - Analiza danych medycznych w oparciu o wielomianową regresję logistyczną —
+  Maciej Kaczyński, bachelor’s thesis (supervisor: Dr Michał Kos); honourable
+  mention in the Faculty competition for the best diploma thesis, 2022
+
+  - Predykcja liczby osób hospitalizowanych oraz w stanie ciężkim dla drugiej i
+  trzeciej fali pandemii COVID-19 — Patrycja Hęćka, master’s thesis (supervisor:
+  Dr hab. Krzysztof Topolski); prize in the Faculty competition for the best
+  diploma thesis, 2022
+
+
+  :::
+
+
+  ## Seminars {#seminaria}
+
+
+  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest
+  miejsce ich wyświetlania. -->
+
+
+  ::seminaria
+
+
+  ## Documents {#dokumenty}
+
+
+  <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
+
+
+  :::pliki
+
+
+  - [Guide to the first-cycle programme (from
+  2026/27)](/pliki/studia/przewodnik-mt-lic.pdf) — AD study plan — Table 13;
+  choosing a specialisation — chapter IX (in Polish)
+
+  - [Guide to the second-cycle programme (from
+  2026/27)](/pliki/studia/przewodnik-mt-mgr.pdf) — AD study plan — Table 2;
+  prerequisites — chapter I (in Polish)
+
+  - [Study programme from 2026/27 (UWr Senate resolution no.
+  48/2026)](https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf)
+  — UWr Public Information Bulletin (in Polish)
+
+  - [Scope of the master's examination — data
+  analysis](/pliki/studia/mgr21-ad-zakres.pdf) — Required notions and sample
+  problems (programme of 2019 or later; in Polish)
+
+  - [Notes on the previous master's
+  programme](/pliki/studia/stary-program-mt-mgr.pdf) — Compulsory and
+  recommended elective courses for the AD specialisation (in Polish)
+
+  - [Changes to the course offer due to the new programme
+  (2026)](/pliki/studia/zmiany2026.pdf) — Part D — information for data analysis
+  students (in Polish)
+
+
+  :::
+
+
+  ## FAQ {#pytania}
+
+
+  <!-- PYTANIA: Każdy nagłówek ### rozpoczyna pytanie, pod nim odpowiedź. -->
+
+
+  :::pytania
+
+
+  ### When and how do I declare the data analysis specialisation?
+
+
+  In the first cycle — at the end of semester 4, by **30 June**, using Form C2.
+  The plans of the data analysis, actuarial and financial mathematics, applied
+  mathematics and theoretical mathematics specialisations are similar enough in
+  semesters 1–4 that you can postpone the decision until the end of semester 4,
+  but it is worth preparing for it from semester 2. In the second cycle — at the
+  beginning of semester 1, by **15 October**, using Form C3. Deadlines and
+  forms: [programme page](/studia/matematyka#terminy).
+
+
+  ### Can I change my specialisation or complete two?
+
+
+  In the first cycle you can change your declaration until the end of your
+  studies, although you may have to make up differences in the programme. In
+  exceptional cases, with the Dean's consent, you can choose two
+  specialisations. In the second cycle, changing your declaration or completing
+  two specialisations is possible with the Dean's consent.
+
+
+  ### Can I choose this specialisation in the second cycle if I studied
+  something else before?
+
+
+  Yes, but the specialisation requires the knowledge and skills taught in the
+  first-cycle mathematics courses **Programming and data analysis in R**
+  (Introduction to R also meets this requirement), **Linear models** and
+  **Statistics**. Missing competences can be made up during your studies, but
+  ECTS credits for such supplementary courses do not count towards the 120 ECTS
+  required to graduate.
+
+
+  ### Do I have to take the extended (R) versions of courses?
+
+
+  There is no such requirement. The coordinators recommend the extended version
+  of **Probability 1 R**, because it makes the specialisation considerably
+  easier. For mathematical analysis, linear algebra, introduction to
+  mathematics, differential equations, topology and measure and integral, choose
+  the version that best matches your abilities. The choice of version of Algebra
+  1 is not significant for this specialisation.
+
+
+  ### Can I replace Foundations of practical statistics with another statistics
+  course?
+
+
+  **No.** Students of some specialisations may replace this course with
+  Statistics or Foundations of statistics, but this is not possible in the data
+  analysis specialisation. Foundations of practical statistics is needed for
+  Linear models in semester 5, which in turn is needed for Advanced linear
+  models and Analysis of large data sets in semester 6.
+
+
+  ### Do I write a thesis in the first cycle?
+
+
+  **No.** First-cycle mathematics students do not write a thesis. The studies
+  end with a written diploma examination covering Mathematical analysis 1–3,
+  Linear algebra 1–2, Algebra 1, Differential equations 1 and Probability 1. You
+  write a master's thesis in the second cycle.
+
+
+  ### What does the master's examination look like in this specialisation?
+
+
+  The examination has a written and an oral part. The written part covers the
+  compulsory courses of the specialisation, and the oral part concerns the topic
+  of your master's thesis. The required notions and sample problems are listed
+  in the document “Scope of the master's examination — data analysis”, and the
+  exam rules are on the [Exams and
+  diploma](/studia/egzaminy-i-dyplom#egzamin-magisterski) page.
+
+
+  ### I study under the previous programme — what about Methods of
+  classification and dimensionality reduction?
+
+
+  The course will no longer be offered. Its syllabus is very close to the new
+  course **Machine learning** (summer semester), which can replace it. However,
+  you cannot take Machine learning if you have already completed Methods of
+  classification and dimensionality reduction.
+
+
+  :::
+
+
+  ## Coordinators {#opiekun}
+
+
+  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest
+  miejsce ich wyświetlania. -->
+
+
+  ::opiekun
+format_tresci: jawne
 kierunek: src/content/kierunki/matematyka.md
-zaklad: statystyka
 opiekunowie:
   - osoba: _cms/pracownicy/malgorzata-bogdan.yml
+    pozycja: false
   - osoba: _cms/pracownicy/grzegorz-wylupek.yml
+    pozycja: false
+zaklad: statystyka
 seminaria:
   - statystyka
 wygaszana: false
+bez_podstrony: false
 zrodla:
-  - https://www.math.uni.wroc.pl/matematyka (sekcja „Specjalności” — lista specjalności i opiekunowie)
+  - >-
+    https://www.math.uni.wroc.pl/matematyka (sekcja „Specjalności” — lista
+    specjalności i opiekunowie)
   - https://www.math.uni.wroc.pl/specjalnosci-0 (opiekunowie specjalności)
-  - /pliki/studia/przewodnik-mt-lic.pdf (rozdz. III–IX, Tabele 2b–6, 7, 13; egzamin dyplomowy — rozdz. XI)
+  - >-
+    /pliki/studia/przewodnik-mt-lic.pdf (rozdz. III–IX, Tabele 2b–6, 7, 13;
+    egzamin dyplomowy — rozdz. XI)
   - /pliki/studia/przewodnik-mt-mgr.pdf (rozdz. I–III, Tabele 2, 8, 9)
-  - https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf (sylwetka absolwenta i potrzeby społeczno-gospodarcze I i II stopnia, treści programowe przedmiotów, plan II stopnia AD)
-  - "Katalog przedmiotów USOS (opisy i efekty uczenia się): 28-MT-S-LPrAnDaR, 28-MT-S-LPodStatPr, 28-MT-S-LBazDan, 28-MT-S-tModLin, 28-MT-S-TStatystyk, 28-MT-S-tZModLin, 28-MT-S-tAnDuZbDan, 28-MT-S-LPr2Py, 28-MT-S-tWnStat, 28-MT-S-tWielAnSt, 28-MT-S-tThFANLDataa, 28-MT-S-tStatLearn, 28-MT-S-qsemAD, 28-MT-S-L121, 28-MT-S-LModStZarz"
+  - >-
+    https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf
+    (sylwetka absolwenta i potrzeby społeczno-gospodarcze I i II stopnia, treści
+    programowe przedmiotów, plan II stopnia AD)
+  - >-
+    Katalog przedmiotów USOS (opisy i efekty uczenia się): 28-MT-S-LPrAnDaR,
+    28-MT-S-LPodStatPr, 28-MT-S-LBazDan, 28-MT-S-tModLin, 28-MT-S-TStatystyk,
+    28-MT-S-tZModLin, 28-MT-S-tAnDuZbDan, 28-MT-S-LPr2Py, 28-MT-S-tWnStat,
+    28-MT-S-tWielAnSt, 28-MT-S-tThFANLDataa, 28-MT-S-tStatLearn, 28-MT-S-qsemAD,
+    28-MT-S-L121, 28-MT-S-LModStZarz
   - /pliki/studia/stary-program-mt-mgr.pdf
   - /pliki/studia/zmiany2026.pdf (część A i D)
   - /pliki/studia/mgr21-ad-zakres.pdf
   - https://www.math.uni.wroc.pl/egzamin-magisterski
   - https://www.math.uni.wroc.pl/oferty-pracy (oferty pracy i staży 2022–2026)
-  - https://www.math.uni.wroc.pl/news/wyniki-konkursu-na-najlepsza-prace-dyplomowa (2022)
-  - https://www.math.uni.wroc.pl/news/wyniki-konkursu-na-najlepsza-prace-dyplomowa-0 (2023)
-  - https://www.math.uni.wroc.pl/news/wyniki-konkursu-na-najlepsza-prace-dyplomowa-1 (2024)
-  - "Nowa strona: src/content/zaklady/statystyka.md, src/content/seminaria/statystyka.md, src/content/granty/ (2016/23/B/ST1/00454, 2017/25/B/ST1/00500, 2020/37/N/ST6/04070, 2021/43/O/ST6/02805)"
+  - >-
+    https://www.math.uni.wroc.pl/news/wyniki-konkursu-na-najlepsza-prace-dyplomowa
+    (2022)
+  - >-
+    https://www.math.uni.wroc.pl/news/wyniki-konkursu-na-najlepsza-prace-dyplomowa-0
+    (2023)
+  - >-
+    https://www.math.uni.wroc.pl/news/wyniki-konkursu-na-najlepsza-prace-dyplomowa-1
+    (2024)
+  - >-
+    Nowa strona: src/content/zaklady/statystyka.md,
+    src/content/seminaria/statystyka.md, src/content/granty/
+    (2016/23/B/ST1/00454, 2017/25/B/ST1/00500, 2020/37/N/ST6/04070,
+    2021/43/O/ST6/02805)
 do_uzupelnienia:
-  - Zakres egzaminu magisterskiego dla programu od 2026/27 — obecny dokument (mgr21-ad-zakres.pdf) dotyczy programu z 2019 r. i obejmuje m.in. przedmioty Statistical learning oraz Metody klasyfikacji i redukcji wymiaru; potwierdzić aktualność lub podmienić.
-  - Przykładowe tematy prac — obecnie prace ze statystyki i analizy danych wyróżnione w konkursie WMI 2022–2024 (bez potwierdzenia, że autorzy realizowali specjalność AD); potwierdzić lub uzupełnić listą tematów od opiekunów (na listach tematów tem6/tem7 nie ma tematów pracowników Zakładu Statystyki).
-  - Przykładowe przedmioty do wyboru — wybór redakcyjny z Tabel 8–9 przewodnika II stopnia; przewodnik nie podaje listy przedmiotów polecanych dla AD — do potwierdzenia przez opiekunów.
-  - Seminaria przeglądowe dla AD w bieżącym roku — uzupełnić aktualną listę (w USOS jako przykład znaleziono tylko „Modele grafowe i wnioskowanie przyczynowe”, zima 2024/25).
-  - Kariera — brak danych o losach absolwentów samej specjalności; ewentualnie uzupełnić o informacje od opiekunów (np. praktyki, współpraca z pracodawcami).
-  - Akapit „Dla kogo” i kafelki „Co wyróżnia specjalność” — sformułowania redakcyjne na podstawie programu; do akceptacji przez opiekunów.
-  - Brak osobnego dokumentu specjalności AD (takiego jak spec-matematyka-stosowana.pdf dla MS) — jeśli istnieje, dodać do Dokumentów.
-nazwa: Analiza danych
-nazwa_en: Data analysis
-opublikowany: true
-tresc_en: |
-  <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
-
-  ## About {#o-specjalnosci}
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-  Data analysis lies where mathematical statistics, probability and computing meet: the aim is to draw reliable conclusions from data — often large and high-dimensional — and to know how far those conclusions can be trusted. The data analysis (AD) specialisation teaches both sides of this work: the mathematical theory behind statistical methods and the practical skills of programming and working with data. It is offered in the mathematics programme at both the first-cycle (bachelor's) and second-cycle (master's) level.
-
-  ### What you do in class
-
-  The programming and statistics courses of the specialisation include computer labs. In *Programming and data analysis in R* you learn to import, clean and transform data, visualise it with ggplot2, build simple interactive shiny apps and write reproducible code under version control with git. In *Databases* you work in a relational database system such as PostgreSQL and design a database of your own, also as part of a team. In *Linear models* and *Advanced linear models* you analyse data with regression models and present the results, and in *Analysis of large data sets* you meet principal component analysis, regularisation for problems with more variables than observations, classification methods and neural networks, and you learn to write a professional analysis report for non-specialists.
-
-  ### Theory, not just tools
-
-  The specialisation does not stop at software. In *Statistics* you study maximum likelihood, the Cramér–Rao inequality and the Neyman–Pearson lemma. In the master's programme *Statistical inference*, *Theory of the analysis of large data sets* (testing thousands of hypotheses at once, FWER and FDR control) and *Bayesian statistics* follow. The study programme describes the master's graduate as someone who not only uses ready-made tools but, above all, understands how mathematical theories are built, constructs models independently and verifies hypotheses.
-
-  ### Close to the Institute's research
-
-  The coordinators, Prof. Małgorzata Bogdan and Dr Grzegorz Wyłupek, work in the [Department of Statistics](/instytut/zaklady/statystyka). The department works on methods for high-dimensional data (including SLOPE and FDR control), statistical testing and Bayesian statistics, and on the analysis of biological and medical data. Its members have led [NCN grants](/nauka/granty) on model selection with SLOPE (2017–2020), adaptive tests for censored data (2018–2023), protein identification and quantification (2021–2024) and feature selection for k-mer representations of biological sequences (2022–2026). The open *Statistics* seminar meets on Thursdays, and survey seminars give master's students a look at current research. One example is *Graphical models and causal inference* led by Prof. Bogdan. Some students' theses deal with problems close to these topics, for example goodness-of-fit testing for right-censored data.
-
-  ### How it differs from other specialisations
-
-  Applied mathematics focuses on differential equations, deterministic and stochastic modelling and numerical analysis. Actuarial and financial mathematics focuses on financial engineering and insurance mathematics. Data analysis centres on statistics and learning from data. Do not confuse it with the separate degree programme [Artificial Intelligence in Data Science](/studia/siad): data analysis is a specialisation within mathematics, built on the full mathematics curriculum.
-
-  ### Organisation
-
-  In the first cycle you declare the specialisation at the end of semester 4 and take its courses mainly in semesters 3–6. You also choose mathematics electives from categories L, M or T worth at least 11 ECTS, and your foreign language course is English. In the second cycle the plan consists of five compulsory specialisation courses and two survey seminars, plus mathematics electives (at least 48 ECTS from categories M or T and 8 ECTS from L, M or T) and the master's thesis. Students who started their studies in February 2026 or earlier follow the previous programme (see the list of courses below).
-
-  <!-- RAMKA: Treść ramki; etykietę zmień w atrybucie tytul. -->
-
-  :::ramka{tytul="Who it is for"}
-
-  For students who enjoy probability and statistics, want to program and work with data, and want to understand the mathematical foundations of statistical methods and machine learning. At the second-cycle level the specialisation assumes knowledge of the first-cycle courses **Programming and data analysis in R**, **Linear models** and **Statistics**.
-
-  :::
-
-  ## Useful pages {#linki}
-
-  <!-- LINKI: Jeden link na punkt; po — można dopisać opis. -->
-
-  :::linki
-
-  - [Course catalogue (USOS)](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT)
-  - [Department of Statistics](/instytut/zaklady/statystyka)
-  - [Research grants](/nauka/granty)
-  - [Master's examination](/studia/egzaminy-i-dyplom#egzamin-magisterski)
-
-  :::
-
-  ## Why choose it {#dlaczego}
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Statistics in practice** — The programming and statistics courses include computer labs. You analyse data in R and Python, work with a database in SQL and learn to present the results of your analyses.
-  - **You understand why the methods work** — From estimation and testing, through linear models, to the theory of multiple testing and Bayesian statistics: you learn the mathematical foundations of the tools you use.
-  - **Close to research** — The coordinators work in the Department of Statistics, whose members have led NCN grants on topics such as the SLOPE method, tests for censored data and the analysis of biological data.
-  - **No need to decide early** — In semesters 1–4 the plans of the AD, MAF, MS and TEOR specialisations are very similar. You declare your specialisation only at the end of semester 4.
-  - **Continued in the master's programme** — In the master's programme the specialisation continues with machine learning, multivariate statistical analysis, Bayesian statistics and the theory of large-scale data analysis.
-  - **Data analyst, Data Scientist** — These positions are named in the study programme. The Institute also publishes job and internship offers on its website, including in data analysis.
-
-  :::
-
-  ## How the specialisation works {#przebieg}
-
-  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte 3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
-
-  :::etapy
-
-  1. **Semesters 1–3: Foundations of mathematics and programming** — Courses common to the whole programme (including mathematical analysis, linear algebra and Programming 1 in Python), plus Introduction to combinatorics, Topology (sem. 2), Measure and integral, Programming 2 (Python) and Programming and data analysis in R (sem. 3).
-  2. **Semester 4: First statistics course and choosing the specialisation** — Foundations of practical statistics and Probability 1 (the extended version is recommended). By 30 June you declare the specialisation using Form C2.
-  3. **Semesters 5–6: Specialisation courses** — Databases, Linear models and Statistics (sem. 5), followed by Advanced linear models and Analysis of large data sets (sem. 6). Plus the Team project and electives.
-  4. **End of the first cycle: Diploma examination** — A written diploma examination on the compulsory courses of the programme. No thesis is written in the first cycle.
-  5. **Second cycle, semester 1: Declaration and statistical inference** — By 15 October you declare the specialisation using Form C3. You start with Statistical inference. (Semesters are given for the summer intake; for the winter intake some courses swap places.)
-  6. **Second cycle, semester 2: Machine learning and choosing a supervisor** — Multivariate statistical analysis, Machine learning and Master's seminar 1. At the end of the semester (or at the start of the next one) you choose a supervisor and a thesis topic.
-  7. **Second cycle, semester 3: Theory of large data sets and Bayesian statistics** — Theory of the analysis of large data sets and Bayesian statistics. At the start of the semester you register your supervisor and thesis topic using Form E.
-  8. **Second cycle, semester 4: Thesis and master's examination** — Master's seminar 2 and finishing the thesis. The master's examination has a written part (on the compulsory courses of the specialisation) and an oral part (on your thesis).
-
-  :::
-
-  <!-- WYBOR: Automatyczna ramka z linkiem do terminów kierunku. -->
-
-  ::wybor
-
-  ## What you will learn {#przedmioty}
-
-  ### Specialisation courses — first cycle (programme from 2026/27)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Introduction to combinatorics** — Semester 1. Counting combinatorial objects and first steps in probability: independence, conditional probability, Bayes' formula.
-  - **Topology / Topology R** — Semester 2, standard or extended version. Metric spaces, convergence, continuous functions and basic topological properties.
-  - **Measure and integral / Measure and integral R** — Semester 3, standard or extended version. The Lebesgue measure and integral, limit theorems, product measures — the language in which probability theory is written.
-  - **Programming 2 (Python)** — Semester 3. Basics of algorithms and data structures, computational complexity, and object-oriented programming and design.
-  - **Programming and data analysis in R** — Semester 3. Programming in R and working with data: importing, cleaning and transforming data, visualisation with ggplot2, simple shiny apps, git and reproducible code.
-  - **Foundations of practical statistics** — Semester 4. Practical methods of statistical analysis: descriptive statistics, confidence intervals, Student's t-test, nonparametric and chi-squared tests, basics of experimental design.
-  - **Databases** — Semester 5. Relational databases and SQL queries in an environment such as PostgreSQL; designing and normalising a database yourself, and teamwork.
-  - **Linear models** — Semester 5. Simple and multiple linear regression and analysis of variance: estimation, tests, diagnostics, variable selection and practical data analysis with presentation of results.
-  - **Statistics** — Semester 5. Foundations of mathematical statistics: maximum likelihood, Fisher information, confidence intervals, the Neyman–Pearson lemma and likelihood ratio tests.
-  - **Advanced linear models** — Semester 6. Logistic and Poisson regression, generalised linear models, repeated measurements and random-effects models, nonparametric regression.
-  - **Analysis of large data sets** — Semester 6. Principal component analysis, linear models with more variables than observations, classification and smoothing methods, neural networks; a data analysis report for non-specialists.
-
-  :::
-
-  ### Specialisation courses — second cycle (programme from 2026/27)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Statistical inference** — Semester 1 (semester 2 for the winter intake). Advanced mathematical statistics: Bayesian and minimax estimation, sufficient statistics, unbiased tests, goodness-of-fit and homogeneity tests.
-  - **Multivariate statistical analysis** — Semester 2 (semester 1 for the winter intake). The multivariate normal and Wishart distributions, hypothesis tests for mean vectors, principal component analysis and discriminant analysis.
-  - **Machine learning** — Semester 2 (semester 1 for the winter intake). Dimension reduction, neural networks (including autoencoders and convolutional networks), logistic regression, decision trees and SVMs, ensemble methods, the EM algorithm, clustering.
-  - **Theory of the analysis of large data sets** — Semester 3 (semester 4 for the winter intake). How to test thousands of hypotheses at once: the global null test, limits of signal detectability, procedures controlling FWER and FDR, estimation of the mean vector.
-  - **Bayesian statistics** — Semester 3 (semester 4 for the winter intake). The Bayesian approach, choice of the prior, exploring posterior distributions, Bayesian regression models (linear, hierarchical, mixtures).
-  - **Survey seminars (2 courses)** — A survey of current research directions in selected areas of mathematics and practice in oral presentations. The list of seminars is published before each semester; an example is “Graphical models and causal inference” by Prof. Małgorzata Bogdan (winter 2024/25).
-
-  :::
-
-  ### Examples of data-related electives (categories L and M)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Data science and AI in banking** — Category L. A practical machine learning course in banking: credit risk models and their interpretability, customer segmentation and anomaly detection. Requires Foundations of practical statistics.
-  - **Statistical modelling in mass debt management** — Category L. Data methods used, among others, in a debt collection company: in the lab you work on one analytical task throughout the semester. Requires Foundations of practical statistics.
-  - **Time series** — Category M. Time series models, estimating trend and seasonality, forecasting stationary processes and fitting models to data.
-  - **Introduction to simulation and Monte Carlo methods** — Category M. Simulating random variables, Monte Carlo estimation, variance reduction, basics of MCMC (the Metropolis–Hastings algorithm, the Gibbs sampler).
-  - **Simulations and algorithmic applications of Markov chains** — Category M. Markov chains and their computer simulation, stationary distributions, random walks on graphs, MCMC methods.
-  - **Mathematical programming and optimisation** — Category M. The simplex method, Lagrange multipliers and the Karush–Kuhn–Tucker conditions, the perceptron, logistic and linear regression, gradient methods.
-
-  :::
-
-  ### Compulsory courses — second cycle (previous programme, studies started by February 2026)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Statistical learning** — The relation between ℓ1 minimisation and sparsity; the LASSO and SLOPE estimators.
-  - **Theoretical foundations of the analysis of large data sets** — Testing single and multiple hypotheses, FWER and FDR control, model selection.
-  - **Statistical inference**
-  - **Multivariate statistical analysis**
-  - **Methods of classification and dimensionality reduction** — No longer offered; it can be replaced by the course Machine learning.
-
-  :::
-
-  ## Skills {#umiejetnosci}
-
-  <!-- KRESKI: Zwykła lista; jeden punkt na pozycję. -->
-
-  :::kreski
-
-  - You program in R and Python, and import, clean, transform and visualise data.
-  - You design a relational database and retrieve information from it with SQL queries.
-  - You estimate parameters, construct confidence intervals and test hypotheses, understanding the theory behind them.
-  - You build and diagnose regression and analysis-of-variance models, including generalised linear models and random-effects models.
-  - You choose a method for multivariate data — dimension reduction, classification, regularisation — and interpret the results.
-  - You turn statistical results into conclusions and prepare a data analysis report that non-specialists can understand.
-  - In the second cycle: you apply machine learning methods, including neural networks, decision trees and ensemble methods.
-  - In the second cycle: you control errors in multiple testing (FWER, FDR) and carry out Bayesian inference.
-  - You build mathematical models of random phenomena and verify hypotheses.
-  - You adapt existing analytical methods or develop new ones, and interpret the results proficiently.
-
-  :::
-
-  ## Careers {#po-studiach}
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-  According to the study programme, graduates of the data analysis specialisation are prepared to work in sectors of the economy that require high professional competence, critical thinking and the ability to solve non-standard problems. They can work, for example, as **data analysts**. The programme stresses that today's economy, built on the analysis of large data sets, needs specialists in statistics, stochastic modelling and advanced computational techniques. Graduates of specialisations such as data analysis are needed in industry and in innovative start-ups, where a thorough understanding of data science tools is essential.
-
-  After the second cycle, graduates' competences are particularly sought after in positions requiring the highest level of specialisation, such as **Data Scientist**. Graduates can not only use ready-made tools but also adapt existing methods or develop new ones. They are also prepared to continue at a doctoral school.
-
-  The Institute publishes job and internship offers from employers on its website. In 2022–2026 these included positions such as Junior Data Scientist and Data Scientist, credit risk modelling and model validation specialists at banks, a data and modelling analyst at the Ministry of Health, and internships in the DATA START programme.
-
-  ## Sample thesis topics {#tematy}
-
-  <!-- TEMATY: Jeden temat na punkt. Opis po separatorze — jest przygaszony. -->
-
-  :::tematy
-
-  - Zastosowanie operatora Steina do testowania zgodności z rozkładem Weibulla w obecności prawostronnego cenzurowania — Zuzanna Nogala, bachelor’s thesis (supervisor: Dr Grzegorz Wyłupek); prize in the Faculty competition for the best diploma thesis, 2024
-  - Charakterystyka dominacji oraz krzywych Lorenza z zastosowaniem do testów ilorazu wiarogodności — Antoni Bieniasz, bachelor’s thesis (supervisor: Dr Grzegorz Wyłupek); honourable mention in the Faculty competition for the best diploma thesis, 2024
-  - Zastosowanie ukrytych modeli Markowa do klasyfikacji szeregów czasowych — Filip Gaj, bachelor’s thesis (supervisor: Dr hab. Paweł Lorek); finalist in the Faculty competition for the best diploma thesis, 2024
-  - Statystyczna analiza danych z użyciem pakietu nparLD — Magda Kozajda, bachelor’s thesis (supervisor: Dr Grzegorz Wyłupek); honourable mention in the Faculty competition for the best diploma thesis, 2023
-  - Optymalny próg wykrycia w modelach typu: „igła w stogu siana” — Kamil Zaborniak, bachelor’s thesis (supervisor: Dr Liudmyla Zaitseva); prize in the Faculty competition for the best diploma thesis, 2023
-  - Analiza danych medycznych w oparciu o wielomianową regresję logistyczną — Maciej Kaczyński, bachelor’s thesis (supervisor: Dr Michał Kos); honourable mention in the Faculty competition for the best diploma thesis, 2022
-  - Predykcja liczby osób hospitalizowanych oraz w stanie ciężkim dla drugiej i trzeciej fali pandemii COVID-19 — Patrycja Hęćka, master’s thesis (supervisor: Dr hab. Krzysztof Topolski); prize in the Faculty competition for the best diploma thesis, 2022
-
-  :::
-
-  ## Seminars {#seminaria}
-
-  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest miejsce ich wyświetlania. -->
-
-  ::seminaria
-
-  ## Documents {#dokumenty}
-
-  <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
-
-  :::pliki
-
-  - [Guide to the first-cycle programme (from 2026/27)](/pliki/studia/przewodnik-mt-lic.pdf) — AD study plan — Table 13; choosing a specialisation — chapter IX (in Polish)
-  - [Guide to the second-cycle programme (from 2026/27)](/pliki/studia/przewodnik-mt-mgr.pdf) — AD study plan — Table 2; prerequisites — chapter I (in Polish)
-  - [Study programme from 2026/27 (UWr Senate resolution no. 48/2026)](https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf) — UWr Public Information Bulletin (in Polish)
-  - [Scope of the master's examination — data analysis](/pliki/studia/mgr21-ad-zakres.pdf) — Required notions and sample problems (programme of 2019 or later; in Polish)
-  - [Notes on the previous master's programme](/pliki/studia/stary-program-mt-mgr.pdf) — Compulsory and recommended elective courses for the AD specialisation (in Polish)
-  - [Changes to the course offer due to the new programme (2026)](/pliki/studia/zmiany2026.pdf) — Part D — information for data analysis students (in Polish)
-
-  :::
-
-  ## FAQ {#pytania}
-
-  <!-- PYTANIA: Każdy nagłówek ### rozpoczyna pytanie, pod nim odpowiedź. -->
-
-  :::pytania
-
-  ### When and how do I declare the data analysis specialisation?
-
-  In the first cycle — at the end of semester 4, by **30 June**, using Form C2. The plans of the data analysis, actuarial and financial mathematics, applied mathematics and theoretical mathematics specialisations are similar enough in semesters 1–4 that you can postpone the decision until the end of semester 4, but it is worth preparing for it from semester 2. In the second cycle — at the beginning of semester 1, by **15 October**, using Form C3. Deadlines and forms: [programme page](/studia/matematyka#terminy).
-
-  ### Can I change my specialisation or complete two?
-
-  In the first cycle you can change your declaration until the end of your studies, although you may have to make up differences in the programme. In exceptional cases, with the Dean's consent, you can choose two specialisations. In the second cycle, changing your declaration or completing two specialisations is possible with the Dean's consent.
-
-  ### Can I choose this specialisation in the second cycle if I studied something else before?
-
-  Yes, but the specialisation requires the knowledge and skills taught in the first-cycle mathematics courses **Programming and data analysis in R** (Introduction to R also meets this requirement), **Linear models** and **Statistics**. Missing competences can be made up during your studies, but ECTS credits for such supplementary courses do not count towards the 120 ECTS required to graduate.
-
-  ### Do I have to take the extended (R) versions of courses?
-
-  There is no such requirement. The coordinators recommend the extended version of **Probability 1 R**, because it makes the specialisation considerably easier. For mathematical analysis, linear algebra, introduction to mathematics, differential equations, topology and measure and integral, choose the version that best matches your abilities. The choice of version of Algebra 1 is not significant for this specialisation.
-
-  ### Can I replace Foundations of practical statistics with another statistics course?
-
-  **No.** Students of some specialisations may replace this course with Statistics or Foundations of statistics, but this is not possible in the data analysis specialisation. Foundations of practical statistics is needed for Linear models in semester 5, which in turn is needed for Advanced linear models and Analysis of large data sets in semester 6.
-
-  ### Do I write a thesis in the first cycle?
-
-  **No.** First-cycle mathematics students do not write a thesis. The studies end with a written diploma examination covering Mathematical analysis 1–3, Linear algebra 1–2, Algebra 1, Differential equations 1 and Probability 1. You write a master's thesis in the second cycle.
-
-  ### What does the master's examination look like in this specialisation?
-
-  The examination has a written and an oral part. The written part covers the compulsory courses of the specialisation, and the oral part concerns the topic of your master's thesis. The required notions and sample problems are listed in the document “Scope of the master's examination — data analysis”, and the exam rules are on the [Exams and diploma](/studia/egzaminy-i-dyplom#egzamin-magisterski) page.
-
-  ### I study under the previous programme — what about Methods of classification and dimensionality reduction?
-
-  The course will no longer be offered. Its syllabus is very close to the new course **Machine learning** (summer semester), which can replace it. However, you cannot take Machine learning if you have already completed Methods of classification and dimensionality reduction.
-
-  :::
-
-  ## Coordinators {#opiekun}
-
-  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest miejsce ich wyświetlania. -->
-
-  ::opiekun
+  - >-
+    Zakres egzaminu magisterskiego dla programu od 2026/27 — obecny dokument
+    (mgr21-ad-zakres.pdf) dotyczy programu z 2019 r. i obejmuje m.in. przedmioty
+    Statistical learning oraz Metody klasyfikacji i redukcji wymiaru;
+    potwierdzić aktualność lub podmienić.
+  - >-
+    Przykładowe tematy prac — obecnie prace ze statystyki i analizy danych
+    wyróżnione w konkursie WMI 2022–2024 (bez potwierdzenia, że autorzy
+    realizowali specjalność AD); potwierdzić lub uzupełnić listą tematów od
+    opiekunów (na listach tematów tem6/tem7 nie ma tematów pracowników Zakładu
+    Statystyki).
+  - >-
+    Przykładowe przedmioty do wyboru — wybór redakcyjny z Tabel 8–9 przewodnika
+    II stopnia; przewodnik nie podaje listy przedmiotów polecanych dla AD — do
+    potwierdzenia przez opiekunów.
+  - >-
+    Seminaria przeglądowe dla AD w bieżącym roku — uzupełnić aktualną listę (w
+    USOS jako przykład znaleziono tylko „Modele grafowe i wnioskowanie
+    przyczynowe”, zima 2024/25).
+  - >-
+    Kariera — brak danych o losach absolwentów samej specjalności; ewentualnie
+    uzupełnić o informacje od opiekunów (np. praktyki, współpraca z
+    pracodawcami).
+  - >-
+    Akapit „Dla kogo” i kafelki „Co wyróżnia specjalność” — sformułowania
+    redakcyjne na podstawie programu; do akceptacji przez opiekunów.
+  - >-
+    Brak osobnego dokumentu specjalności AD (takiego jak
+    spec-matematyka-stosowana.pdf dla MS) — jeśli istnieje, dodać do Dokumentów.
 baner:
-  opis: Statystyka matematyczna, modele liniowe, uczenie maszynowe i metody analizy dużych zbiorów danych, a do tego programowanie w R, Pythonie i SQL.
-  opis_en: Mathematical statistics, linear models, machine learning and methods for analysing large data sets, together with programming in R, Python and SQL.
+  opis: >-
+    Statystyka matematyczna, modele liniowe, uczenie maszynowe i metody analizy
+    dużych zbiorów danych, a do tego programowanie w R, Pythonie i SQL.
+  opis_en: >-
+    Mathematical statistics, linear models, machine learning and methods for
+    analysing large data sets, together with programming in R, Python and SQL.
   haslo: Od danych do wniosków
   haslo_en: From data to conclusions
   skrot: AD
@@ -310,14 +767,16 @@ baner:
       n_en: I and II
       etykieta: stopień studiów
       etykieta_en: study cycles
+      pozycja: false
     - n: 4. sem.
       n_en: sem. 4
       etykieta: wybór specjalności
       etykieta_en: choice of specialisation
+      pozycja: false
     - n: "17"
       etykieta: przedmiotów specjalności
       etykieta_en: specialisation courses
-format_tresci: jawne
+      pozycja: false
 ---
 <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
 
