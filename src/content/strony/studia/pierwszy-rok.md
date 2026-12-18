@@ -999,10 +999,7 @@ Opiekun roku to pierwsza osoba, do której warto zwracać się z pytaniami i pro
 Dane kontaktowe sekretariatu dydaktycznego i dziekanatu są w sekcji [Kontakt](#kontakt).
 
 
-- **SIAD:** w semestrach 1–2 — analiza matematyczna i algebra liniowa (w wersji dla kierunku), wstęp do matematyki, programowanie w Pythonie i wizualizacja danych oraz podstawowy warsztat AI. Zajęcia są w planie Instytutu (grupy oznaczone „tylko dla SIAD”). Na 1. semestrze na zajęcia zapisuje sekretariat dydaktyczny. Więcej: [Sztuczna inteligencja w analizie danych](/studia/siad).
-- **ISIM:** obowiązkowe są Logika dla informatyków i Analiza matematyczna I; polecana jest m.in. Algebra liniowa 1R. Na 1. semestrze na zajęcia Instytutu zapisujesz się sam w USOSweb, a tutorzy przeglądają wybrane przedmioty. Osoby przyjęte równocześnie na ISIM i matematykę nie pisały testu kwalifikacyjnego. Więcej: [ISIM](/studia/isim).
-
-## Jak wyglądają zajęcia i jak się uczyć {#jak-wyglądają-zajęcia-i-jak-się-uczyć}
+## Jak wyglądają zajęcia i jak się uczyć {#jak-wyglądają-zajęcia}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
@@ -1018,6 +1015,8 @@ Do **egzaminu** w sesji mogą przystąpić tylko osoby, które zaliczyły ćwicz
 > Dwukrotne niezaliczenie tego samego przedmiotu obowiązkowego zazwyczaj skutkuje skreśleniem z listy studentów, a za powtarzanie przedmiotu trzeba zapłacić.
 
 W Instytucie nie obowiązuje parzystość tygodni podawana przez USOS, ale **kolory dni**: w przypadku zajęć odbywających się co drugi tydzień jedna grupa ma zajęcia w dniach pomarańczowych, a druga w niebieskich — zob. [Kolory dni](/studia/rok-akademicki#kolory-dni).
+
+## Jak się uczyć {#jak-się-uczyć}
 
 Rady z przewodnika:
 
