@@ -60,3 +60,41 @@ osoby_ze_spisu: []
 | Analiza matematyczna III | 13.00 – 16.00 | EM |
 
 ## Sesja poprawkowa
+
+### 17 lutego (środa)
+| Przedmiot | Godziny | Sala |
+|---|---|---|
+| Analiza matematyczna 1 | 9.00 – 13.30 | HS |
+| Analiza matematyczna I | 9.00 – 13.00 | WS |
+| Analiza matematyczna 1 (AI) | 9.00 – 13.00 | EM |
+| Algebra liniowa 2 | 9.00 – 12.00 | 601 |
+| Programowanie 2 (Python) | 9.00 – 11.00 | HS |
+
+### 18 lutego (czwartek)
+| Przedmiot | Godziny | Sala |
+|---|---|---|
+| Algebra 1 | 9.00 – 11.30 | HS |
+| Algebra 1 R | 9.00 – 11.30 | 601 |
+| Algebra II | 9.00 – 11.30 | 602 |
+
+### 19 lutego (piątek)
+| Przedmiot | Godziny | Sala |
+|---|---|---|
+| Algebra liniowa 1 | 9.00 – 12.30 | HS |
+| Algebra liniowa 1 R | 9.00 – 12.00 | WS |
+| Miara i całka | 9.00 – 12.30 | EM |
+
+### 22 lutego (poniedziałek)
+| Przedmiot | Godziny | Sala |
+|---|---|---|
+| Analiza i topologia | 9.00 – 11.30 | HS |
+| Analiza i topologia R | 9.00 – 11.30 | WS |
+| Egzamin licencjacki | 9.00 - 14.00 | 602 |
+
+### 23 lutego (wtorek)
+| Przedmiot | Godziny | Sala |
+|---|---|---|
+| Wstęp do matematyki | 9.00 – 12.00 | HS |
+| Wstęp do matematyki R | 9.00 – 12.00 | 601 |
+| Analiza matematyczna 3 | 9.00 – 12.00 | WS |
+| Analiza matematyczna III | 9.00 – 12.00 | EM |
