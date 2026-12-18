@@ -885,8 +885,7 @@ Szczegółowe zasady:
 z lektoratów w SPNJO — nowe](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437), 
 
 [Zasady nauczania nowożytnych języków obcych oraz rozliczania studentów
-z lektoratów w SPNJO — stare]
-(https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf).
+z lektoratów w SPNJO — stare](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf).
 
 ### Wychowanie fizyczne
 
@@ -898,8 +897,6 @@ z lektoratów w SPNJO — stare]
 - Szczegóły znajdziesz w [regulaminie organizacji zajęć i zaliczeń wychowania fizycznego](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867).
 
 <!-- KONTAKTY: Punkt zaczyna się *rolą*, potem jest **osoba lub instytucja**. e-mail:, tel.: i pokój: tworzą pary etykieta–wartość. Kontynuacje wcinaj 2 spacjami; na końcu poprzedniej linii zostaw 2 spacje. Bez pustych linii wewnątrz kontaktu. -->
-
-:::
 
 ## Kontakt {#kontakt}
 
