@@ -690,8 +690,6 @@ Semestr zimowy 2026/27:
 
 Pełny kalendarz roku jest na stronie: [Rok akademicki](/studia/rok-akademicki).
 
-[Harmonogram sesji](/studia/zajecia/harmonogram-sesji)
-
 ## Plan zajęć i oferta przedmiotów {#plan-zajęć-i-oferta-przedmiotów}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -716,7 +714,7 @@ Pozostałe informacje dla studentów pierwszego roku studiów licencjackich znaj
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-Na zajęcia Instytutu Matematycznego zapisujesz się samodzielnie w [USOSweb](https://usosweb.uwr.edu.pl/). Wyjątki:
+Na zajęcia Instytutu Matematycznego student zapisuje się samodzielnie w [USOSweb](https://usosweb.uwr.edu.pl/). Wyjątki:
 
 - studentów **1. semestru** studiów I stopnia na kierunkach *matematyka* i *sztuczna inteligencja w analizie danych* (SIAD) zapisuje na zajęcia sekretariat dydaktyczny (studenci 1. semestru ISIM zapisują się sami);
 - osobne systemy zapisów obowiązują na [kursy e-learningowe](/studia/zajecia#e-learning) z Hasselt University (formularze H1 i H2), zajęcia Instytutu Informatyki (System Zapisów Instytutu Informatyki), [lektoraty i zajęcia wychowania fizycznego](/studia/zajecia#lektoraty-i-wf)
@@ -737,9 +735,15 @@ Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie �
 
 ### Limity miejsc
 
-Każda grupa ma limit miejsc wynikający z pojemności sali, formy zajęć i równego podziału studentów między grupy. Przy dużym zainteresowaniu przedmiotem limit może zostać — jeśli to możliwe — zwiększony albo może powstać dodatkowa grupa. W wyjątkowych sytuacjach możesz złożyć szczegółowo uzasadniony wniosek o wpis ponad limit — [Formularz B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) (dostępny od początku II tury).
+Każda grupa ma limit miejsc wynikający z pojemności sali, formy zajęć i równego podziału studentów między grupy. Przy dużym zainteresowaniu przedmiotem limit może zostać — jeśli to możliwe — zwiększony albo może powstać dodatkowa grupa. W wyjątkowych sytuacjach możesz złożyć szczegółowo uzasadniony wniosek o wpis ponad limit — [Formularz B2](#formularze) (dostępny od początku II tury).
 
 > **Uwaga:** USOSadm (dla dziekanatów i sekretariatów dydaktycznych) i USOSweb (dla studentów) mają osobne bazy danych, synchronizowane raz dziennie, koło północy. Wprowadzane przez sekretariat dydaktyczny zmiany limitów, liczby grup, sal lub terminów zajęć zobaczysz dopiero następnego dnia, a sekretariat widzi stan zapisów z ostatniej synchronizacji.
+
+### Dobrze obyczaje akademickie
+
+1. Student zapisuje się wyłącznie na zajęcia, w których może i planuje uczestniczyć. Nie wolno rejestrować się na przedmioty już zaliczone, ani na takie do których nie spełnia wymogów wstępnych (chyba, że uzyskał zgodę na rejestrację bez spełnionych wymogów wstępnych).
+2. W przypadku przedmiotów prowadzonych na dwóch poziomach można być zarejestrowanym jednocześnie tylko na jeden z poziomów.
+3. W razie rezygnacji z przedmiotu należy **niezwłocznie** wyrejestrować się, nie czekając na koniec okresu zapisów, zwłaszcza z zajęć z ograniczoną liczbą miejsc.
 
 ### Wypisanie się po zamknięciu zapisów
 
@@ -748,8 +752,6 @@ Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacja
 1. zmiana wersji rozszerzonej na standardową — Formularz B3 (zob. wyżej);
 2. wyrejestrowanie z kursu e-learningowego z Hasselt University — Formularz H2 (zob. [E-learning](#e-learning));
 3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): Formularz A1 (studia I stopnia) lub A2 (studia II stopnia). Przy przedmiotach z projektem zespołowym (np. *Zespołowy projekt specjalnościowy*) potrzebna jest dodatkowo zgoda prowadzącego. To prawo przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
-
-> Zapisuj się tylko na zajęcia, w których planujesz uczestniczyć — nie wolno zapisywać się na przedmioty już zaliczone, bez spełnionych wymagań wstępnych (chyba że masz na to zgodę) ani na dwa poziomy przedmiotu naraz. Jeśli rezygnujesz, wypisz się od razu, nie czekając na koniec zapisów — zwłaszcza z zajęć z ograniczoną liczbą miejsc.
 
 ## Kształcenie nauczycielskie {#ksztalcenie-nauczycielskie}
 
