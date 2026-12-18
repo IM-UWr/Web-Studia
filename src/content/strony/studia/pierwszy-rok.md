@@ -1002,20 +1002,6 @@ Dane kontaktowe sekretariatu dydaktycznego i dziekanatu są w sekcji [Kontakt](#
 - **SIAD:** w semestrach 1–2 — analiza matematyczna i algebra liniowa (w wersji dla kierunku), wstęp do matematyki, programowanie w Pythonie i wizualizacja danych oraz podstawowy warsztat AI. Zajęcia są w planie Instytutu (grupy oznaczone „tylko dla SIAD”). Na 1. semestrze na zajęcia zapisuje sekretariat dydaktyczny. Więcej: [Sztuczna inteligencja w analizie danych](/studia/siad).
 - **ISIM:** obowiązkowe są Logika dla informatyków i Analiza matematyczna I; polecana jest m.in. Algebra liniowa 1R. Na 1. semestrze na zajęcia Instytutu zapisujesz się sam w USOSweb, a tutorzy przeglądają wybrane przedmioty. Osoby przyjęte równocześnie na ISIM i matematykę nie pisały testu kwalifikacyjnego. Więcej: [ISIM](/studia/isim).
 
-## Wersja standardowa czy rozszerzona? {#wersja-standardowa-czy-rozszerzona}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-- Wykłady na **poziomie standardowym** są bardziej elementarne: więcej przykładów, mniejszy nacisk na teorię. Wykłady na **poziomie rozszerzonym** traktują materiał głębiej, kładą większy nacisk na teorię i wymagają większej sprawności w przyswajaniu nowych zagadnień.
-- Na 1. semestrze o przydziale zdecydowały wyniki testu kwalifikacyjnego i matury rozszerzonej z matematyki (z uwzględnieniem deklaracji złożonych podczas testu).
-- **Przejście z wersji rozszerzonej na standardową** jest możliwe dla każdego przedmiotu osobno — na [formularzu B3](https://forms.cloud.microsoft/e/h0HMFkuYvb). Termin ustalają wykładowcy obu wersji i ogłaszają go do końca drugiego tygodnia zajęć; decyzję trzeba podjąć najpóźniej po pierwszym kolokwium z wersji rozszerzonej.
-- Na 2. semestrze analizę i algebrę liniową kontynuuje się prawie zawsze na tym samym poziomie. Można przejść na poziom mniej zaawansowany; zmiana w przeciwnym kierunku zdarza się bardzo rzadko, ale jest dozwolona. Wymóg wstępny w postaci wersji standardowej przedmiotu spełnia też jego wersja rozszerzona.
-- Osoby, które choćby rozważają specjalność *matematyka teoretyczna*, powinny od początku zaliczać wszystkie przedmioty na poziomie rozszerzonym (a na 2. semestrze — Topologię). Plany pozostałych specjalności (poza nauczycielską) w semestrach 1–4 są zbliżone, ale różnią się drobnymi szczegółami, m.in. wyborem wersji standardowej lub rozszerzonej niektórych przedmiotów — zob. [Przewodnik po programie studiów I stopnia (PDF)](/pliki/studia/przewodnik-mt-lic.pdf).
-- W USOSweb można być zapisanym jednocześnie tylko na jeden poziom danego przedmiotu.
-
-> Przydział do poziomu i grupy na 1. semestrze dotyczy wyłącznie przedmiotów pierwszego semestru. Nie ogranicza wyboru przedmiotów na kolejnych semestrach ani wyboru specjalności.
-
-
 ## Zaliczenie pierwszego roku (matematyka) {#zaliczenie-pierwszego-roku-matematyka}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
