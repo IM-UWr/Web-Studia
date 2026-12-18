@@ -606,7 +606,9 @@ osoby_ze_spisu: []
 ---
 ## Regulamin studiów
 
-Najważniejszym aktem prawa wewnętrznego regulującym zasady studiowania jest - [Regulamin studiów na Uniwersytecie Wrocławskim](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf) (uchwała Senatu nr 68/2024) i jego [zmiana](https://uwr.edu.pl/wp-content/uploads/2026/08/Uchwala-Nr-35_2026-Senatu-UWr-z-2026-04-22-zmieniajaca-uchwale-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim.pdf) (uchwała nr 35/2026 — rezygnacja przez USOS od 1 października 2026 r.) — [strona regulaminu](https://uwr.edu.pl/regulamin-studiow/)
+Najważniejszym aktem prawa wewnętrznego regulującym zasady studiowania jest - [Regulamin studiów na Uniwersytecie Wrocławskim](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf) 
+
+Więcej na temat regulaminu studiów (w tym jego zmiany) na [stronie regulaminu](https://uwr.edu.pl/regulamin-studiow/).
 
 ## Najczęstsze sprawy krok po kroku {#najczęstsze-sprawy-krok-po-kroku}
 
