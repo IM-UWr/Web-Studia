@@ -544,19 +544,6 @@ opis_en: >-
   system, bachelor's and master's exams, dates and past exam papers.
 haslo: Droga do dyplomu
 haslo_en: The road to your diploma
-liczby:
-  - n: "81"
-    etykieta: zestawów licencjackich
-    etykieta_en: bachelor's exam papers
-    pozycja: false
-  - n: "65"
-    etykieta: zestawów magisterskich
-    etykieta_en: master's exam papers
-    pozycja: false
-  - n: "25"
-    etykieta: lat archiwum zadań
-    etykieta_en: years of past papers
-    pozycja: false
 osoby_ze_spisu: []
 ---
 ## Stypendia i pomoc materialna {#stypendia-i-pomoc-materialna}
