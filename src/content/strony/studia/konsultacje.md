@@ -91,14 +91,8 @@ tresc_en: >
   - University coordinator for PhD students: Jolanta Żukiewicz, MA,
   [jolanta.zukiewicz@uwr.edu.pl](mailto:jolanta.zukiewicz@uwr.edu.pl)
 format_tresci: jawne
-opis: >-
-  Krajowy program mobilności studentów i doktorantów — semestr lub rok
-  akademicki na innej polskiej uczelni.
-opis_en: >-
-  National mobility programme for students and PhD students — a semester or an
-  academic year at another Polish university.
-haslo: Semestr na innej uczelni
-haslo_en: A semester at another university
+opis: Konsultacje pracowników i doktorantów
+opis_en: Office hours
 osoby_ze_spisu: []
 ---
 <!-- UKŁAD JAWNY: ## rozpoczyna sekcję w spisie. Nazwę można zmieniać; {#id} zachowuje adres. Bloki :::nazwa … ::: sterują wyglądem; komentarze są tylko instrukcjami dla redaktora. -->
