@@ -28,13 +28,16 @@ Przewodnik dla studentów Instytutu Matematycznego: kto czym się zajmuje, jak z
 
 ### Dziekanat Wydziału Matematyki i Informatyki
 
-ul. Joliot-Curie 15 (budynek Instytutu Informatyki), [dziekanat.wmi@uwr.edu.pl](mailto:dziekanat.wmi@uwr.edu.pl), tel. 71 375 7890. **Godziny otwarcia: poniedziałek–czwartek 11:00–14:00, w piątki dziekanat jest nieczynny.**
+ul. Joliot-Curie 15 (budynek Instytutu Informatyki), [dziekanat.wmi@uwr.edu.pl](mailto:dziekanat.wmi@uwr.edu.pl), tel. 71 375 7890. 
+
+**Godziny otwarcia**: poniedziałek–czwartek 11:00–14:00, w piątki dziekanat jest nieczynny.
 
 | Zakres | Osoba | Telefon | E-mail |
 | --- | --- | --- | --- |
 | Matematyka I stopień | mgr Krystyna Piekarska | 71 375 7893 | [Krystyna.Piekarska@uwr.edu.pl](mailto:Krystyna.Piekarska@uwr.edu.pl) |
 | Matematyka II stopień | mgr Ewa Ratajczak | 71 375 7894 | [Ewa.Ratajczak@uwr.edu.pl](mailto:Ewa.Ratajczak@uwr.edu.pl) |
-| Informatyka, ISIM — studia I stopnia | mgr Joanna Jędrzejkowska | 71 375 7892 | [Joanna.Jedrzejkowska@uwr.edu.pl](mailto:Joanna.Jedrzejkowska@uwr.edu.pl) |
+| ISIM | mgr Joanna Jędrzejkowska | 71 375 7892 | [Joanna.Jedrzejkowska@uwr.edu.pl](mailto:Joanna.Jedrzejkowska@uwr.edu.pl) |
+| SIAD | mgr Monika Retmaniak | 71 375 7890 | [Monika.Retmaniak@uwr.edu.pl](mailto:Monika.Retmaniak@uwr.edu.pl) |
 | Pomoc materialna (stypendia, zapomogi) | mgr Monika Retmaniak | 71 375 7890 | [Monika.Retmaniak@uwr.edu.pl](mailto:Monika.Retmaniak@uwr.edu.pl) |
 
 **Prodziekan ds. dydaktyki matematyki i spraw studenckich:** dr hab. Andrzej Raczyński, [Andrzej.Raczynski@uwr.edu.pl](mailto:Andrzej.Raczynski@uwr.edu.pl) — dyżur w poniedziałki 11:00–12:00. Zmiany i odwołania dyżurów: [Dyżury dziekańskie](https://wmi.uwr.edu.pl/dziekanat/dyzury-dziekanskie/).
