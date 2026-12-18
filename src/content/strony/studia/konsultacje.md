@@ -12,10 +12,24 @@ tresc_en: >
   -->
 
 
-  MOST is a mobility programme for students and PhD students. Running since
-  1999, it lets participants study for a semester or a full academic year at one
-  of twenty-nine partner universities in Poland. Participation is free of charge
-  and does not depend on the mode of study.
+  Every teaching staff member sets aside time each week to meet with
+  students—two hours per week (one hour for PhD students). This is the best
+  place to ask about anything you find unclear: visit your lecturer or class
+  instructor (you are also welcome to go to any other faculty member) and come
+  prepared with specific questions.
+
+
+  The office hours schedule is published each semester, separately for faculty
+  and PhD students. You can also find email addresses and office numbers for
+  both staff and PhD students in the staff directory; many profiles also include
+  a link to their personal homepage.
+
+
+  ## Konsultacje pracowników {#konsultacje-pracownikow}
+
+
+  Konsultacje pracowników w semestrze zimowym 2026/27
+
 
 
   ## Who can apply {#kto-może-wziąć-udział}
@@ -103,7 +117,7 @@ osoby_ze_spisu: []
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-Każdy pracownik prowadzący zajęcia przeznacza co tydzień czas na spotkania ze studentami — dwie godziny w tygodniu (doktoranci — godzinę). To najlepsze miejsce, żeby zapytać o niezrozumiały materiał: przyjdź do swojego wykładowcy lub prowadzącego ćwiczenia (możesz też pójść do każdego innego pracownika) i przygotuj wcześniej konkretne pytania.
+Każdy pracownik prowadzący zajęcia przeznacza co tydzień czas na spotkania ze studentami — dwie godziny w tygodniu (doktoranci — godzinę). To najlepsze miejsce, żeby zapytać o niezrozumiały materiał: można przyjść z pytaniami do swojego wykładowcy lub prowadzącego ćwiczenia (a także do każdego innego pracownika).
 
 Wykaz konsultacji publikowany jest na każdy semestr, osobno dla pracowników i dla doktorantów. Adresy e-mail i numery pokojów pracowników i doktorantów znajdziesz też w [spisie pracowników](/pracownicy); przy wielu osobach jest tam też link do strony domowej.
 
