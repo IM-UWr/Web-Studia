@@ -828,16 +828,14 @@ Terminy egzaminów z wykładów nieujętych w powyższych harmonogramach ogłasz
 
 Kursy e-learningowe dla studentów studiów magisterskich, organizowane we współpracy z Hasselt University (Belgia):
 
-| Kurs | Semestr | Wymagania wstępne |
-| --- | --- | --- |
-| *Computer Intensive Methods* (najłatwiejszy z tych kursów) | zimowy | podstawy statystyki (*Podstawy statystyki praktycznej*, *Statystyka* lub *Podstawy statystyki*) |
-| *Introduction to Bayesian Inference* | letni | *Statystyka* i *Modele liniowe* |
-| *Bayesian Data Analysis* | zimowy | *Introduction to Bayesian Inference* |
-| *Semiparametric Regression* | zimowy | *Modele liniowe* oraz *Statystyka* lub *Wnioskowanie statystyczne* (zalecane: *Zaawansowane modele liniowe*) |
+| Kurs | Semestr | Prowadzący | Wymagania wstępne |
+| --- | --- | --- | --- |
+| *Computer Intensive Methods* (najłatwiejszy z tych kursów) | zimowy | Hasselt University | podstawy statystyki (*Podstawy statystyki praktycznej*, *Statystyka* lub *Podstawy statystyki*) |
+| *Introduction to Bayesian Inference* | letni | Hasselt University | *Statystyka* i *Modele liniowe* |
+| *Bayesian Data Analysis* | zimowy | Hasselt University | *Introduction to Bayesian Inference* |
+| *Semiparametric Regression* | zimowy | Uniwersytet Wrocławski | *Modele liniowe* oraz *Statystyka* lub *Wnioskowanie statystyczne* (zalecane: *Zaawansowane modele liniowe*) |
 
-Pierwsze trzy kursy prowadzi Hasselt University, *Semiparametric Regression* — Uniwersytet Wrocławski.
-
-1. **Rejestracja** odbywa się poza USOSweb i trwa bardzo krótko — 2–3 dni od początku semestru (zima 2026/27: do poniedziałku 5 października). Wypełnij [Formularz H1](https://forms.cloud.microsoft/e/fsh598KCeu), a na kursy prowadzone przez Hasselt University zarejestruj się dodatkowo w systemie Hasselt University jako „interuniversity guest” (program 50-AGASTSTAb, 2026–2027); trzeba przesłać paszport i dyplom ukończenia studiów. Instrukcja krok po kroku: [Registering at Hasselt University (PDF, po angielsku)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). W razie problemów z rejestracją w Hasselt pisz na adres [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
+1. **Rejestracja** odbywa się poza USOSweb i trwa bardzo krótko — 2–3 dni od początku semestru (zima 2026/27: do poniedziałku 5 października). Wypełnij [Formularz H1](#formularze), a na kursy prowadzone przez Hasselt University zarejestruj się dodatkowo w systemie Hasselt University jako „interuniversity guest” (program 50-AGASTSTAb, 2026–2027); trzeba przesłać paszport i dyplom ukończenia studiów. Instrukcja krok po kroku: [Registering at Hasselt University (PDF, po angielsku)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). W razie problemów z rejestracją w Hasselt pisz na adres [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
 2. **Platformy:** dostęp do Blackboard (kursy Hasselt University) przyznawany jest w ciągu kilku dni od rejestracji; *Semiparametric Regression* prowadzony jest na Moodle — [SKOS](https://skos.ii.uni.wroc.pl/) (logowanie jak do USOSweb).
 3. **Wyrejestrowanie** jest możliwe mniej więcej przez pierwszy miesiąc zajęć (zima 2026/27: do wtorku 10 listopada): wyrejestruj się w systemie Hasselt University (kursy Hasselt) i złóż Formularz H2. Nie wykorzystuje to jednorazowego prawa do wypisania się z przedmiotu (A1/A2).
 
