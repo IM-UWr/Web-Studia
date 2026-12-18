@@ -683,10 +683,10 @@ Semestr zimowy 2026/27:
 
 | Termin | Co |
 | --- | --- |
-| do 10 listopada 2026 (wtorek) | wyrejestrowanie z kursu e-learningowego z Hasselt University — Formularz H2 (zob. [E-learning](#e-learning)) |
+| do 10 listopada 2026 (wtorek) | wyrejestrowanie z [kursu e-learningowego](#e-learning) z Hasselt University — [Formularz H2](#formularze) |
 | do 30 listopada 2026 | jednorazowe wypisanie z przedmiotu po zamknięciu zapisów — [Formularz A1 lub A2](#formularze) |
-| 6–16 lutego 2027 | sesja egzaminacyjna — [harmonogram egzaminów (PDF)](/pliki/studia/zajecia/sesja2027luty.pdf) |
-| 17–23 lutego 2027 | sesja poprawkowa — [harmonogram egzaminów poprawkowych (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf) |
+| 6–16 lutego 2027 | sesja egzaminacyjna — [Harmonogram sesji](/studia/zajecia/harmonogram-sesji#sesja-podstawowa) |
+| 17–23 lutego 2027 | sesja poprawkowa — [Harmonogram sesji](/studia/zajecia/harmonogram-sesji#sesja-poprawkowa) |
 
 Pełny kalendarz roku jest na stronie: [Rok akademicki](/studia/rok-akademicki).
 
