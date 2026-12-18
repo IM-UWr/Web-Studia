@@ -604,6 +604,10 @@ haslo: Co, gdzie i jak załatwić
 haslo_en: What to arrange, where and how
 osoby_ze_spisu: []
 ---
+## Regulamin studiów
+
+Najważniejszym aktem prawa wewnętrznego regulującym zasady studiowania jest - [Regulamin studiów na Uniwersytecie Wrocławskim](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf) (uchwała Senatu nr 68/2024) i jego [zmiana](https://uwr.edu.pl/wp-content/uploads/2026/08/Uchwala-Nr-35_2026-Senatu-UWr-z-2026-04-22-zmieniajaca-uchwale-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim.pdf) (uchwała nr 35/2026 — rezygnacja przez USOS od 1 października 2026 r.) — [strona regulaminu](https://uwr.edu.pl/regulamin-studiow/)
+
 ## Najczęstsze sprawy krok po kroku {#najczęstsze-sprawy-krok-po-kroku}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -689,7 +693,6 @@ Jeśli nie spełniasz warunków:
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-- [Regulamin studiów na Uniwersytecie Wrocławskim](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf) (uchwała Senatu nr 68/2024) i jego [zmiana](https://uwr.edu.pl/wp-content/uploads/2026/08/Uchwala-Nr-35_2026-Senatu-UWr-z-2026-04-22-zmieniajaca-uchwale-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim.pdf) (uchwała nr 35/2026 — rezygnacja przez USOS od 1 października 2026 r.) — [strona regulaminu](https://uwr.edu.pl/regulamin-studiow/)
 - [Minimalne warunki zaliczenia semestru na kierunku matematyka](https://bip.uni.wroc.pl/download/attachment/37996/uchwala-nr-10-w-sprawie-okreslenia-minimalnych-warunkow-zaliczenia-semestru-na-kierunku-matematyka.pdf) (uchwała Rady Wydziału nr 10/2023)
 - [Warunki powtórnego wpisu na semestr na kierunku matematyka](https://bip.uni.wroc.pl/download/attachment/37997/uchwala-nr-11-w-sprawie-okreslenia-warunkow-wymaganych-na-powtorny-wpis-na-semestr-na-kierunku-matematyka.pdf) (uchwała Rady Wydziału nr 11/2023)
 - [Regulamin świadczeń dla studentów](https://uwr.edu.pl/wp-content/uploads/2026/10/Tekst-ujednolicony-zarz.-196-2023-Regulamin-swiadczen-dla-studentow-po-zarz.-153-2026.pdf) (zarządzenie Rektora nr 196/2023, tekst ujednolicony)
