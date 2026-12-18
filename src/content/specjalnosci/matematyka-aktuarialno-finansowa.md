@@ -1,313 +1,767 @@
 ---
+nazwa: Matematyka aktuarialno-finansowa
+nazwa_en: Actuarial and financial mathematics
+opublikowany: false
+tresc_en: >
+  <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można
+  zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
+
+
+  ## About {#o-specjalnosci}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  Actuarial and financial mathematics is about describing and pricing risk. How
+  much should a life insurance policy cost? What reserves must an insurer hold,
+  and how likely is its ruin? What is a derivative worth, and how do you build a
+  portfolio that protects against price movements? To answer such questions you
+  need probability theory and stochastic processes — and that is the core of
+  this specialisation. It is offered in the mathematics programme in **both the
+  first and the second cycle**.
+
+
+  ### What you do in class
+
+
+  You calculate with life tables, premiums and reserves, compound loss
+  distributions and risk measures; you price options in the binomial and
+  Black–Scholes models and design hedging strategies; you simulate random
+  variables and processes with Monte Carlo methods. Financial Engineering 1
+  includes lab sessions, and students present their own analyses — in 2017, for
+  example, students of this course gave an open presentation on delta and gamma
+  hedging, testing their strategy on historical market data. Programming in
+  Python and databases (SQL) are part of the plan too.
+
+
+  Compared with related specialisations, data analysis focuses on statistics and
+  machine learning, and applied mathematics mainly on modelling, differential
+  equations and numerical methods, while actuarial and financial mathematics
+  focuses on probability, stochastic processes and their applications in
+  insurance and finance.
+
+
+  ### First cycle (bachelor's)
+
+
+  In semesters 1–4 the plans of four specialisations — data analysis, actuarial
+  and financial mathematics, applied mathematics and theoretical mathematics —
+  are very similar, so you make the final choice at the end of semester 4. In
+  semester 2 you can take **Actuarial and Financial Overview**, a course meant
+  to introduce the specialisation. Then come Programming 2 (Python) in semester
+  3, **Probability Theory 1 R** (compulsory extended version) and **Basic
+  Financial Instruments** in semester 4, **Probability Theory 2 R**,
+  **Introduction to Insurance Mathematics** and Databases in semester 5, and
+  **Introduction to Financial Engineering**, Foundations of Statistics and a
+  team project in semester 6. In addition, you take mathematical electives
+  (categories L, M or T) worth at least 12 ECTS. In the programme from 2026/27
+  the first cycle ends with a written diploma examination, without a thesis.
+
+
+  ### Second cycle (master's)
+
+
+  You declare the specialisation at the beginning of your studies. The core
+  consists of six courses: **Stochastic Analysis**, **Introduction to Stochastic
+  Processes** and **Introduction to Simulation and Monte Carlo Methods**
+  (semester 1), **Life Insurance Mathematics** and **Financial Engineering 1**
+  (semester 2), and **Property and Personal Insurance Mathematics** (semester
+  3). The semesters given apply to students starting in October; for a February
+  start the order is different (see the guide). You also choose mathematical
+  electives (at least 42 ECTS in categories M or T and 6 ECTS in categories L, M
+  or T) and two survey seminars, and you write a master's thesis. The written
+  part of the diploma examination covers the compulsory courses of the
+  specialisation.
+
+
+  ### Research and practice
+
+
+  The specialisation is run by the [Department of Probability
+  Theory](/instytut/zaklady/teoria-prawdopodobienstwa), whose research includes
+  stochastic processes (Gaussian and Lévy processes), risk theory and insurance
+  mathematics. The Institute has also carried out [research
+  grants](/nauka/granty) related to these topics — among others on dividend and
+  ruin problems for Lévy processes, Parisian fluctuation theory for Lévy
+  processes and the pricing of renewable financial instruments under
+  environmental uncertainty. The department's seminar “Probability Theory and
+  Stochastic Modelling” is open to everyone, and thesis topics offered by its
+  members include multi-state insurance models, risk measures in multivariate
+  models and ruin in a Gaussian risk model.
+
+
+  The Institute also hosts seminars for students run by industry — for example
+  the Credit Suisse Quantitative Modelling Academy on derivatives modelling for
+  master's students (summer semester 2019/20, coordinated on the Institute's
+  side by the specialisation coordinator) and the Allianz Seminar Cycle on
+  Solvency II for life insurance companies (winter semester 2021/22).
+
+
+  ### Old programme
+
+
+  Students who started in February 2026 or earlier follow the previous
+  programme. In the second cycle, the compulsory specialisation courses of the
+  old programme are the same six courses. Details: [study
+  programmes](/studia/matematyka#program) and the [schedule of course
+  changes](/pliki/studia/zmiany2026.pdf).
+
+
+  <!-- RAMKA: Treść ramki; etykietę zmień w atrybucie tytul. -->
+
+
+  :::ramka{tytul="Who it is for"}
+
+
+  For those who enjoy probability theory and want to use it to price risk — in
+  insurance and in financial markets. If you are not sure yet, take **Actuarial
+  and Financial Overview** in semester 2: the course is meant to introduce the
+  specialisation and help you decide, and if you choose a different path, it
+  counts as an elective.
+
+
+  :::
+
+
+  ## Useful pages {#linki}
+
+
+  <!-- LINKI: Jeden link na punkt; po — można dopisać opis. -->
+
+
+  :::linki
+
+
+  - [Department of Probability
+  Theory](/instytut/zaklady/teoria-prawdopodobienstwa)
+
+  - [Course catalogue
+  (USOS)](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT)
+
+  - [Exams and diploma](/studia/egzaminy-i-dyplom)
+
+  - [Job offers](/aktualnosci?rodzaj=kariera)
+
+
+  :::
+
+
+  ## Why choose it {#dlaczego}
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Risk, measured mathematically** — Life insurance premiums and reserves,
+  aggregate loss distributions, the VaR and TVaR risk measures, the insurer's
+  ruin probability.
+
+  - **Pricing financial instruments** — From bonds, forwards and swaps to
+  options in the binomial and Black–Scholes models, and strategies that hedge a
+  portfolio.
+
+  - **A strong probabilistic foundation** — Probability Theory 1 R and 2 R,
+  stochastic processes, stochastic analysis and Monte Carlo simulation. Apart
+  from theoretical mathematics, it is the only specialisation that requires the
+  extended version of Probability Theory 1.
+
+  - **Close to the Institute's research** — The specialisation is run by the
+  Department of Probability Theory, whose research includes risk theory and
+  insurance mathematics; its seminar is open to everyone interested.
+
+  - **Contact with practice** — Seminars for students run by industry (e.g. on
+  Solvency II in life insurance in 2021/22), and job and internship offers in
+  actuarial and risk departments published on the Institute's website.
+
+  - **No rush to decide** — In the first cycle you declare the specialisation
+  only at the end of semester 4 — until then the plan is very similar to those
+  of data analysis, applied and theoretical mathematics.
+
+
+  :::
+
+
+  ## How the specialisation works {#przebieg}
+
+
+  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte
+  3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
+
+
+  :::etapy
+
+
+  1. **First cycle, semester 2: Actuarial and Financial Overview** — A course
+  that introduces the specialisation and helps you choose it. Alongside it,
+  Topology and the common courses of the programme.
+
+  2. **First cycle, semesters 3–4: Foundations** — Measure and Integration,
+  Programming 2 (Python), Probability Theory 1 R (the extended version is
+  compulsory) and Basic Financial Instruments.
+
+  3. **End of semester 4: Declaring the specialisation** — By 30 June on Form
+  C2.
+
+  4. **First cycle, semesters 5–6: Specialisation courses and the diploma
+  examination** — Probability Theory 2 R, Introduction to Insurance Mathematics,
+  Databases, Introduction to Financial Engineering, Foundations of Statistics
+  and a team project. The studies end with a written diploma examination.
+
+  5. **Second cycle, semester 1: Declaration and stochastic tools** —
+  Declaration by 15 October (Form C3). Stochastic Analysis, Introduction to
+  Stochastic Processes and Introduction to Simulation and Monte Carlo Methods.
+
+  6. **Second cycle, semesters 2–3: Insurance and financial engineering** — Life
+  Insurance Mathematics, Financial Engineering 1 and Property and Personal
+  Insurance Mathematics. At the beginning of semester 3 you register your
+  supervisor and thesis topic (Form E).
+
+  7. **Second cycle, semester 4: Master's thesis and examination** — Master's
+  Seminar 2 in the mode set by your supervisor. The diploma examination has a
+  written part on the specialisation courses and an oral part on your thesis.
+
+
+  :::
+
+
+  <!-- WYBOR: Automatyczna ramka z linkiem do terminów kierunku. -->
+
+
+  ::wybor
+
+
+  ## What you will learn {#przedmioty}
+
+
+  ### Specialisation courses — first cycle (programme from 2026/27)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Actuarial and Financial Overview** — Semester 2. Introduces the
+  specialisation and helps you choose; if you pick a different specialisation,
+  it counts as a mathematical elective.
+
+  - **Programming 2 (Python)** — Semester 3. Basics of algorithms and data
+  structures, object-oriented programming and design, UML and good software
+  engineering practice.
+
+  - **Basic Financial Instruments** — Semester 4. A first encounter with
+  financial mathematics — interest rates, bonds, shares, currency and
+  cryptocurrency markets, investment funds and structured products; requires
+  Python.
+
+  - **Probability Theory 2 R** — Semester 5. Conditional expectation,
+  martingales and other advanced notions needed for Lévy processes and
+  stochastic analysis.
+
+  - **Introduction to Insurance Mathematics** — Semester 5. Future lifetime and
+  life tables, basic life insurances and annuities, net premiums and reserves,
+  the individual and collective risk models.
+
+  - **Databases** — Semester 5. Relational databases and SQL queries, working in
+  a specific system (e.g. PostgreSQL) and designing a database on your own.
+
+  - **Introduction to Financial Engineering** — Semester 6. Requires Probability
+  Theory 1; it is one of the courses whose knowledge the specialisation assumes
+  in the second cycle.
+
+  - **Foundations of Statistics (or Statistics)** — Semester 6 (Statistics —
+  semester 5). Statistics covers point and interval estimation and statistical
+  hypothesis testing.
+
+
+  :::
+
+
+  ### Common courses with specialisation requirements — first cycle (programme
+  from 2026/27)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Probability Theory 1 R** — Semester 4. This specialisation requires the
+  extended version. Sums of independent random variables, the law of large
+  numbers and the central limit theorem.
+
+  - **Introduction to Combinatorics** — Semester 1.
+
+  - **Topology / Topology R** — Semester 2. Choose the version that best fits
+  your abilities — a good command of the standard version is enough for the
+  specialisation.
+
+  - **Measure and Integration / Measure and Integration R** — Semester 3. The
+  extended version is recommended — it makes the specialisation noticeably
+  easier.
+
+
+  :::
+
+
+  ### Specialisation courses — second cycle (programme from 2026/27)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Stochastic Analysis** — Semester 1. Basic notions, methods and theorems of
+  stochastic analysis — Brownian motion and the reflection principle, Gaussian,
+  Lévy and Markov processes, the Itô integral and Itô's formula.
+
+  - **Introduction to Stochastic Processes** — Semester 1. Path properties of
+  stochastic processes; Markov, Lévy and Gaussian processes.
+
+  - **Introduction to Simulation and Monte Carlo Methods** — Semester 1.
+  Simulating random variables and processes, pseudo-random number generators,
+  error analysis, variance reduction techniques and applications of Markov
+  chains.
+
+  - **Life Insurance Mathematics** — Semester 2. Mortality tables and methods of
+  computing premiums and reserves in life insurance models; you will learn to
+  build simple models of insurance problems.
+
+  - **Financial Engineering 1** — Semester 2. Pricing derivatives (model,
+  calibration, computation), modifying classical models and hedging strategies;
+  besides lectures and classes there are lab sessions.
+
+  - **Property and Personal Insurance Mathematics** — Semester 3. Compound
+  distributions, premiums and risk measures (VaR, TVaR), the surplus process and
+  ruin probability in the individual and collective models.
+
+
+  :::
+
+
+  ### Electives related to the specialisation
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Data Science and AI in Banking** — Second cycle, elective (category L);
+  requires Foundations of Practical Statistics.
+
+  - **Statistical Modelling in Mass Debt Management** — Elective (category L)
+  offered irregularly.
+
+  - **Financial Engineering 2** — Recommended for this specialisation in the old
+  second-cycle programme; offered irregularly.
+
+  - **Stochastic Financial Mathematics** — Recommended for this specialisation
+  in the old second-cycle programme; offered irregularly.
+
+  - **Health insurance mathematics** — Recommended for this specialisation in
+  the old second-cycle programme; offered irregularly.
+
+
+  :::
+
+
+  ## Skills {#umiejetnosci}
+
+
+  <!-- KRESKI: Zwykła lista; jeden punkt na pozycję. -->
+
+
+  :::kreski
+
+
+  - Price bonds, forwards and futures, swaps and options — in the binomial model
+  and in the Black–Scholes model.
+
+  - Build and calibrate models of financial processes, understand their
+  weaknesses and design hedging strategies (dynamic and static hedging).
+
+  - Compute life insurance premiums and reserves from life tables or a given
+  lifetime distribution.
+
+  - Compute risk measures (VaR, TVaR), aggregate loss distributions and ruin
+  probability in the individual and collective models.
+
+  - Construct simple actuarial models and understand the limits of describing
+  reality with them.
+
+  - Use the tools of stochastic analysis — martingales, Markov processes, the
+  Wiener process, the Itô integral and Itô's formula.
+
+  - Simulate random variables and stochastic processes with Monte Carlo methods,
+  assess simulation error and apply variance reduction techniques.
+
+  - Work with data — design a relational database, write SQL queries and program
+  in Python.
+
+  - Prepare and give a presentation on an advanced topic and explain the role of
+  the mathematical methods used.
+
+
+  :::
+
+
+  ## Careers {#po-studiach}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  According to the study programme (UWr Senate resolution no. 48/2026),
+  graduates of this specialisation — like those of data analysis and applied
+  mathematics — are prepared to work in sectors of the economy that require high
+  professional competence, critical thinking and solving non-standard problems.
+  They can find employment, for example, **in the financial and insurance sector
+  as an actuary or a risk specialist**.
+
+
+  The rationale of the programme points out that the growth of capital markets
+  and of the insurance sector creates demand for specialists in risk pricing —
+  experts in actuarial mathematics and financial engineering who can build and
+  calibrate models of financial processes and price complex derivatives.
+
+
+  What this looks like in practice can be seen in the [Job
+  offers](/aktualnosci?rodzaj=kariera) section of the Institute's website, where
+  employers post offers for mathematics students and graduates. In recent years
+  these have included, among others:
+
+
+  - a paid summer internship in the actuarial department of an insurance company
+  (2025),
+
+  - Quantitative Analyst and Junior Quantitative Analyst / Researcher positions
+  (2021–2025),
+
+  - junior specialist positions in credit risk modelling, market risk analysis,
+  model validation and capital adequacy at banks (2022),
+
+  - a job at a mutual insurance company for a graduate or final-year student
+  (2023),
+
+  - earlier also, for example, work on verifying risk models submitted by
+  insurers at the Polish Financial Supervision Authority (KNF) (2017).
+
+
+  ## Sample thesis topics {#tematy}
+
+
+  <!-- TEMATY: Jeden temat na punkt. Opis po separatorze — jest przygaszony. -->
+
+
+  :::tematy
+
+
+  - Williamson transforms of probability distributions and their inversions —
+  master’s thesis, 2024; honourable mention in the Faculty competition for the
+  best diploma thesis; supervisor: Marek Arendarczyk
+
+  - Zastosowania procesów Markowa w ubezpieczeniach — master’s thesis;
+  supervisor: Marek Arendarczyk; Diploma Theses Committee list of topics (2022
+  and 2024)
+
+  - Ubezpieczeniowe modele wielostanowe — master’s thesis; supervisor: Marek
+  Arendarczyk; Diploma Theses Committee list of topics (2022 and 2024)
+
+  - Miary ryzyka w modelach wielowymiarowych — master’s thesis; supervisor:
+  Marek Arendarczyk; Diploma Theses Committee list of topics (2022 and 2024)
+
+  - Symultaniczna ruina w gaussowskim modelu ryzyka — master’s thesis;
+  supervisor: Krzysztof Dębicki; Diploma Theses Committee list of topics (2022
+  and 2024)
+
+  - Ubezpieczenia małżeńskie ze stochastyczną stopą dyskonta — master’s thesis;
+  supervisor: Krzysztof Dębicki; Diploma Theses Committee list of topics (2022
+  and 2024)
+
+  - Modelowanie przyszłego czasu życia — bachelor’s thesis (previous
+  curriculum); supervisor: Marek Arendarczyk; Diploma Theses Committee list of
+  topics (2022 and 2024)
+
+  - Składki i rezerwy w ubezpieczeniach wieloosobowych — bachelor’s thesis
+  (previous curriculum); supervisor: Marek Arendarczyk; Diploma Theses Committee
+  list of topics (2022 and 2024)
+
+  - Prawdopodobieństwo ruiny firmy w warunkach inflacji — bachelor’s thesis
+  (previous curriculum); supervisor: Krzysztof Dębicki; Diploma Theses Committee
+  list of topics (2022 and 2024)
+
+  - Modele wyceny kapitału — bachelor’s thesis (previous curriculum);
+  supervisor: Roman Urban; Diploma Theses Committee list of topics (2022 and
+  2024)
+
+  - Obligacje na egzaminie aktuarialnym — bachelor’s thesis (previous
+  curriculum); supervisor: Anna Wysoczańska-Kula; Diploma Theses Committee list
+  of topics (2024)
+
+  - Renty na egzaminie aktuarialnym — bachelor’s thesis (previous curriculum);
+  supervisor: Anna Wysoczańska-Kula; Diploma Theses Committee list of topics
+  (2024)
+
+
+  :::
+
+
+  ## Seminars {#seminaria}
+
+
+  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest
+  miejsce ich wyświetlania. -->
+
+
+  ::seminaria
+
+
+  ## Documents {#dokumenty}
+
+
+  <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
+
+
+  :::pliki
+
+
+  - [Guide to the first-cycle programme (from
+  2026/27)](/pliki/studia/przewodnik-mt-lic.pdf) — Specialisation plan — Table
+  14; choosing a specialisation — chapter IX.
+
+  - [Guide to the second-cycle programme (from
+  2026/27)](/pliki/studia/przewodnik-mt-mgr.pdf) — Specialisation plan — Table
+  3; prerequisites and the diploma examination — chapter I.
+
+  - [Master's examination syllabus — actuarial and financial
+  mathematics](/pliki/studia/mgr21-af-zakres.pdf) — Diploma Examination Board;
+  required notions, skills and sample problems (in Polish).
+
+  - [Study programme from 2026/27 (UWr Senate resolution no.
+  48/2026)](https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf)
+  — Public Information Bulletin of the University of Wrocław (in Polish).
+
+  - [Notes on the old second-cycle
+  programme](/pliki/studia/stary-program-mt-mgr.pdf) — For students who started
+  before October 2026 (in Polish).
+
+
+  :::
+
+
+  ## FAQ {#pytania}
+
+
+  <!-- PYTANIA: Każdy nagłówek ### rozpoczyna pytanie, pod nim odpowiedź. -->
+
+
+  :::pytania
+
+
+  ### When and how do I choose this specialisation?
+
+
+  **In the first cycle**, the plans of data analysis, actuarial and financial
+  mathematics, applied mathematics and theoretical mathematics are very similar
+  in semesters 1–4, so you can postpone the final decision until the end of
+  semester 4 — but it is worth preparing for it from semester 2. You submit the
+  declaration by **30 June** (end of semester 4) on Form C2.
+
+
+  **In the second cycle**, you submit the declaration at the beginning of
+  semester 1, by **15 October**, on Form C3. Forms and deadlines: [programme
+  page](/studia/matematyka#terminy).
+
+
+  ### Can I change the specialisation or do two?
+
+
+  In the first cycle you may change your declaration until the end of your
+  studies, although this may require making up programme differences; choosing
+  two specialisations is possible in exceptional cases, with the Dean's consent.
+  In the second cycle, changing the declaration or completing two
+  specialisations also requires the Dean's consent.
+
+
+  ### Which courses must I take in the extended version?
+
+
+  The extended version of **Probability Theory 1 R** (semester 4) is compulsory.
+  The extended version of **Measure and Integration** is recommended, as it
+  makes the specialisation noticeably easier. For mathematical analysis, linear
+  algebra, introduction to mathematics and topology, the coordinators recommend
+  the version that best fits your abilities — a good command of the
+  standard-level material is enough. The choice of version of Algebra 1 and
+  Differential Equations 1 is not significant for this specialisation.
+
+
+  ### I am choosing the specialisation later — can I still take Actuarial and
+  Financial Overview?
+
+
+  Yes. If you choose the specialisation later than at the beginning of semester
+  2, you can take Actuarial and Financial Overview in semester 4. Likewise,
+  Basic Financial Instruments (semester 4) can be made up in semester 6. If you
+  pass the Overview and then choose a different specialisation, it counts
+  towards the mathematical electives (categories L, M or T).
+
+
+  ### Do I write a bachelor's thesis in the first cycle?
+
+
+  Not in the programme from 2026/27. First-cycle mathematics studies end with a
+  written diploma examination (5 ECTS), which you take after passing semester 6
+  and all other courses. In semester 6 you do, however, complete a team project.
+
+
+  ### What do I need to know to choose this specialisation in the second cycle?
+
+
+  The specialisation assumes the knowledge and skills from these first-cycle
+  mathematics courses: **Probability Theory 1 R**, **Probability Theory 2 R**,
+  **Introduction to Financial Engineering** and **Introduction to Insurance
+  Mathematics**. All four are in the first-cycle plan of this specialisation, so
+  after a bachelor's degree in MAF you can continue directly.
+
+
+  ### What does the master's examination look like in this specialisation?
+
+
+  The diploma examination has a written and an oral part. The written part
+  covers the compulsory courses of the specialisation — the [examination
+  syllabus](/pliki/studia/mgr21-af-zakres.pdf) includes financial mathematics,
+  stochastic analysis and introduction to stochastic processes, insurance
+  mathematics, and probability theory, with sample problems. The oral part
+  concerns the topic of your master's thesis. You complete Master's Seminar 2 in
+  the mode set by your supervisor. More: [Exams and
+  diploma](/studia/egzaminy-i-dyplom).
+
+
+  :::
+
+
+  ## Coordinator {#opiekun}
+
+
+  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest
+  miejsce ich wyświetlania. -->
+
+
+  ::opiekun
+format_tresci: jawne
 kierunek: src/content/kierunki/matematyka.md
-zaklad: teoria-prawdopodobienstwa
 opiekunowie:
   - osoba: _cms/pracownicy/marek-arendarczyk.yml
     rola: Opiekun specjalności
     rola_en: Coordinator
+    pozycja: false
+zaklad: teoria-prawdopodobienstwa
 seminaria:
   - prawdopodobienstwo
 wygaszana: false
+bez_podstrony: false
 zrodla:
-  - https://www.math.uni.wroc.pl/matematyka (sekcja „Specjalności”, opiekun, formularze C2/C3)
+  - >-
+    https://www.math.uni.wroc.pl/matematyka (sekcja „Specjalności”, opiekun,
+    formularze C2/C3)
   - https://www.math.uni.wroc.pl/specjalnosci-0 (opiekunowie specjalności)
-  - /pliki/studia/przewodnik-mt-lic.pdf (wersja z 25.09.2026; rozdz. II–XI, Tabele 2b, 3b, 4b, 6b, 7, 8, 12, 14)
-  - /pliki/studia/przewodnik-mt-mgr.pdf (wersja z 25.09.2026; rozdz. I, Tabele 1–4, 8, 9)
-  - /pliki/studia/stary-program-mt-mgr.pdf (przedmioty obowiązkowe i polecane dla MAF w starym programie II stopnia)
+  - >-
+    /pliki/studia/przewodnik-mt-lic.pdf (wersja z 25.09.2026; rozdz. II–XI,
+    Tabele 2b, 3b, 4b, 6b, 7, 8, 12, 14)
+  - >-
+    /pliki/studia/przewodnik-mt-mgr.pdf (wersja z 25.09.2026; rozdz. I, Tabele
+    1–4, 8, 9)
+  - >-
+    /pliki/studia/stary-program-mt-mgr.pdf (przedmioty obowiązkowe i polecane
+    dla MAF w starym programie II stopnia)
   - /pliki/studia/zmiany2026.pdf (zasady przejścia na nowy program)
   - /pliki/studia/mgr21-af-zakres.pdf (zakres egzaminu magisterskiego MAF)
-  - /pliki/studia/tem6.pdf (2022) oraz https://www.math.uni.wroc.pl/sites/default/files/tem7.pdf (2024) — listy tematów prac dyplomowych Komisji Prac Dyplomowych
-  - https://www.math.uni.wroc.pl/news/wyniki-konkursu-na-najlepsza-prace-dyplomowa-1 (wyniki konkursu na najlepszą pracę dyplomową, 01.12.2024)
+  - >-
+    /pliki/studia/tem6.pdf (2022) oraz
+    https://www.math.uni.wroc.pl/sites/default/files/tem7.pdf (2024) — listy
+    tematów prac dyplomowych Komisji Prac Dyplomowych
+  - >-
+    https://www.math.uni.wroc.pl/news/wyniki-konkursu-na-najlepsza-prace-dyplomowa-1
+    (wyniki konkursu na najlepszą pracę dyplomową, 01.12.2024)
   - https://www.math.uni.wroc.pl/oferty-pracy (oferty pracy i staży, 2014–2026)
-  - https://www.math.uni.wroc.pl/news/seminarium-firmy-allianz (Allianz Seminar Cycle, 25.09.2021)
-  - https://www.math.uni.wroc.pl/news/credit-suisse-quantitative-modelling-academy (14.02.2020)
-  - https://www.math.uni.wroc.pl/news/prezentacja-studencka-z-inzynierii-finansowej-pt-delta-i-gamma-hedging (22.11.2017)
-  - Uchwała Senatu UWr nr 48/2026 — program studiów od 2026/27, s. 4 (sylwetka absolwenta, uzasadnienie programu)
-  - USOSweb UWr, katalog przedmiotów — opisy i efekty uczenia się przedmiotów 28-MT-S-t123, -tRPrawd2R, -oRPrawd1R, -tWMatUbezp, -TAnStoch, -TWProcStoch, -tWDSymMMC, -tMUZnew, -tInzFinan, -tMUMIO, -LBazDan, -LPr2Py, -TStatystyk
-  - Nowa strona — src/content/zaklady/teoria-prawdopodobienstwa.md, src/content/seminaria/prawdopodobienstwo.md, src/content/granty/ (2010-n-201-525638, 2014-2013-09-d-st1-03698, 2016-2015-19-d-st1-01182, 2022-2022-06-x-hs4-01698)
+  - >-
+    https://www.math.uni.wroc.pl/news/seminarium-firmy-allianz (Allianz Seminar
+    Cycle, 25.09.2021)
+  - >-
+    https://www.math.uni.wroc.pl/news/credit-suisse-quantitative-modelling-academy
+    (14.02.2020)
+  - >-
+    https://www.math.uni.wroc.pl/news/prezentacja-studencka-z-inzynierii-finansowej-pt-delta-i-gamma-hedging
+    (22.11.2017)
+  - >-
+    Uchwała Senatu UWr nr 48/2026 — program studiów od 2026/27, s. 4 (sylwetka
+    absolwenta, uzasadnienie programu)
+  - >-
+    USOSweb UWr, katalog przedmiotów — opisy i efekty uczenia się przedmiotów
+    28-MT-S-t123, -tRPrawd2R, -oRPrawd1R, -tWMatUbezp, -TAnStoch, -TWProcStoch,
+    -tWDSymMMC, -tMUZnew, -tInzFinan, -tMUMIO, -LBazDan, -LPr2Py, -TStatystyk
+  - >-
+    Nowa strona — src/content/zaklady/teoria-prawdopodobienstwa.md,
+    src/content/seminaria/prawdopodobienstwo.md, src/content/granty/
+    (2010-n-201-525638, 2014-2013-09-d-st1-03698, 2016-2015-19-d-st1-01182,
+    2022-2022-06-x-hs4-01698)
 do_uzupelnienia:
-  - "Opisy przedmiotów: Przegląd aktuarialno-finansowy, Wstęp do inżynierii finansowej, Podstawy statystyki, Topologia, Miara i całka, Wstęp do kombinatoryki, Data Science i AI w bankowości — brak opisu w USOS, a sylabusy w uchwale 48/2026 nie były dostępne do odczytu (BIP blokuje pobieranie); uzupełnić 1-zdaniowe opisy."
-  - Egzaminy aktuarialne (KNF) i ewentualne uprawnienia — źródła Instytutu nic o tym nie mówią; dopisać tylko, jeśli Instytut chce to potwierdzić.
-  - Tematy prac — wybrane według tematyki z ogólnych list tematów (tem6.pdf, 2022; tem7.pdf, 2024) i wyników konkursu 2024, nie z listy przypisanej do specjalności; potwierdzić aktualność. W programie od 2026/27 na I stopniu nie ma pracy licencjackiej.
-  - Zakres egzaminu magisterskiego (mgr21-af-zakres.pdf) — „obowiązuje studentów studiujących wg programu z 1 X 2019 bądź późniejszego”; potwierdzić, że dotyczy także programu od 2026/27.
-  - Przedmioty polecane do wyboru dla MAF w nowym programie — przewodnik ich nie wskazuje; w grupie „do wyboru” są przedmioty z oferty o tematyce finansowej i polecane w starym programie. Opiekun mógłby wskazać aktualne rekomendacje.
-  - Angielskie nazwy przedmiotów — tłumaczenie robocze; sprawdzić z oficjalnymi nazwami w USOS.
-  - Koło naukowe — brak źródła wiążącego któreś z działających kół (KNMT, KNZM) z tą specjalnością; dawne Koło Naukowe Probabilistyki i Statystyki Matematycznej — sprawdzić, czy działa.
+  - >-
+    Opisy przedmiotów: Przegląd aktuarialno-finansowy, Wstęp do inżynierii
+    finansowej, Podstawy statystyki, Topologia, Miara i całka, Wstęp do
+    kombinatoryki, Data Science i AI w bankowości — brak opisu w USOS, a
+    sylabusy w uchwale 48/2026 nie były dostępne do odczytu (BIP blokuje
+    pobieranie); uzupełnić 1-zdaniowe opisy.
+  - >-
+    Egzaminy aktuarialne (KNF) i ewentualne uprawnienia — źródła Instytutu nic o
+    tym nie mówią; dopisać tylko, jeśli Instytut chce to potwierdzić.
+  - >-
+    Tematy prac — wybrane według tematyki z ogólnych list tematów (tem6.pdf,
+    2022; tem7.pdf, 2024) i wyników konkursu 2024, nie z listy przypisanej do
+    specjalności; potwierdzić aktualność. W programie od 2026/27 na I stopniu
+    nie ma pracy licencjackiej.
+  - >-
+    Zakres egzaminu magisterskiego (mgr21-af-zakres.pdf) — „obowiązuje studentów
+    studiujących wg programu z 1 X 2019 bądź późniejszego”; potwierdzić, że
+    dotyczy także programu od 2026/27.
+  - >-
+    Przedmioty polecane do wyboru dla MAF w nowym programie — przewodnik ich nie
+    wskazuje; w grupie „do wyboru” są przedmioty z oferty o tematyce finansowej
+    i polecane w starym programie. Opiekun mógłby wskazać aktualne rekomendacje.
+  - >-
+    Angielskie nazwy przedmiotów — tłumaczenie robocze; sprawdzić z oficjalnymi
+    nazwami w USOS.
+  - >-
+    Koło naukowe — brak źródła wiążącego któreś z działających kół (KNMT, KNZM)
+    z tą specjalnością; dawne Koło Naukowe Probabilistyki i Statystyki
+    Matematycznej — sprawdzić, czy działa.
   - Informacje o liczbie studentów / wielkości grup — brak w źródłach.
-nazwa: Matematyka aktuarialno-finansowa
-nazwa_en: Actuarial and financial mathematics
-opublikowany: true
-tresc_en: |
-  <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
-
-  ## About {#o-specjalnosci}
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-  Actuarial and financial mathematics is about describing and pricing risk. How much should a life insurance policy cost? What reserves must an insurer hold, and how likely is its ruin? What is a derivative worth, and how do you build a portfolio that protects against price movements? To answer such questions you need probability theory and stochastic processes — and that is the core of this specialisation. It is offered in the mathematics programme in **both the first and the second cycle**.
-
-  ### What you do in class
-
-  You calculate with life tables, premiums and reserves, compound loss distributions and risk measures; you price options in the binomial and Black–Scholes models and design hedging strategies; you simulate random variables and processes with Monte Carlo methods. Financial Engineering 1 includes lab sessions, and students present their own analyses — in 2017, for example, students of this course gave an open presentation on delta and gamma hedging, testing their strategy on historical market data. Programming in Python and databases (SQL) are part of the plan too.
-
-  Compared with related specialisations, data analysis focuses on statistics and machine learning, and applied mathematics mainly on modelling, differential equations and numerical methods, while actuarial and financial mathematics focuses on probability, stochastic processes and their applications in insurance and finance.
-
-  ### First cycle (bachelor's)
-
-  In semesters 1–4 the plans of four specialisations — data analysis, actuarial and financial mathematics, applied mathematics and theoretical mathematics — are very similar, so you make the final choice at the end of semester 4. In semester 2 you can take **Actuarial and Financial Overview**, a course meant to introduce the specialisation. Then come Programming 2 (Python) in semester 3, **Probability Theory 1 R** (compulsory extended version) and **Basic Financial Instruments** in semester 4, **Probability Theory 2 R**, **Introduction to Insurance Mathematics** and Databases in semester 5, and **Introduction to Financial Engineering**, Foundations of Statistics and a team project in semester 6. In addition, you take mathematical electives (categories L, M or T) worth at least 12 ECTS. In the programme from 2026/27 the first cycle ends with a written diploma examination, without a thesis.
-
-  ### Second cycle (master's)
-
-  You declare the specialisation at the beginning of your studies. The core consists of six courses: **Stochastic Analysis**, **Introduction to Stochastic Processes** and **Introduction to Simulation and Monte Carlo Methods** (semester 1), **Life Insurance Mathematics** and **Financial Engineering 1** (semester 2), and **Property and Personal Insurance Mathematics** (semester 3). The semesters given apply to students starting in October; for a February start the order is different (see the guide). You also choose mathematical electives (at least 42 ECTS in categories M or T and 6 ECTS in categories L, M or T) and two survey seminars, and you write a master's thesis. The written part of the diploma examination covers the compulsory courses of the specialisation.
-
-  ### Research and practice
-
-  The specialisation is run by the [Department of Probability Theory](/instytut/zaklady/teoria-prawdopodobienstwa), whose research includes stochastic processes (Gaussian and Lévy processes), risk theory and insurance mathematics. The Institute has also carried out [research grants](/nauka/granty) related to these topics — among others on dividend and ruin problems for Lévy processes, Parisian fluctuation theory for Lévy processes and the pricing of renewable financial instruments under environmental uncertainty. The department's seminar “Probability Theory and Stochastic Modelling” is open to everyone, and thesis topics offered by its members include multi-state insurance models, risk measures in multivariate models and ruin in a Gaussian risk model.
-
-  The Institute also hosts seminars for students run by industry — for example the Credit Suisse Quantitative Modelling Academy on derivatives modelling for master's students (summer semester 2019/20, coordinated on the Institute's side by the specialisation coordinator) and the Allianz Seminar Cycle on Solvency II for life insurance companies (winter semester 2021/22).
-
-  ### Old programme
-
-  Students who started in February 2026 or earlier follow the previous programme. In the second cycle, the compulsory specialisation courses of the old programme are the same six courses. Details: [study programmes](/studia/matematyka#program) and the [schedule of course changes](/pliki/studia/zmiany2026.pdf).
-
-  <!-- RAMKA: Treść ramki; etykietę zmień w atrybucie tytul. -->
-
-  :::ramka{tytul="Who it is for"}
-
-  For those who enjoy probability theory and want to use it to price risk — in insurance and in financial markets. If you are not sure yet, take **Actuarial and Financial Overview** in semester 2: the course is meant to introduce the specialisation and help you decide, and if you choose a different path, it counts as an elective.
-
-  :::
-
-  ## Useful pages {#linki}
-
-  <!-- LINKI: Jeden link na punkt; po — można dopisać opis. -->
-
-  :::linki
-
-  - [Department of Probability Theory](/instytut/zaklady/teoria-prawdopodobienstwa)
-  - [Course catalogue (USOS)](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT)
-  - [Exams and diploma](/studia/egzaminy-i-dyplom)
-  - [Job offers](/aktualnosci?rodzaj=kariera)
-
-  :::
-
-  ## Why choose it {#dlaczego}
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Risk, measured mathematically** — Life insurance premiums and reserves, aggregate loss distributions, the VaR and TVaR risk measures, the insurer's ruin probability.
-  - **Pricing financial instruments** — From bonds, forwards and swaps to options in the binomial and Black–Scholes models, and strategies that hedge a portfolio.
-  - **A strong probabilistic foundation** — Probability Theory 1 R and 2 R, stochastic processes, stochastic analysis and Monte Carlo simulation. Apart from theoretical mathematics, it is the only specialisation that requires the extended version of Probability Theory 1.
-  - **Close to the Institute's research** — The specialisation is run by the Department of Probability Theory, whose research includes risk theory and insurance mathematics; its seminar is open to everyone interested.
-  - **Contact with practice** — Seminars for students run by industry (e.g. on Solvency II in life insurance in 2021/22), and job and internship offers in actuarial and risk departments published on the Institute's website.
-  - **No rush to decide** — In the first cycle you declare the specialisation only at the end of semester 4 — until then the plan is very similar to those of data analysis, applied and theoretical mathematics.
-
-  :::
-
-  ## How the specialisation works {#przebieg}
-
-  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte 3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
-
-  :::etapy
-
-  1. **First cycle, semester 2: Actuarial and Financial Overview** — A course that introduces the specialisation and helps you choose it. Alongside it, Topology and the common courses of the programme.
-  2. **First cycle, semesters 3–4: Foundations** — Measure and Integration, Programming 2 (Python), Probability Theory 1 R (the extended version is compulsory) and Basic Financial Instruments.
-  3. **End of semester 4: Declaring the specialisation** — By 30 June on Form C2.
-  4. **First cycle, semesters 5–6: Specialisation courses and the diploma examination** — Probability Theory 2 R, Introduction to Insurance Mathematics, Databases, Introduction to Financial Engineering, Foundations of Statistics and a team project. The studies end with a written diploma examination.
-  5. **Second cycle, semester 1: Declaration and stochastic tools** — Declaration by 15 October (Form C3). Stochastic Analysis, Introduction to Stochastic Processes and Introduction to Simulation and Monte Carlo Methods.
-  6. **Second cycle, semesters 2–3: Insurance and financial engineering** — Life Insurance Mathematics, Financial Engineering 1 and Property and Personal Insurance Mathematics. At the beginning of semester 3 you register your supervisor and thesis topic (Form E).
-  7. **Second cycle, semester 4: Master's thesis and examination** — Master's Seminar 2 in the mode set by your supervisor. The diploma examination has a written part on the specialisation courses and an oral part on your thesis.
-
-  :::
-
-  <!-- WYBOR: Automatyczna ramka z linkiem do terminów kierunku. -->
-
-  ::wybor
-
-  ## What you will learn {#przedmioty}
-
-  ### Specialisation courses — first cycle (programme from 2026/27)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Actuarial and Financial Overview** — Semester 2. Introduces the specialisation and helps you choose; if you pick a different specialisation, it counts as a mathematical elective.
-  - **Programming 2 (Python)** — Semester 3. Basics of algorithms and data structures, object-oriented programming and design, UML and good software engineering practice.
-  - **Basic Financial Instruments** — Semester 4. A first encounter with financial mathematics — interest rates, bonds, shares, currency and cryptocurrency markets, investment funds and structured products; requires Python.
-  - **Probability Theory 2 R** — Semester 5. Conditional expectation, martingales and other advanced notions needed for Lévy processes and stochastic analysis.
-  - **Introduction to Insurance Mathematics** — Semester 5. Future lifetime and life tables, basic life insurances and annuities, net premiums and reserves, the individual and collective risk models.
-  - **Databases** — Semester 5. Relational databases and SQL queries, working in a specific system (e.g. PostgreSQL) and designing a database on your own.
-  - **Introduction to Financial Engineering** — Semester 6. Requires Probability Theory 1; it is one of the courses whose knowledge the specialisation assumes in the second cycle.
-  - **Foundations of Statistics (or Statistics)** — Semester 6 (Statistics — semester 5). Statistics covers point and interval estimation and statistical hypothesis testing.
-
-  :::
-
-  ### Common courses with specialisation requirements — first cycle (programme from 2026/27)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Probability Theory 1 R** — Semester 4. This specialisation requires the extended version. Sums of independent random variables, the law of large numbers and the central limit theorem.
-  - **Introduction to Combinatorics** — Semester 1.
-  - **Topology / Topology R** — Semester 2. Choose the version that best fits your abilities — a good command of the standard version is enough for the specialisation.
-  - **Measure and Integration / Measure and Integration R** — Semester 3. The extended version is recommended — it makes the specialisation noticeably easier.
-
-  :::
-
-  ### Specialisation courses — second cycle (programme from 2026/27)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Stochastic Analysis** — Semester 1. Basic notions, methods and theorems of stochastic analysis — Brownian motion and the reflection principle, Gaussian, Lévy and Markov processes, the Itô integral and Itô's formula.
-  - **Introduction to Stochastic Processes** — Semester 1. Path properties of stochastic processes; Markov, Lévy and Gaussian processes.
-  - **Introduction to Simulation and Monte Carlo Methods** — Semester 1. Simulating random variables and processes, pseudo-random number generators, error analysis, variance reduction techniques and applications of Markov chains.
-  - **Life Insurance Mathematics** — Semester 2. Mortality tables and methods of computing premiums and reserves in life insurance models; you will learn to build simple models of insurance problems.
-  - **Financial Engineering 1** — Semester 2. Pricing derivatives (model, calibration, computation), modifying classical models and hedging strategies; besides lectures and classes there are lab sessions.
-  - **Property and Personal Insurance Mathematics** — Semester 3. Compound distributions, premiums and risk measures (VaR, TVaR), the surplus process and ruin probability in the individual and collective models.
-
-  :::
-
-  ### Electives related to the specialisation
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Data Science and AI in Banking** — Second cycle, elective (category L); requires Foundations of Practical Statistics.
-  - **Statistical Modelling in Mass Debt Management** — Elective (category L) offered irregularly.
-  - **Financial Engineering 2** — Recommended for this specialisation in the old second-cycle programme; offered irregularly.
-  - **Stochastic Financial Mathematics** — Recommended for this specialisation in the old second-cycle programme; offered irregularly.
-  - **Health insurance mathematics** — Recommended for this specialisation in the old second-cycle programme; offered irregularly.
-
-  :::
-
-  ## Skills {#umiejetnosci}
-
-  <!-- KRESKI: Zwykła lista; jeden punkt na pozycję. -->
-
-  :::kreski
-
-  - Price bonds, forwards and futures, swaps and options — in the binomial model and in the Black–Scholes model.
-  - Build and calibrate models of financial processes, understand their weaknesses and design hedging strategies (dynamic and static hedging).
-  - Compute life insurance premiums and reserves from life tables or a given lifetime distribution.
-  - Compute risk measures (VaR, TVaR), aggregate loss distributions and ruin probability in the individual and collective models.
-  - Construct simple actuarial models and understand the limits of describing reality with them.
-  - Use the tools of stochastic analysis — martingales, Markov processes, the Wiener process, the Itô integral and Itô's formula.
-  - Simulate random variables and stochastic processes with Monte Carlo methods, assess simulation error and apply variance reduction techniques.
-  - Work with data — design a relational database, write SQL queries and program in Python.
-  - Prepare and give a presentation on an advanced topic and explain the role of the mathematical methods used.
-
-  :::
-
-  ## Careers {#po-studiach}
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-  According to the study programme (UWr Senate resolution no. 48/2026), graduates of this specialisation — like those of data analysis and applied mathematics — are prepared to work in sectors of the economy that require high professional competence, critical thinking and solving non-standard problems. They can find employment, for example, **in the financial and insurance sector as an actuary or a risk specialist**.
-
-  The rationale of the programme points out that the growth of capital markets and of the insurance sector creates demand for specialists in risk pricing — experts in actuarial mathematics and financial engineering who can build and calibrate models of financial processes and price complex derivatives.
-
-  What this looks like in practice can be seen in the [Job offers](/aktualnosci?rodzaj=kariera) section of the Institute's website, where employers post offers for mathematics students and graduates. In recent years these have included, among others:
-
-  - a paid summer internship in the actuarial department of an insurance company (2025),
-  - Quantitative Analyst and Junior Quantitative Analyst / Researcher positions (2021–2025),
-  - junior specialist positions in credit risk modelling, market risk analysis, model validation and capital adequacy at banks (2022),
-  - a job at a mutual insurance company for a graduate or final-year student (2023),
-  - earlier also, for example, work on verifying risk models submitted by insurers at the Polish Financial Supervision Authority (KNF) (2017).
-
-  ## Sample thesis topics {#tematy}
-
-  <!-- TEMATY: Jeden temat na punkt. Opis po separatorze — jest przygaszony. -->
-
-  :::tematy
-
-  - Williamson transforms of probability distributions and their inversions — master’s thesis, 2024; honourable mention in the Faculty competition for the best diploma thesis; supervisor: Marek Arendarczyk
-  - Zastosowania procesów Markowa w ubezpieczeniach — master’s thesis; supervisor: Marek Arendarczyk; Diploma Theses Committee list of topics (2022 and 2024)
-  - Ubezpieczeniowe modele wielostanowe — master’s thesis; supervisor: Marek Arendarczyk; Diploma Theses Committee list of topics (2022 and 2024)
-  - Miary ryzyka w modelach wielowymiarowych — master’s thesis; supervisor: Marek Arendarczyk; Diploma Theses Committee list of topics (2022 and 2024)
-  - Symultaniczna ruina w gaussowskim modelu ryzyka — master’s thesis; supervisor: Krzysztof Dębicki; Diploma Theses Committee list of topics (2022 and 2024)
-  - Ubezpieczenia małżeńskie ze stochastyczną stopą dyskonta — master’s thesis; supervisor: Krzysztof Dębicki; Diploma Theses Committee list of topics (2022 and 2024)
-  - Modelowanie przyszłego czasu życia — bachelor’s thesis (previous curriculum); supervisor: Marek Arendarczyk; Diploma Theses Committee list of topics (2022 and 2024)
-  - Składki i rezerwy w ubezpieczeniach wieloosobowych — bachelor’s thesis (previous curriculum); supervisor: Marek Arendarczyk; Diploma Theses Committee list of topics (2022 and 2024)
-  - Prawdopodobieństwo ruiny firmy w warunkach inflacji — bachelor’s thesis (previous curriculum); supervisor: Krzysztof Dębicki; Diploma Theses Committee list of topics (2022 and 2024)
-  - Modele wyceny kapitału — bachelor’s thesis (previous curriculum); supervisor: Roman Urban; Diploma Theses Committee list of topics (2022 and 2024)
-  - Obligacje na egzaminie aktuarialnym — bachelor’s thesis (previous curriculum); supervisor: Anna Wysoczańska-Kula; Diploma Theses Committee list of topics (2024)
-  - Renty na egzaminie aktuarialnym — bachelor’s thesis (previous curriculum); supervisor: Anna Wysoczańska-Kula; Diploma Theses Committee list of topics (2024)
-
-  :::
-
-  ## Seminars {#seminaria}
-
-  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest miejsce ich wyświetlania. -->
-
-  ::seminaria
-
-  ## Documents {#dokumenty}
-
-  <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
-
-  :::pliki
-
-  - [Guide to the first-cycle programme (from 2026/27)](/pliki/studia/przewodnik-mt-lic.pdf) — Specialisation plan — Table 14; choosing a specialisation — chapter IX.
-  - [Guide to the second-cycle programme (from 2026/27)](/pliki/studia/przewodnik-mt-mgr.pdf) — Specialisation plan — Table 3; prerequisites and the diploma examination — chapter I.
-  - [Master's examination syllabus — actuarial and financial mathematics](/pliki/studia/mgr21-af-zakres.pdf) — Diploma Examination Board; required notions, skills and sample problems (in Polish).
-  - [Study programme from 2026/27 (UWr Senate resolution no. 48/2026)](https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf) — Public Information Bulletin of the University of Wrocław (in Polish).
-  - [Notes on the old second-cycle programme](/pliki/studia/stary-program-mt-mgr.pdf) — For students who started before October 2026 (in Polish).
-
-  :::
-
-  ## FAQ {#pytania}
-
-  <!-- PYTANIA: Każdy nagłówek ### rozpoczyna pytanie, pod nim odpowiedź. -->
-
-  :::pytania
-
-  ### When and how do I choose this specialisation?
-
-  **In the first cycle**, the plans of data analysis, actuarial and financial mathematics, applied mathematics and theoretical mathematics are very similar in semesters 1–4, so you can postpone the final decision until the end of semester 4 — but it is worth preparing for it from semester 2. You submit the declaration by **30 June** (end of semester 4) on Form C2.
-
-  **In the second cycle**, you submit the declaration at the beginning of semester 1, by **15 October**, on Form C3. Forms and deadlines: [programme page](/studia/matematyka#terminy).
-
-  ### Can I change the specialisation or do two?
-
-  In the first cycle you may change your declaration until the end of your studies, although this may require making up programme differences; choosing two specialisations is possible in exceptional cases, with the Dean's consent. In the second cycle, changing the declaration or completing two specialisations also requires the Dean's consent.
-
-  ### Which courses must I take in the extended version?
-
-  The extended version of **Probability Theory 1 R** (semester 4) is compulsory. The extended version of **Measure and Integration** is recommended, as it makes the specialisation noticeably easier. For mathematical analysis, linear algebra, introduction to mathematics and topology, the coordinators recommend the version that best fits your abilities — a good command of the standard-level material is enough. The choice of version of Algebra 1 and Differential Equations 1 is not significant for this specialisation.
-
-  ### I am choosing the specialisation later — can I still take Actuarial and Financial Overview?
-
-  Yes. If you choose the specialisation later than at the beginning of semester 2, you can take Actuarial and Financial Overview in semester 4. Likewise, Basic Financial Instruments (semester 4) can be made up in semester 6. If you pass the Overview and then choose a different specialisation, it counts towards the mathematical electives (categories L, M or T).
-
-  ### Do I write a bachelor's thesis in the first cycle?
-
-  Not in the programme from 2026/27. First-cycle mathematics studies end with a written diploma examination (5 ECTS), which you take after passing semester 6 and all other courses. In semester 6 you do, however, complete a team project.
-
-  ### What do I need to know to choose this specialisation in the second cycle?
-
-  The specialisation assumes the knowledge and skills from these first-cycle mathematics courses: **Probability Theory 1 R**, **Probability Theory 2 R**, **Introduction to Financial Engineering** and **Introduction to Insurance Mathematics**. All four are in the first-cycle plan of this specialisation, so after a bachelor's degree in MAF you can continue directly.
-
-  ### What does the master's examination look like in this specialisation?
-
-  The diploma examination has a written and an oral part. The written part covers the compulsory courses of the specialisation — the [examination syllabus](/pliki/studia/mgr21-af-zakres.pdf) includes financial mathematics, stochastic analysis and introduction to stochastic processes, insurance mathematics, and probability theory, with sample problems. The oral part concerns the topic of your master's thesis. You complete Master's Seminar 2 in the mode set by your supervisor. More: [Exams and diploma](/studia/egzaminy-i-dyplom).
-
-  :::
-
-  ## Coordinator {#opiekun}
-
-  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest miejsce ich wyświetlania. -->
-
-  ::opiekun
 baner:
-  opis: "Rachunek prawdopodobieństwa i procesy stochastyczne w zastosowaniu do ubezpieczeń i rynków finansowych: wycena instrumentów finansowych, matematyka ubezpieczeń życiowych i majątkowych, ocena ryzyka."
-  opis_en: "Probability and stochastic processes applied to insurance and financial markets: pricing financial instruments, life and non-life insurance mathematics, risk assessment."
+  opis: >-
+    Rachunek prawdopodobieństwa i procesy stochastyczne w zastosowaniu do
+    ubezpieczeń i rynków finansowych: wycena instrumentów finansowych,
+    matematyka ubezpieczeń życiowych i majątkowych, ocena ryzyka.
+  opis_en: >-
+    Probability and stochastic processes applied to insurance and financial
+    markets: pricing financial instruments, life and non-life insurance
+    mathematics, risk assessment.
   haslo: Ryzyko policzone matematycznie
   haslo_en: Risk, worked out mathematically
   skrot: MAF
@@ -318,14 +772,16 @@ baner:
       n_en: I and II
       etykieta: stopień studiów
       etykieta_en: study cycles
+      pozycja: false
     - n: 4. sem.
       n_en: sem. 4
       etykieta: wybór specjalności
       etykieta_en: choice of specialisation
+      pozycja: false
     - n: "14"
       etykieta: przedmiotów specjalności
       etykieta_en: specialisation courses
-format_tresci: jawne
+      pozycja: false
 ---
 <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
 
