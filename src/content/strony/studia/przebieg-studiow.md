@@ -678,13 +678,13 @@ Jeśli nie spełniasz warunków:
 - Przeniesienie na UWr z innej uczelni jest możliwe tylko przed rozpoczęciem semestru; wniosek trzeba złożyć co najmniej miesiąc wcześniej. Na inną uczelnię można się przenieść po zakończeniu semestru, za zgodą dziekana i po uregulowaniu zobowiązań wobec Uniwersytetu (§ 54, § 55).
 - O uznaniu (przepisaniu) przedmiotów zaliczonych na innym kierunku lub uczelni decyduje dziekan (§ 39) — formularz: podanie o uznanie przedmiotu ([Formularze podań (WMI)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/)).
 
-### Oceny i odwołania
+### Oceny i egzaminy
 
 - Prowadzący podaje formę zaliczenia i wymagania w ciągu 14 dni od rozpoczęcia zajęć (§ 20).
 - Sprawdzaj oceny w USOSweb. Błędną lub brakującą ocenę zgłoś prowadzącemu w ciągu 3 dni roboczych (pisemnie lub e-mailem) — [Dokumentacja studiów w USOS (WMI)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/dokumentacja-studiow-w-usos/).
-- Odwołanie od odmowy zaliczenia oraz wniosek o komisyjne sprawdzenie egzaminu składa się do dziekana **w ciągu 3 dni roboczych** (§ 32, § 35).
 - Jeśli usprawiedliwisz nieobecność na egzaminie, egzaminator przywraca prawo do tego terminu w innym dniu (§ 34).
-- Od innych rozstrzygnięć dziekana możesz złożyć wniosek o ponowne rozpatrzenie sprawy w ciągu 14 dni od ich doręczenia (§ 67).
+
+
 ## Przepisy {#przepisy}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
