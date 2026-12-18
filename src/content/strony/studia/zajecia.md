@@ -702,9 +702,11 @@ Formularze dotyczące zapisów na zajęcia i wypisów zajęć są na dole strony
 
 ## Materiały dydaktyczne {#materialy-dydaktyczne}
 
-### Platforma SKOS
+Lokalizacja materiałów dydaktycznych zależy od przedmiotu. Wykorzystywane są:
 
-Strony wybranych przedmiotów Instytutu Matematycznego są na platformie Moodle [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
+1. **Platforma SKOS** Strony wybranych przedmiotów Instytutu Matematycznego są na platformie Moodle [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
+
+2. **Strona prowadzącego zajęcia** Strony prowadzących zajęć znajdują się na 
 
 ### Skrypty
 
