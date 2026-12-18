@@ -749,9 +749,9 @@ Każda grupa ma limit miejsc wynikający z pojemności sali, formy zajęć i ró
 
 Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacjach:
 
-1. zmiana wersji rozszerzonej na standardową — Formularz B3 (zob. wyżej);
-2. wyrejestrowanie z kursu e-learningowego z Hasselt University — Formularz H2 (zob. [E-learning](#e-learning));
-3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): Formularz A1 (studia I stopnia) lub A2 (studia II stopnia). Przy przedmiotach z projektem zespołowym (np. *Zespołowy projekt specjalnościowy*) potrzebna jest dodatkowo zgoda prowadzącego. To prawo przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
+1. zmiana wersji rozszerzonej na standardową — [Formularz B3](#formularze);
+2. wyrejestrowanie z kursu e-learningowego z Hasselt University — [Formularz H2](#formularze);
+3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): [Formularz A1](#formularze) (studia I stopnia) lub [A2](#formularze) (studia II stopnia). Przy przedmiotach z projektem zespołowym (np. *Zespołowy projekt specjalnościowy*) potrzebna jest dodatkowo zgoda prowadzącego. Prawo to przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
 
 ## Kształcenie nauczycielskie {#ksztalcenie-nauczycielskie}
 
