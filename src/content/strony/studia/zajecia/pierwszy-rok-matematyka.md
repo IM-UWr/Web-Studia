@@ -52,4 +52,37 @@ Wykłady Analiza matematyczna I i Algebra liniowa 1R są wspólne ze studentami 
 
 Szczegóły: [Przewodnik po programie studiów I stopnia (PDF)](/pliki/studia/przewodnik-mt-lic.pdf) i strona [Matematyka — program studiów](/studia/matematyka#program).
 
-### SIAD i ISIM
+## Zaliczenie pierwszego roku (matematyka) {#zaliczenie-pierwszego-roku-matematyka}
+
+<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+Warunkiem zaliczenia przedmiotu jest pozytywna ocena z każdej formy zajęć — zwykle z ćwiczeń i z egzaminu. Poniższe zasady wynikają z programu studiów i uchwał Rady Wydziału; ogłasza je prodziekan.
+
+### Po 1. semestrze
+
+| Wynik | Decyzja |
+| --- | --- |
+| zaliczone Analiza matematyczna 1 (lub I), Algebra liniowa 1 (lub 1R) i Wstęp do matematyki (lub R), co najmniej 28 ECTS | zaliczenie semestru |
+| zaliczona tylko Analiza matematyczna 1 (lub I) (warunki minimalne) | zaliczenie semestru; niezaliczone Algebrę liniową 1 i/lub Wstęp do matematyki trzeba powtórzyć w następnym semestrze |
+| niezaliczona Analiza matematyczna 1 (lub I) | skreślenie z listy studentów |
+
+### Po 2. semestrze
+
+| Wynik | Decyzja |
+| --- | --- |
+| łącznie co najmniej 59 ECTS oraz zaliczone Analiza matematyczna 1 i 2, Algebra liniowa 1 i 2 i Wstęp do matematyki (lub ich wersje rozszerzone) | zaliczenie semestru |
+| łącznie co najmniej 54 ECTS i zaliczone te same przedmioty | zaliczenie semestru; deficyt punktów ECTS trzeba uzupełnić w kolejnych semestrach |
+| zaliczone Analiza matematyczna 1 i 2, Algebra liniowa 1 i Wstęp do matematyki (lub ich wersje rozszerzone), ale bez spełnienia powyższych warunków | powtórny wpis na 2. semestr — wymaga podania w dziekanacie; osoby bez zaliczonej Algebry liniowej 2 (lub 2R) realizują Algebrę liniową 2 w następnym semestrze |
+| pozostałe przypadki | skreślenie z listy studentów |
+
+> Osoby, które zaliczyły semestr, nie składają żadnych podań. Osoby spełniające warunki powtórnego wpisu na 2. semestr muszą złożyć w dziekanacie [podanie o powtórny wpis (DOC)](https://wmi.uwr.edu.pl/wp-content/uploads/sites/288/2022/07/podanie_o_wpis_mat.doc) — niezłożenie wniosku uważa się za niezaliczenie semestru i jest podstawą skreślenia z listy studentów.
+
+- Reguła powtórnego wpisu nie dotyczy osób, które dwukrotnie nie zaliczyły któregoś z przedmiotów obowiązkowych bądź realizowały drugi semestr już po raz drugi — zazwyczaj są one skreślane z listy studentów; w szczególnych przypadkach dziekan rozpatruje osobne podanie indywidualnie.
+- Student powtarzający 2. semestr może zapisać się na zajęcia z wyższych lat, ale nie na zajęcia, których wymaganiem wstępnym jest niezaliczony przez niego przedmiot.
+- Przy powtarzaniu przedmiotu zaliczone wcześniej ćwiczenia lub laboratoria pozostają ważne — uczestniczysz tylko w wykładzie i przystępujesz do egzaminu (w USOS zapisujesz się do grupy nr 99).
+- Przypadki nieobjęte tymi zasadami dziekan rozpatruje indywidualnie.
+
+Dokumenty: [decyzje dla studentów kończących I semestr (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok1sem.pdf), [decyzje dla studentów kończących II semestr (PDF)](/pliki/studia/pierwszy-rok/decyzje1rok2sem.pdf). Termin składania wniosków i zasady powtarzania semestru: [Sprawy studenckie](/studia/sprawy-studenckie).
+
+Powyższe decyzje dotyczą kierunku matematyka. Na ISIM do zaliczenia 1. semestru potrzeba co najmniej 27 ECTS i przedmiotów obowiązkowych (zob. [ISIM](/studia/isim)); na SIAD warunki określa program studiów kierunku — w razie wątpliwości zapytaj w dziekanacie.
+
