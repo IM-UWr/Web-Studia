@@ -791,11 +791,11 @@ Obie wersje obejmują porównywalny zakres materiału, ale rozszerzona omawia go
 
 Szczegółowe informacje dotyczące wyboru wersji znajdują się na stronach kierunków [matematyka](/studia/matematyka) oraz [ISIM](/studia/isim). Studenci kierunku SIAD nie mają możliwości wyboru poziomu przedmiotów obowiązkowych - realizują wersję zgodnie z programem studiów, przy czym w większości wypadków jest to wersja dedykowana dla SIAD (oznaczana symbolem AI, np. *Analiza matematyczna 1 (AI)*).
 
-Nie można uzyskać punktów ECTS za obie wersje tego samego przedmiotu.
+> Nie można uzyskać punktów ECTS za obie wersje tego samego przedmiotu.
 
 ### Zmiana wersji rozszerzonej na standardową
 
-Można przenieść się z rozszerzonej na standardową wersję przedmiotu także po zamknięciu zapisów, składając [Formularz B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) . Termin przenosin ogłasza w ciągu 2 tygodni od rozpoczęcia zajęć wykładowca wersji rozszerzonej przedmiotu (po konsultacji z wykładowcą wersji standardowej). 
+Można przenieść się z rozszerzonej na standardową wersję przedmiotu także po zamknięciu zapisów, składając [Formularz B3](#formularze). Termin przenosin ogłasza w ciągu 2 tygodni od rozpoczęcia zajęć wykładowca wersji rozszerzonej przedmiotu (po konsultacji z wykładowcą wersji standardowej). 
 
 ## Formularze {#formularze}
 
@@ -812,19 +812,6 @@ Można przenieść się z rozszerzonej na standardową wersję przedmiotu także
 | H2 | wyrejestrowanie z kursu e-learningowego | ok. miesiąca od początku zajęć (zima 2026/27: do 10 listopada) |
 
 Deklaracje specjalności na kierunku matematyka (C1–C3) i zgłoszenie promotora i tematyki pracy magisterskiej (E): [Matematyka — terminy i formularze](/studia/matematyka#terminy).
-
-## Sesja egzaminacyjna {#sesja-egzaminacyjna}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-Terminy sesji egzaminacyjnych podane są na stronie: ([rok akademicki](/studia/rok-akademicki)).
-
-Terminy egzaminów z przedmiotów obowiązkowych dla studentów semestrów 1–3 studiów licencjackich oraz wybranych egzaminów z innych przedmiotów znajdują się poniżej:
-
-- **sesja podstawowa** (6–16 lutego 2027) — [harmonogram sesji](/studia/zajecia/harmonogram-sesji#sesja-podstawowa) |
-- **sesja poprawkowa** (17–23 lutego 2027) — [harmonogram sesji](/studia/zajecia/harmonogram-sesji#sesja-poprawkowa) |
-
-Terminy egzaminów z wykładów nieujętych w powyższych harmonogramach ogłasza wykładowca. 
 
 ## E-learning {#e-learning}
 
@@ -895,6 +882,19 @@ z lektoratów w SPNJO — stare](https://bip.uni.wroc.pl/download/attachment/236
 - Zwolnienie lekarskie z zajęć ruchowych nie zwalnia z WF — wybiera się wtedy zajęcia teoretyczne albo kurs online z edukacji sportowo-zdrowotnej.
 
 - Szczegóły znajdziesz w [regulaminie organizacji zajęć i zaliczeń wychowania fizycznego](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867).
+
+## Sesja egzaminacyjna {#sesja-egzaminacyjna}
+
+<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+
+Terminy sesji egzaminacyjnych podane są na stronie: ([rok akademicki](/studia/rok-akademicki)).
+
+Terminy egzaminów z przedmiotów obowiązkowych dla studentów semestrów 1–3 studiów licencjackich oraz wybranych egzaminów z innych przedmiotów znajdują się poniżej:
+
+- **sesja podstawowa** (6–16 lutego 2027) — [harmonogram sesji podstawowej](/studia/zajecia/harmonogram-sesji#sesja-podstawowa) |
+- **sesja poprawkowa** (17–23 lutego 2027) — [harmonogram sesji poprawkowej](/studia/zajecia/harmonogram-sesji#sesja-poprawkowa) |
+
+Terminy egzaminów z wykładów nieujętych w powyższych harmonogramach ogłasza wykładowca. 
 
 <!-- KONTAKTY: Punkt zaczyna się *rolą*, potem jest **osoba lub instytucja**. e-mail:, tel.: i pokój: tworzą pary etykieta–wartość. Kontynuacje wcinaj 2 spacjami; na końcu poprzedniej linii zostaw 2 spacje. Bez pustych linii wewnątrz kontaktu. -->
 
