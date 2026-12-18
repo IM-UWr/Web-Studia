@@ -57,15 +57,7 @@ ul. Joliot-Curie 15 (budynek Instytutu Informatyki), [dziekanat.wmi@uwr.edu.pl](
 | Pełnomocnik Dziekana ds. bezpieczeństwa doktorantów i studentów | dr hab. Ziemowit Rzeszotnik | pok. 706, [Ziemowit.Rzeszotnik@math.uni.wroc.pl](mailto:Ziemowit.Rzeszotnik@math.uni.wroc.pl) |
 | Pełnomocnik Dziekana ds. równego traktowania i przeciwdziałania dyskryminacji | dr Paweł Laskoś-Grabowski | zob. [Władze wydziału](https://wmi.uwr.edu.pl/wladze-wydzialu/) |
 
-## Koła naukowe i samorząd {#koła-naukowe-i-samorząd}
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-- [Koło Naukowe Matematyków Teoretyków](https://www.facebook.com/knmtuwr) — współorganizuje m.in. szkołę [Baby Steps Beyond the Horizon](/aktualnosci/2026-07-14-szkola-baby-steps-beyond-the-horizon).
-- [Koło Naukowe Zastosowań Matematyki](https://www.facebook.com/KNZM.UWr/).
-- **Wydziałowa Rada Samorządu Studentów WMI (WRSS WMI)** — [wrsswmi@uniwroc.onmicrosoft.com](mailto:wrsswmi@uniwroc.onmicrosoft.com), [Facebook](https://www.facebook.com/WRSSWMI/). Reprezentantem roku lub grupy jest wybrany starosta.
-
-## Samorząd i koła naukowe {#samorząd-i-koła-naukowe}
+## Samorząd studencki i koła naukowe {#samorzad-i-koła-naukowe}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
