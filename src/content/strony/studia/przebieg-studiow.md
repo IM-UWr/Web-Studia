@@ -610,6 +610,46 @@ Najważniejszym aktem prawa wewnętrznego regulującym zasady studiowania jest -
 
 Więcej na temat regulaminu studiów (w tym jego zmiany) na [stronie regulaminu](https://uwr.edu.pl/regulamin-studiow/).
 
+## Zapisy na zajęcia
+
+...
+
+## Oceny i egzaminy 
+
+1. **Oceny**: Każda forma zajęć podlega osobnemu zaliczeniu. Zaliczeniem wykładu zazwyczaj jest egzamin.
+
+2. **Zasady zaliczenia**: W ciągu 14 dni od rozpoczęcia zajęć prowadzący podaje formę oraz wymagania do zaliczenia przedmiotu. W przypadku przedmiotów z wieloma grupami ćwiczeniowymi/laboratoryjnymi wspólne zasady podaje wykładowca. Ćwiczenia, laboratoria, seminaria i inne zajęcia niekończące się egzaminem zalicza się przed rozpoczęciem sesji.
+
+3. **Egzamin**: Do egzaminu dopuszczeni są tylko studenci, którzy zaliczyli pozostałe formy zajęć przypisane do przedmiotu (ćwiczenia, laboratoria).
+
+4. **Terminy egzaminu**: Egzamin odbywa się w trakcie sesji egzaminacyjnej. Studentowi przysługują dwa terminy egzaminu: podstawowy w sesji egzaminacyjnej i poprawkowy w sesji poprawkowej. 
+
+- Sprawdzaj oceny w USOSweb, a błędną lub brakującą ocenę zgłoś prowadzącemu w ciągu 3 dni roboczych.
+
+## Zaliczenie semestru i wpis na kolejny
+
+Semestr zalicza dziekan. Student, który uzyskał minimalną liczbę punktów ECTS i nie przekroczył dopuszczalnego deficytu, jest wpisywany na semestr wyższy; niezaliczone przedmioty musi zaliczyć w najbliższym możliwym terminie, a powtarzanie zajęć z powodu niezadowalających wyników jest odpłatne (§ 42, § 44). Minimalne warunki na kierunku *matematyka* (uchwała Rady Wydziału nr 10/2023):
+
+| Wpis na semestr | Studia I stopnia | Studia II stopnia |
+| --- | --- | --- |
+| 2 | zaliczona Analiza matematyczna 1 | co najmniej 24 ECTS |
+| 3 | co najmniej 54 ECTS oraz zaliczone: Analiza matematyczna 2, Algebra liniowa 2 (lub Algebra I), Wstęp do matematyki | co najmniej 54 ECTS |
+| 4 | co najmniej 84 ECTS | co najmniej 84 ECTS |
+| 5 | co najmniej 114 ECTS | — |
+| 6 | co najmniej 144 ECTS | — |
+
+Punkty ECTS liczy się łącznie; uchwała dopuszcza też odpowiedniki wymienionych przedmiotów. Decyzje dotyczące I roku: [Pierwszy rok](/studia/pierwszy-rok).
+
+Jeśli nie spełniasz warunków:
+
+1. Sprawdź, czy spełniasz [warunki powtórnego wpisu na semestr](https://bip.uni.wroc.pl/download/attachment/37997/uchwala-nr-11-w-sprawie-okreslenia-warunkow-wymaganych-na-powtorny-wpis-na-semestr-na-kierunku-matematyka.pdf) (uchwała nr 11/2023).
+2. Złóż w dziekanacie pisemny wniosek o powtarzanie semestru **nie później niż 10 dni od zakończenia sesji poprawkowej**.
+3. Nie musisz ponownie zaliczać przedmiotów zaliczonych wcześniej, o ile program studiów się nie zmienił; ewentualne przedmioty do uzupełnienia wyznacza dziekan (§ 44).
+
+> **Pamiętaj:** niezłożenie wniosku o powtarzanie semestru oznacza niezaliczenie semestru i jest podstawą do skreślenia z listy studentów. Dany semestr można powtarzać nie więcej niż dwa razy (§ 43).
+
+
+
 ## Najczęstsze sprawy krok po kroku {#najczęstsze-sprawy-krok-po-kroku}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
@@ -635,42 +675,12 @@ Sprawy prowadzone przez Instytut załatwia się przez formularze online — term
 
 Zmiana kierunku lub specjalności wymaga zgody dziekana i jest możliwa po zaliczeniu co najmniej pierwszego semestru (§ 53).
 
-### Zaliczenie semestru i wpis na kolejny
-
-Semestr zalicza dziekan. Student, który uzyskał minimalną liczbę punktów ECTS i nie przekroczył dopuszczalnego deficytu, jest wpisywany na semestr wyższy; niezaliczone przedmioty musi zaliczyć w najbliższym możliwym terminie, a powtarzanie zajęć z powodu niezadowalających wyników jest odpłatne (§ 42, § 44). Minimalne warunki na kierunku *matematyka* (uchwała Rady Wydziału nr 10/2023):
-
-| Wpis na semestr | Studia I stopnia | Studia II stopnia |
-| --- | --- | --- |
-| 2 | zaliczona Analiza matematyczna 1 | co najmniej 24 ECTS |
-| 3 | co najmniej 54 ECTS oraz zaliczone: Analiza matematyczna 2, Algebra liniowa 2 (lub Algebra I), Wstęp do matematyki | co najmniej 54 ECTS |
-| 4 | co najmniej 84 ECTS | co najmniej 84 ECTS |
-| 5 | co najmniej 114 ECTS | — |
-| 6 | co najmniej 144 ECTS | — |
-
-Punkty ECTS liczy się łącznie; uchwała dopuszcza też odpowiedniki wymienionych przedmiotów. Decyzje dotyczące I roku: [Pierwszy rok](/studia/pierwszy-rok).
-
-Jeśli nie spełniasz warunków:
-
-1. Sprawdź, czy spełniasz [warunki powtórnego wpisu na semestr](https://bip.uni.wroc.pl/download/attachment/37997/uchwala-nr-11-w-sprawie-okreslenia-warunkow-wymaganych-na-powtorny-wpis-na-semestr-na-kierunku-matematyka.pdf) (uchwała nr 11/2023).
-2. Złóż w dziekanacie pisemny wniosek o powtarzanie semestru **nie później niż 10 dni od zakończenia sesji poprawkowej**.
-3. Nie musisz ponownie zaliczać przedmiotów zaliczonych wcześniej, o ile program studiów się nie zmienił; ewentualne przedmioty do uzupełnienia wyznacza dziekan (§ 44).
-
-> **Pamiętaj:** niezłożenie wniosku o powtarzanie semestru oznacza niezaliczenie semestru i jest podstawą do skreślenia z listy studentów. Dany semestr można powtarzać nie więcej niż dwa razy (§ 43).
-
 ### Urlop od zajęć
 
 - Semestralny lub roczny; w czasie urlopu zachowujesz prawa studenckie. Rodzaje: zdrowotny, rodzicielski, naukowy, sportowy, okolicznościowy (§ 45).
 - Urlopu udziela dziekan na uzasadniony i udokumentowany wniosek, złożony bez zbędnej zwłoki po zaistnieniu okoliczności. Urlop nie może obejmować okresu przed złożeniem wniosku, z wyjątkiem udokumentowanej choroby, urodzenia dziecka i sytuacji nadzwyczajnych (§ 45, § 51).
 - Urlop przesuwa planowany termin ukończenia studiów. Za zgodą dziekana możesz w jego trakcie uczestniczyć w niektórych zajęciach i zdawać egzaminy (§ 52).
 - **Najpóźniej 10 dni przed końcem urlopu** złóż wniosek o wpis na właściwy semestr — w przeciwnym razie nastąpi skreślenie z listy studentów (§ 52, § 56).
-
-### Najważniejsze zasady (Regulamin studiów)
-
-- W ciągu 14 dni od rozpoczęcia zajęć prowadzący podaje formę zaliczenia i wymagania (§ 20).
-- Do egzaminu dopuszczeni są tylko studenci, którzy zaliczyli pozostałe formy zajęć (ćwiczenia, laboratoria). Zajęcia niekończące się egzaminem zalicza się przed rozpoczęciem sesji (§ 31).
-- Przysługują Ci dwa terminy: podstawowy w sesji egzaminacyjnej i poprawkowy w sesji poprawkowej. Jeśli zdasz w terminie podstawowym, nie możesz przystąpić do poprawkowego. Wcześniejszy termin egzaminu jest możliwy na zasadach ustalonych przez egzaminatora (§ 34).
-- Jeśli usprawiedliwisz nieobecność na egzaminie, egzaminator wyznacza nowy termin; za zgodą dziekana egzaminy mogą się odbyć do 10 dni po zakończeniu sesji (§ 34).
-- Sprawdzaj oceny w USOSweb, a błędną lub brakującą ocenę zgłoś prowadzącemu w ciągu 3 dni roboczych. Odwołania i inne procedury: [Sprawy studenckie](/studia/sprawy-studenckie).
 
 ### Rezygnacja, skreślenie i wznowienie studiów
 
@@ -683,13 +693,6 @@ Jeśli nie spełniasz warunków:
 
 - Przeniesienie na UWr z innej uczelni jest możliwe tylko przed rozpoczęciem semestru; wniosek trzeba złożyć co najmniej miesiąc wcześniej. Na inną uczelnię można się przenieść po zakończeniu semestru, za zgodą dziekana i po uregulowaniu zobowiązań wobec Uniwersytetu (§ 54, § 55).
 - O uznaniu (przepisaniu) przedmiotów zaliczonych na innym kierunku lub uczelni decyduje dziekan (§ 39) — formularz: podanie o uznanie przedmiotu ([Formularze podań (WMI)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/)).
-
-### Oceny i egzaminy
-
-- Prowadzący podaje formę zaliczenia i wymagania w ciągu 14 dni od rozpoczęcia zajęć (§ 20).
-- Sprawdzaj oceny w USOSweb. Błędną lub brakującą ocenę zgłoś prowadzącemu w ciągu 3 dni roboczych (pisemnie lub e-mailem) — [Dokumentacja studiów w USOS (WMI)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/dokumentacja-studiow-w-usos/).
-- Jeśli usprawiedliwisz nieobecność na egzaminie, egzaminator przywraca prawo do tego terminu w innym dniu (§ 34).
-
 
 ## Przepisy {#przepisy}
 
