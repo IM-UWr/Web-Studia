@@ -894,12 +894,31 @@ z lektoratów w SPNJO — stare](https://bip.uni.wroc.pl/download/attachment/236
 
 - Szczegóły znajdziesz w [regulaminie organizacji zajęć i zaliczeń wychowania fizycznego](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867).
 
+<!-- KONTAKTY: Punkt zaczyna się *rolą*, potem jest **osoba lub instytucja**. e-mail:, tel.: i pokój: tworzą pary etykieta–wartość. Kontynuacje wcinaj 2 spacjami; na końcu poprzedniej linii zostaw 2 spacje. Bez pustych linii wewnątrz kontaktu. -->
+
+:::
+
 ## Kontakt {#kontakt}
 
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+<!-- KONTAKTY: Każdy punkt: *rola*, następnie **osoba**, potem e-mail:, tel.:, pokój:. -->
 
-| Sprawa | Kto | Kontakt |
-| --- | --- | --- |
-| Zapisy i wypisy z zajęć, plan zajęć | Sekretariat dydaktyczny Instytutu Matematycznego — Justyna Jędrzejewska-Idczak | pok. 315, tel. 71 375 7436, [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl) |
-| Zgoda na wpis bez spełnionych wymagań wstępnych (B1) | Zastępca dyrektora ds. dydaktycznych — dr Tomasz Elsner | pok. 305, [Tomasz.Elsner@math.uni.wroc.pl](mailto:Tomasz.Elsner@math.uni.wroc.pl) |
-| Ważność zaliczeń, zaliczenie semestru, podania do dziekana | Dziekanat Wydziału Matematyki i Informatyki | [Sprawy studenckie](/studia/sprawy-studenckie) |
+> W sprawach dotyczących zapisów na zajęcia i wypisów z zajęć należy kontaktować się z **sekretariatem dydaktycznym Instytutu Matematycznego** (nie z dziekanatem).
+
+:::kontakty
+
+- *Sekretariat dydaktyczny Instytutu Matematycznego*  
+  **mgr Justyna Jędrzejewska-Idczak**  
+  e-mail: [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)  
+  tel.: 71 375 74 36  
+  pokój: 315
+- *Zastępca dyrektora IM ds. dydaktycznych*  
+  **dr Tomasz Elsner**  
+  e-mail: [Tomasz.Elsner@uwr.edu.pl](mailto:Tomasz.Elsner@uwr.edu.pl)  
+  pokój: 305
+- *Opiekun I roku*  
+  **dr Jan Kraszewski**  
+  e-mail: [Jan.Kraszewski@uwr.edu.pl](mailto:Jan.Kraszewski@uwr.edu.pl)
+  pokój: 703
+
+:::
+
