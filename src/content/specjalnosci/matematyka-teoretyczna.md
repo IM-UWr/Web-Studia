@@ -1,13 +1,796 @@
 ---
+nazwa: Matematyka teoretyczna
+nazwa_en: Theoretical mathematics
+opublikowany: false
+tresc_en: >
+  <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można
+  zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
+
+
+  ## About {#o-specjalnosci}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  Theoretical mathematics is a specialisation offered at both bachelor's and
+  master's level for those who want to get to know mathematics from the inside —
+  to understand how its key theories are built and why its theorems are true.
+  Its graduates have organised, in-depth knowledge of key mathematical theories
+  and are fluent in carrying out rigorous proofs. The core of the specialisation
+  is category T — a closed list of core elective courses designed to give you
+  broad knowledge of many different areas of mathematics. That is why a high
+  level of difficulty is not the main criterion for including a course on the
+  list, and the number of courses from each area is deliberately limited.
+
+
+  Most courses consist of a lecture with exercise classes and end with an exam.
+  Key courses are taken in their extended (R) versions, which present complete
+  theory with full proofs of most results and spend more time on harder
+  problems. Alongside lectures you learn to work on your own: in Proseminar 1
+  you prepare talks on advanced topics, in the Individual project you write a
+  paper similar to a diploma thesis, and at master's level you take part in
+  survey seminars on recent achievements and key directions of development in
+  mathematics and in the master's seminar.
+
+
+  Category T covers the areas in which the Institute's departments do research:
+  [Algebra and Model Theory](/instytut/zaklady/algebra-i-teoria-modeli),
+  [Geometry](/instytut/zaklady/geometria), [Set Theory and
+  Topology](/instytut/zaklady/teoria-mnogosci-i-topologia), [Functional
+  Analysis](/instytut/zaklady/analiza-funkcjonalna), [Mathematical
+  Analysis](/instytut/zaklady/analiza-matematyczna), [Differential
+  Equations](/instytut/zaklady/rownania-rozniczkowe) and [Probability
+  Theory](/instytut/zaklady/teoria-prawdopodobienstwa). The Institute's research
+  projects come from these fields — for example “Arithmetic and geometry of
+  fields with operators”, “Geometry and topology of Artin groups”, “Analytic
+  P-ideals, Banach spaces and measure algebras” and “Continuous and discrete
+  perspectives in harmonic analysis” (see [Grants](/nauka/granty)). The
+  Institute's research seminars are open to everyone interested, and thesis
+  topics offered by staff (examples below) concern these areas.
+
+
+  Unlike data analysis, actuarial and financial mathematics and applied
+  mathematics, your plan has no courses such as Databases, Linear models or
+  Deterministic modelling; instead it contains a closed list of theoretical
+  courses, compulsory extended versions of key courses and your own written
+  paper already at bachelor's level.
+
+
+  ### Bachelor's level
+
+
+  In semesters 1–4 the plan is close to those of the other specialisations, but
+  some courses must be taken in their extended (R) versions: Topology R
+  (semester 2), Measure and integration R (semester 3), and Probability 1 R and
+  Differential equations 1 R (semester 4). In addition you take Proseminar 1
+  (semester 3) and Analytic functions R (semester 4). You do not have to take
+  Introduction to combinatorics in semester 1. In semesters 5–6 you take
+  Functional analysis 1, Differentiable manifolds and 4 courses from category T,
+  and in the Individual project you prepare, under the guidance of an academic
+  of your choice, a paper similar in character to a diploma thesis. The
+  bachelor's degree ends with a written exam common to the whole programme
+  (without a thesis).
+
+
+  ### Master's level
+
+
+  You declare the specialisation at the start of semester 1. The plan includes 6
+  courses from category T, two survey seminars, mathematics courses from
+  categories M or T (at least 42 ECTS) and L, M or T (at least 8 ECTS), as well
+  as courses common to the whole programme (including master's seminars and
+  English). You complete your studies with a master's thesis and a diploma exam.
+
+
+  ### Category T
+
+
+  In USOSweb, category T is marked with the code T and is a subcategory of
+  category M; in the Institute's timetable, T courses appear on one list
+  together with the other M courses. Courses are divided into three groups: A
+  and B are offered regularly, every year or every two years, while group C
+  courses are run irregularly, at the request of lecturers or students. The
+  schedule given in the course list reflects past practice and is not a
+  commitment — the offer may change depending on student interest and the
+  availability of lecturers.
+
+
+  ### Previous curriculum (students who started in 2022/23–2025/26)
+
+
+  If you started your studies between 2022/23 and 2025/26, the previous
+  curriculum applies to you. The category T rules are the same: 4 courses at
+  bachelor's level and 6 at master's level. Under the previous bachelor's
+  curriculum, students of this specialisation take Measure and integration and
+  Topology instead of Analysis and topology R, and the Team specialisation
+  project in semester 5. From 2026/27 the old course Topology is offered as
+  Topology R, and Measure and integration offered in 2026/27 corresponds to the
+  new Measure and integration R.
+
+
+  <!-- RAMKA: Treść ramki; etykietę zmień w atrybucie tytul. -->
+
+
+  :::ramka{tytul="Who it is for"}
+
+
+  For those who want to understand how mathematical theories are built, enjoy
+  getting to the heart of a proof, and are thinking about advanced master's
+  studies and later research work — including at a university. The
+  specialisation requires the extended (R) versions of several key courses, so
+  be ready for a more demanding programme.
+
+
+  :::
+
+
+  ## Useful pages {#linki}
+
+
+  <!-- LINKI: Jeden link na punkt; po — można dopisać opis. -->
+
+
+  :::linki
+
+
+  - [Course catalogue in
+  USOS](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT)
+
+  - [Institute departments](/instytut/struktura)
+
+  - [Seminars](/seminaria)
+
+  - [Theoretical Mathematicians' Student Club](https://www.facebook.com/knmtuwr)
+
+  - [Exams and diploma](/studia/egzaminy-i-dyplom)
+
+  - [Doctoral School](/studia/szkola-doktorska)
+
+
+  :::
+
+
+  ## Why choose it {#dlaczego}
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **A broad map of mathematics** — The core of the specialisation is category
+  T — a closed list of courses in algebra, analysis, logic and set theory,
+  topology, probability and differential equations. The number of courses from
+  each area is deliberately limited so that your knowledge is genuinely broad.
+
+  - **Full proofs, harder problems** — You take key courses in their extended
+  (R) versions — with complete theory including full proofs of most theorems and
+  more time spent on harder problems.
+
+  - **Your own paper already at bachelor's level** — In the Individual project
+  (semester 6) you prepare — under the guidance of an academic of your choice —
+  a paper similar in character to a diploma thesis.
+
+  - **Close to current research** — At master's level, survey seminars introduce
+  you to recent achievements and key directions of development in selected areas
+  of mathematics, and you write your master's thesis under the supervision of
+  staff from departments doing research in these fields.
+
+  - **A path to research** — Master's graduates have in-depth knowledge of how
+  mathematical theories are built and of the latest research trends, and are
+  prepared to take up research, including at a doctoral school.
+
+  - **Student club and schools** — The Students' Scientific Club of Theoretical
+  Mathematicians at UWr is active and co-organises, among other things, the
+  student school “Baby Steps Beyond the Horizon” in Będlewo.
+
+
+  :::
+
+
+  ## How the specialisation works {#przebieg}
+
+
+  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte
+  3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
+
+
+  :::etapy
+
+
+  1. **Semester 1: Starting on the common plan** — Everyone takes the same
+  courses. If you already declare that you plan theoretical mathematics, you may
+  drop Introduction to combinatorics. The extended versions of Mathematical
+  analysis, Linear algebra and Introduction to mathematics are strongly
+  recommended.
+
+  2. **Semesters 2–4: Extended versions and first talks** — Topology R (semester
+  2), Measure and integration R and Proseminar 1 (semester 3), and in semester 4
+  Probability 1 R, Differential equations 1 R and Analytic functions R.
+
+  3. **End of semester 4: Declaring the specialisation** — You declare your
+  specialisation by 30 June using Form C2.
+
+  4. **Semesters 5–6: Specialisation courses** — Functional analysis 1,
+  Differentiable manifolds, 4 courses from category T, the Team project
+  (semester 5) and the Individual project (semester 6).
+
+  5. **After semester 6: Bachelor's exam** — A written diploma exam common to
+  the programme (5 ECTS) covering Mathematical analysis 1–3, Linear algebra 1–2,
+  Algebra 1, Differential equations 1 and Probability 1. You do not write a
+  diploma thesis.
+
+  6. **Master's — semester 1: Declaration at master's level** — You declare the
+  specialisation by 15 October using Form C3. You need background from 6 of 8
+  bachelor's courses (see the list in the FAQ below).
+
+  7. **Master's — semesters 1–4: Category T courses and seminars** — 6 category
+  T courses, two survey seminars, courses from categories M or T (at least 42
+  ECTS) and L, M or T (at least 8 ECTS), and in semester 2 Master's seminar 1,
+  which helps you choose your thesis topic.
+
+  8. **Master's — semesters 3–4: Master's thesis and exam** — You register your
+  supervisor and thesis topic at the start of semester 3 using Form E. You work
+  on the thesis for two semesters and finish with the diploma exam (written and
+  oral part). The thesis is worth 12 ECTS and the exam 4 ECTS.
+
+
+  :::
+
+
+  <!-- WYBOR: Automatyczna ramka z linkiem do terminów kierunku. -->
+
+
+  ::wybor
+
+
+  ## What you will learn {#przedmioty}
+
+
+  ### Specialisation courses — bachelor's (curriculum from 2026/27)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Topology R** — Semester 2. Topology of metric spaces and general topology:
+  completeness, compactness, the Baire theorem, different kinds of convergence
+  of sequences of functions — a preparation for functional analysis and
+  probability theory, among others.
+
+  - **Measure and integration R** — Semester 3. Constructing measures (including
+  Lebesgue measure), measurable functions, the integral and limit theorems,
+  product measures and the Fubini theorem.
+
+  - **Proseminar 1** — Semester 3. You learn to explore and analyse advanced
+  mathematical topics on your own and present them in talks.
+
+  - **Probability 1 R and Differential equations 1 R** — Semester 4 — courses
+  common to the programme; in this specialisation the extended version is
+  compulsory. Sums of independent random variables, the law of large numbers and
+  the central limit theorem; ordinary differential equations and elements of
+  partial differential equations.
+
+  - **Analytic functions R** — Semester 4. Functions of a complex variable: the
+  complex derivative, the Cauchy theorem and integral formula, Taylor and
+  Laurent series, singular points and evaluating integrals.
+
+  - **Functional analysis 1** — Semester 5. An introduction to Banach and
+  Hilbert spaces — from the Hahn–Banach theorem to bounded linear operators.
+
+  - **Differentiable manifolds** — Semester 6. Smooth manifolds, the tangent
+  bundle, vector fields and their flows — the language needed in differential
+  geometry and topology, Lie group theory and dynamical systems, among others.
+
+  - **Individual project** — Semester 6. Under the guidance of an academic of
+  your choice you prepare a paper similar to a diploma thesis, learning how to
+  write mathematical papers and the basics of research work.
+
+  - **4 core elective courses from category T** — According to the plan, 2 in
+  each of semesters 5 and 6 (see the list below).
+
+  - **Mathematics electives from categories L, M or T** — At least 6 ECTS.
+
+
+  :::
+
+
+  ### Specialisation courses — master's (curriculum from 2026/27)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **6 core elective courses from category T** — 36 ECTS (see the list below).
+
+  - **Survey seminars (2 courses)** — Recent achievements and key directions of
+  development in selected areas of mathematics, and the art of oral
+  presentation; 60 hours in total, 4 ECTS.
+
+  - **Mathematics courses from categories M or T** — At least 42 ECTS.
+
+  - **Mathematics courses from categories L, M or T** — At least 8 ECTS.
+
+  - **Master's seminar 1 and 2** — Semester 2 — the mathematician's toolkit,
+  choosing a topic and the rules of thesis writing; semester 4 — presenting
+  topics related to your master's thesis (in this specialisation in the format
+  set by the supervisor).
+
+
+  :::
+
+
+  ### Category T — group A
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Algebra 2 R** — Field extensions and the basics of Galois theory, finite
+  fields and modules, i.e. linear algebra over rings. (Summer semester, every 2
+  years.)
+
+  - **Functional analysis 2** — Operator theory on Banach and Hilbert spaces —
+  the spectrum, self-adjoint, positive and compact operators, convergence of
+  operators. (Summer semester, every year.)
+
+  - **Descriptive set theory** — Definable sets in Polish spaces — Borel,
+  analytic and co-analytic sets — the Suslin scheme, separation and selection
+  theorems. (Summer semester, every 2 years.)
+
+  - **Logic R** — The logical foundations of mathematics — classical logic and
+  Gödel's model existence theorem, elements of model theory, decidability and
+  undecidability of theories. (Winter semester, every 2 years.)
+
+  - **Probability 2 R** — Conditional expectation, martingales and stopping
+  times — the foundations of stochastic analysis and the theory of Lévy
+  processes, among others. (Winter semester, every year.)
+
+  - **Differential equations 2 R** — Modern methods for ordinary and partial
+  differential equations — qualitative properties of solutions, the phase flow
+  and the Poincaré–Bendixson theorem, calculus of variations. (Winter semester,
+  every year.)
+
+  - **Algebraic topology 1** — The fundamental group and homology groups of
+  topological spaces — how to compute them and use them in other areas of
+  mathematics. (Every 2 years.)
+
+
+  :::
+
+
+  ### Category T — group B (other regularly offered courses)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Stochastic analysis** — Brownian motion, Gaussian and Lévy processes, and
+  the basic methods and theorems of stochastic analysis. (Winter semester, every
+  year.)
+
+  - **Formal languages and computational complexity** — Formal language theory,
+  decidability and undecidability, and computational complexity; taught by the
+  Institute of Computer Science. (Summer semester, every year.)
+
+  - **Combinatorial group theory** — Free groups and free products, group
+  presentations, group actions on trees and Bass–Serre theory. (Every 2 years.)
+
+  - **Nonlinear functional analysis** — Fixed-point theorems (Brouwer, Schauder,
+  Leray–Schauder), Sobolev spaces and their applications to partial differential
+  equations. (Summer semester, every 2 years.)
+
+  - **Model theory** — Types, stability theory and Morley's categoricity
+  theorem, and applications of model theory in algebra. (Summer semester, every
+  2 years.)
+
+  - **Statistics** — Classical and modern mathematical statistics — point and
+  interval estimation, hypothesis testing, asymptotic properties. (Winter
+  semester, every year.)
+
+  - **Fourier series and the Fourier transform** — Trigonometric series and the
+  Fourier transform, and their applications in approximation theory and in
+  solving differential equations. (Summer semester, every year.)
+
+
+  :::
+
+
+  ### Category T — group C (courses offered irregularly)
+
+
+  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub
+  sam link jako przycisk. -->
+
+
+  :::kafelki
+
+
+  - **Axiomatic set theory** — Methods of building models of set theory, above
+  all the method of forcing.
+
+  - **Commutative algebra** — Rings, ideals and modules, Noetherian rings,
+  dimension and Gröbner bases.
+
+  - **Banach algebras and spectral theory** — Spectral analysis of normal
+  operators, the basics of Banach algebras and unbounded self-adjoint operators.
+
+  - **Algebraic number theory** — Finite extensions of the field of rational
+  numbers and their arithmetic.
+
+  - **Analytic number theory** — Number theory using analytic methods —
+  estimates, series, integrals and analytic functions.
+
+  - **Algebraic geometry** — The basic notions of algebraic geometry — an
+  algebraic view of geometric objects and its applications in other areas of
+  mathematics.
+
+  - **Differential geometry** — Curves and surfaces, differential forms and the
+  Stokes theorem, connections, Riemannian manifolds and the Gauss–Bonnet
+  theorem.
+
+  - **Lie groups and Lie algebras** — An introduction to Lie groups and Lie
+  algebras and the classical structure theorems.
+
+  - **Topological groups** — Metrisability of topological groups, subgroups and
+  quotients, Haar measure on locally compact groups, Polish groups.
+
+  - **Mathematical foundations of quantum mechanics** — The mathematical
+  formalism of quantum mechanics based on Hilbert spaces and the probabilistic
+  interpretation of the wave function.
+
+  - **Measures on topological spaces** — Geometric and topological properties of
+  measures, weak convergence of probability measures, non-measurable sets and
+  measures on topological groups.
+
+  - **Operator semigroups and evolution equations** — The theory of linear
+  operator semigroups applied to models of evolution phenomena in physics and
+  biology, with generalisations to nonlinear problems.
+
+  - **Graph theory** — The structure of graphs, matchings, cycles and paths,
+  Ramsey theory, planar graphs, and probabilistic and algebraic methods.
+
+  - **Group representation theory** — Representations and characters of groups,
+  Schur's lemma, induced representations and applications in quantum mechanics,
+  among others. Formerly Introduction to group representation theory.
+
+  - **Dynamical systems** — The key notions of dynamical systems and the methods
+  of ergodic theory — from classical mechanics to chaotic systems.
+
+
+  :::
+
+
+  ## Skills {#umiejetnosci}
+
+
+  <!-- KRESKI: Zwykła lista; jeden punkt na pozycję. -->
+
+
+  :::kreski
+
+
+  - You will have organised, in-depth knowledge of key mathematical theories and
+  understand how they are built.
+
+  - You will carry out rigorous proofs with confidence and judge which
+  assumptions of a theorem are essential.
+
+  - You will find an example that illustrates a notion, or a counterexample that
+  refutes a false conjecture or an unjustified argument.
+
+  - You will get to know many areas of mathematics — from algebra and analysis,
+  through logic, set theory and topology, to probability and differential
+  equations.
+
+  - You will be familiar with recent achievements and key directions of
+  development in selected areas of mathematics.
+
+  - You will formulate and test simple research hypotheses, using or adapting
+  the methods you have learnt.
+
+  - Under a supervisor's guidance you will work out a mathematical topic on your
+  own — in the individual project and later in your master's thesis.
+
+  - You will prepare a talk on an advanced topic, including for listeners from
+  outside the field, and lead a discussion about it.
+
+  - You will use mathematical literature in English with ease (at level B2+ at
+  master's level).
+
+  - You will be prepared to take up research work, including at a doctoral
+  school.
+
+
+  :::
+
+
+  ## Careers {#po-studiach}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  Theoretical mathematics is above all a path for future researchers. The
+  curriculum (UWr Senate resolution no. 48/2026) describes it as follows:
+
+
+  - **after the bachelor's degree** you are prepared to start advanced master's
+  studies and, in the longer term, to take up research; the specialisation lets
+  you develop analytical and research skills early on and prepares you for
+  further development within academia;
+
+  - **after the master's degree** you have in-depth knowledge of how
+  mathematical theories are built and of the latest research trends, and you are
+  prepared to take up research — including the challenges of a doctoral school.
+
+
+  The specialisation prepares people for research and teaching at universities.
+  Its graduates form the talent pool that keeps up the standard of higher
+  education and the development of science.
+
+
+  The natural next step is the [Doctoral School](/studia/szkola-doktorska).
+  Among the Institute's research projects there are also projects in theoretical
+  mathematics led by people holding a master's degree, e.g. “Boundaries of Helly
+  groups” and “Free and iterative operators on fields” (see
+  [Grants](/nauka/granty)).
+
+
+  ## Sample thesis topics {#tematy}
+
+
+  <!-- TEMATY: Jeden temat na punkt. Opis po separatorze — jest przygaszony. -->
+
+
+  :::tematy
+
+
+  - Ważone L2-kohomologie dwuwymiarowych grup Coxetera — master’s thesis;
+  supervisor: Jan Dymara; list of proposed topics, 2024
+
+  - Przestrzenie Banacha typu Schreiera — master’s thesis; supervisor: Piotr
+  Borodulin-Nadzieja; list of proposed topics, 2024
+
+  - Grupy autohomeomorfizmów przestrzeni metrycznych — master’s thesis;
+  supervisor: Piotr Borodulin-Nadzieja; list of proposed topics, 2024
+
+  - Modelowe stowarzyszenia — master’s thesis; supervisor: Piotr Kowalski; list
+  of proposed topics, 2024
+
+  - Algebry Boole'a z miarą — master’s thesis; supervisor: Grzegorz Plebanek;
+  list of proposed topics, 2024
+
+  - Twierdzenie Carlesona o interpolacji — master’s thesis; supervisor: Ryszard
+  Szwarc; list of proposed topics, 2024
+
+  - Grupy dyfeomorfizmów — master’s thesis; supervisor: Michał Marcinkowski;
+  list of proposed topics, 2024
+
+  - Zjawisko koncentracji miary — master’s thesis; supervisor: Błażej Wróbel;
+  list of proposed topics, 2024
+
+  - Teoria Galois — bachelor’s thesis; supervisor: Piotr Kowalski; list of
+  proposed topics, 2024
+
+  - Konsekwencje Hipotezy Continuum — bachelor’s thesis; supervisor: Jan
+  Kraszewski; list of proposed topics, 2024
+
+  - Ciała cyklotomiczne — bachelor’s thesis; supervisor: Tadeusz Pezda; list of
+  proposed topics, 2024
+
+  - Twierdzenie Brunna-Minkowskiego — bachelor’s thesis; supervisor: Błażej
+  Wróbel; list of proposed topics, 2024
+
+
+  :::
+
+
+  ## Seminars {#seminaria}
+
+
+  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest
+  miejsce ich wyświetlania. -->
+
+
+  ::seminaria
+
+
+  ## Documents {#dokumenty}
+
+
+  <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
+
+
+  :::pliki
+
+
+  - [Theoretical mathematics — core elective courses (category T)
+  (Polish)](/pliki/studia/spec-matematyka-teoretyczna.pdf) — Rules and the list
+  of category T courses divided into groups A, B and C.
+
+  - [Guide to the bachelor's curriculum (from 2026/27,
+  Polish)](/pliki/studia/przewodnik-mt-lic.pdf) — Semester plans, required
+  course versions, choosing the specialisation and electives.
+
+  - [Guide to the master's curriculum (from 2026/27,
+  Polish)](/pliki/studia/przewodnik-mt-mgr.pdf) — The specialisation's study
+  plan, prerequisites, thesis and diploma exam.
+
+  - [Bachelor's and master's curriculum — UWr Senate resolution no. 48/2026
+  (Polish)](https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf)
+  — Graduate profile, learning outcomes and course content.
+
+  - [Changes in the course offer due to the new curriculum (2026,
+  Polish)](/pliki/studia/zmiany2026.pdf)
+
+  - [List of offered diploma thesis topics (2024,
+  Polish)](/pliki/studia/tem7.pdf) — Bachelor's and master's thesis topics
+  approved by the Diploma Theses Committee, listed by supervisor.
+
+  - [Master's exam syllabus — theoretical mathematics (for curricula from 2019
+  onwards, Polish)](/pliki/studia/mgr21-te-zakres.pdf) — Required notions and
+  sample problems.
+
+  - [Previous curriculum — UWr Senate resolution no. 40/2022
+  (Polish)](https://bip.uni.wroc.pl/download/attachment/33011/uchwala-nr-40_2022-senatu-uwr-z-dnia-2022-04-20-w-sprawie-programu-studiow-dla-kierunku-matematyka-i-i-ii-stopnia.pdf)
+
+
+  :::
+
+
+  ## FAQ {#pytania}
+
+
+  <!-- PYTANIA: Każdy nagłówek ### rozpoczyna pytanie, pod nim odpowiedź. -->
+
+
+  :::pytania
+
+
+  ### When and how do I declare this specialisation?
+
+
+  At bachelor's level you make the final choice at the end of semester 4 —
+  submit the declaration by 30 June using Form C2. In semesters 1–4 the plans of
+  data analysis, actuarial and financial mathematics, applied mathematics and
+  theoretical mathematics are similar enough that you can wait with the
+  decision, but it is worth preparing for it from semester 2 (especially when
+  choosing course versions). At master's level you submit the declaration at the
+  start of semester 1, by 15 October, using Form C3. Forms and dates: [Deadlines
+  and forms](/studia/matematyka#terminy).
+
+
+  ### Can I change my specialisation later or take two?
+
+
+  At bachelor's level you may change your declaration until the end of your
+  studies, although this may require making up differences in the programme. In
+  exceptional cases, with the Dean's consent, you can choose two
+  specialisations. At master's level, changing your declaration or taking two
+  specialisations requires the Dean's consent.
+
+
+  ### Do I have to choose the extended (R) versions, and do I take Introduction
+  to combinatorics?
+
+
+  In this specialisation the extended versions of Topology R, Measure and
+  integration R, Probability 1 R and Differential equations 1 R are compulsory.
+  The extended versions of Mathematical analysis I–III, Linear algebra 1R–2R,
+  Introduction to mathematics R and Algebra 1 R are strongly recommended —
+  completing the specialisation without them is difficult, though possible.
+
+
+  Introduction to combinatorics (semester 1) is not required in this
+  specialisation. Everyone is enrolled at first, but if you declare that you
+  plan theoretical mathematics, you may drop it. If you eventually choose
+  another specialisation, you can make it up in semester 3 or 5; if you pass it
+  and later choose theoretical mathematics, it counts towards the electives from
+  categories L, M or T.
+
+
+  ### Which courses should I plan ahead?
+
+
+  Category T courses have prerequisites, so take them into account when
+  planning. For example: Descriptive and Axiomatic set theory require
+  Introduction to set theory (available in semester 2 or 4 as a continuation of
+  Introduction to mathematics R); Stochastic analysis requires Probability 2 R;
+  Model theory requires Logic R and Algebra 1; Algebraic topology 1 requires
+  Algebra 1 and Topology R; Differential geometry requires Differentiable
+  manifolds; Functional analysis 2 requires Functional analysis 1 and Topology.
+  The full list of prerequisites is in the curriculum guides.
+
+
+  ### I have a bachelor's degree in another specialisation or from another
+  university. Can I choose this specialisation at master's level?
+
+
+  Yes, if you have the knowledge and skills from any 6 of these 8 bachelor's
+  courses in mathematics: Topology R, Differential equations 1 R, Algebra 1 R,
+  Differentiable manifolds, Probability 1 R, Measure and integration R, Analytic
+  functions R, Functional analysis 1. Gaps can be filled during your studies,
+  but ECTS credits for supplementary courses do not count towards the 120 ECTS
+  required for the degree.
+
+
+  ### Can a course outside the T list, or from another university, count as a
+  category T course?
+
+
+  The category T list is closed — requests (from students or lecturers) to add
+  new courses are not accepted. If you complete part of your studies at another
+  university, a course passed there may be recognised as equivalent to a course
+  on the T list after comparing the syllabuses. The Dean decides after
+  consulting the specialisation coordinator, so it is worth getting the
+  coordinator's preliminary approval before submitting a formal request.
+
+
+  ### How can I propose that a group C course be run?
+
+
+  Group C courses are run irregularly — at the request of a lecturer or of
+  students, provided enough people sign up. Student requests for the next
+  academic year go to the specialisation coordinator by 31 May (teaching for the
+  whole following year is assigned in June).
+
+
+  ### What does the master's exam look like in this specialisation?
+
+
+  The exam has a written and an oral part. According to the specialisation
+  rules, the written part consists of 4 problems, 2 of which concern two group A
+  courses of your choice — so it is worth passing at least two group A courses
+  during your studies. You choose the problem areas when registering for the
+  exam. The oral part concerns the topic of your master's thesis. Details:
+  [Exams and diploma](/studia/egzaminy-i-dyplom#egzamin-magisterski).
+
+
+  :::
+
+
+  ## Coordinator {#opiekun}
+
+
+  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest
+  miejsce ich wyświetlania. -->
+
+
+  ::opiekun
+format_tresci: jawne
 kierunek: src/content/kierunki/matematyka.md
 opiekunowie:
   - osoba: _cms/pracownicy/jan-dymara.yml
+    pozycja: false
 seminaria:
   - analiza-harmoniczna
   - dyskretna-analiza-harmoniczna
   - rownania-rozniczkowe
   - prawdopodobienstwo
 wygaszana: false
+bez_podstrony: false
 zrodla:
   - https://www.math.uni.wroc.pl/matematyka
   - /pliki/studia/spec-matematyka-teoretyczna.pdf
@@ -18,328 +801,59 @@ zrodla:
   - /pliki/studia/mgr21-te-zakres.pdf
   - /pliki/studia/tem7.pdf (lista oferowanych tematów prac dyplomowych, 2024)
   - Strona „Egzamin magisterski” (stara strona IM, kopia w strony.json)
-  - Strona „Sprawy studenckie” (stara strona IM) — koła naukowe; aktualność „Szkoła dla studentów Baby Steps Beyond the Horizon” (2026)
-  - "Uchwała Senatu UWr nr 48/2026 (pełny tekst, plik ze starej strony: uchwala_nr_48_2026_senatu_uwr_z_2026-05-27_w_sprawie_programu_studiow_dla_kierunku_matematyka_stacjonarne_i_i_ii_stopnia.pdf) — sylwetka absolwenta I i II stopnia, potrzeby społeczno-gospodarcze, efekty uczenia się, treści programowe"
-  - Katalog przedmiotów USOSweb (kody 28-MT-…) — opisy przedmiotów (stan z 24.10.2026)
-  - Nowa strona — zakłady (src/content/zaklady), granty (src/content/granty), seminaria (src/content/seminaria)
+  - >-
+    Strona „Sprawy studenckie” (stara strona IM) — koła naukowe; aktualność
+    „Szkoła dla studentów Baby Steps Beyond the Horizon” (2026)
+  - >-
+    Uchwała Senatu UWr nr 48/2026 (pełny tekst, plik ze starej strony:
+    uchwala_nr_48_2026_senatu_uwr_z_2026-05-27_w_sprawie_programu_studiow_dla_kierunku_matematyka_stacjonarne_i_i_ii_stopnia.pdf)
+    — sylwetka absolwenta I i II stopnia, potrzeby społeczno-gospodarcze, efekty
+    uczenia się, treści programowe
+  - >-
+    Katalog przedmiotów USOSweb (kody 28-MT-…) — opisy przedmiotów (stan z
+    24.10.2026)
+  - >-
+    Nowa strona — zakłady (src/content/zaklady), granty (src/content/granty),
+    seminaria (src/content/seminaria)
 do_uzupelnienia:
-  - Zasady części pisemnej egzaminu magisterskiego w nowym programie — potwierdzić, czy nadal 2 zadania z wybranych przedmiotów grupy A (zasada pochodzi z dokumentu dołączonego do starego programu; przewodnik II stopnia mówi tylko, że część pisemna obejmuje obowiązkowe przedmioty specjalności)
-  - Liczba zakresów do wyboru na egzaminie magisterskim — strona egzaminu podaje „2 z 6”, a zakres z 2021 r. i grupa A obejmują 7 pozycji
-  - Seminaria przeglądowe (II stopień) — lista seminariów oferowanych w danym roku
-  - Przykładowe tematy prac wybrano według dziedzin kategorii T z ogólnej listy tematów (tem7.pdf, 2024), która nie przypisuje tematów do specjalności — potwierdzić aktualność i ewentualnie dodać tematy projektów indywidualnych i obronionych prac magisterskich tej specjalności
-  - Lista seminariów na stronie (analiza harmoniczna, dyskretna analiza harmoniczna, równania różniczkowe, prawdopodobieństwo) dobrana według dziedzin kategorii T — potwierdzić, czy specjalność chce wskazywać inne seminaria (np. z algebry, logiki, topologii i geometrii, których nie ma jeszcze w spisie seminariów)
-  - Ścieżki zawodowe poza karierą akademicką, liczba studentów i wielkość grup — źródła ich nie podają
-  - Opisy przedmiotów Teoria grafów i Języki formalne i złożoność obliczeniowa pochodzą z treści programowych uchwały 48/2026 (brak stron tych przedmiotów w katalogu USOS z kodem 28-MT)
-nazwa: Matematyka teoretyczna
-nazwa_en: Theoretical mathematics
-opublikowany: true
-tresc_en: |
-  <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
-
-  ## About {#o-specjalnosci}
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-  Theoretical mathematics is a specialisation offered at both bachelor's and master's level for those who want to get to know mathematics from the inside — to understand how its key theories are built and why its theorems are true. Its graduates have organised, in-depth knowledge of key mathematical theories and are fluent in carrying out rigorous proofs. The core of the specialisation is category T — a closed list of core elective courses designed to give you broad knowledge of many different areas of mathematics. That is why a high level of difficulty is not the main criterion for including a course on the list, and the number of courses from each area is deliberately limited.
-
-  Most courses consist of a lecture with exercise classes and end with an exam. Key courses are taken in their extended (R) versions, which present complete theory with full proofs of most results and spend more time on harder problems. Alongside lectures you learn to work on your own: in Proseminar 1 you prepare talks on advanced topics, in the Individual project you write a paper similar to a diploma thesis, and at master's level you take part in survey seminars on recent achievements and key directions of development in mathematics and in the master's seminar.
-
-  Category T covers the areas in which the Institute's departments do research: [Algebra and Model Theory](/instytut/zaklady/algebra-i-teoria-modeli), [Geometry](/instytut/zaklady/geometria), [Set Theory and Topology](/instytut/zaklady/teoria-mnogosci-i-topologia), [Functional Analysis](/instytut/zaklady/analiza-funkcjonalna), [Mathematical Analysis](/instytut/zaklady/analiza-matematyczna), [Differential Equations](/instytut/zaklady/rownania-rozniczkowe) and [Probability Theory](/instytut/zaklady/teoria-prawdopodobienstwa). The Institute's research projects come from these fields — for example “Arithmetic and geometry of fields with operators”, “Geometry and topology of Artin groups”, “Analytic P-ideals, Banach spaces and measure algebras” and “Continuous and discrete perspectives in harmonic analysis” (see [Grants](/nauka/granty)). The Institute's research seminars are open to everyone interested, and thesis topics offered by staff (examples below) concern these areas.
-
-  Unlike data analysis, actuarial and financial mathematics and applied mathematics, your plan has no courses such as Databases, Linear models or Deterministic modelling; instead it contains a closed list of theoretical courses, compulsory extended versions of key courses and your own written paper already at bachelor's level.
-
-  ### Bachelor's level
-
-  In semesters 1–4 the plan is close to those of the other specialisations, but some courses must be taken in their extended (R) versions: Topology R (semester 2), Measure and integration R (semester 3), and Probability 1 R and Differential equations 1 R (semester 4). In addition you take Proseminar 1 (semester 3) and Analytic functions R (semester 4). You do not have to take Introduction to combinatorics in semester 1. In semesters 5–6 you take Functional analysis 1, Differentiable manifolds and 4 courses from category T, and in the Individual project you prepare, under the guidance of an academic of your choice, a paper similar in character to a diploma thesis. The bachelor's degree ends with a written exam common to the whole programme (without a thesis).
-
-  ### Master's level
-
-  You declare the specialisation at the start of semester 1. The plan includes 6 courses from category T, two survey seminars, mathematics courses from categories M or T (at least 42 ECTS) and L, M or T (at least 8 ECTS), as well as courses common to the whole programme (including master's seminars and English). You complete your studies with a master's thesis and a diploma exam.
-
-  ### Category T
-
-  In USOSweb, category T is marked with the code T and is a subcategory of category M; in the Institute's timetable, T courses appear on one list together with the other M courses. Courses are divided into three groups: A and B are offered regularly, every year or every two years, while group C courses are run irregularly, at the request of lecturers or students. The schedule given in the course list reflects past practice and is not a commitment — the offer may change depending on student interest and the availability of lecturers.
-
-  ### Previous curriculum (students who started in 2022/23–2025/26)
-
-  If you started your studies between 2022/23 and 2025/26, the previous curriculum applies to you. The category T rules are the same: 4 courses at bachelor's level and 6 at master's level. Under the previous bachelor's curriculum, students of this specialisation take Measure and integration and Topology instead of Analysis and topology R, and the Team specialisation project in semester 5. From 2026/27 the old course Topology is offered as Topology R, and Measure and integration offered in 2026/27 corresponds to the new Measure and integration R.
-
-  <!-- RAMKA: Treść ramki; etykietę zmień w atrybucie tytul. -->
-
-  :::ramka{tytul="Who it is for"}
-
-  For those who want to understand how mathematical theories are built, enjoy getting to the heart of a proof, and are thinking about advanced master's studies and later research work — including at a university. The specialisation requires the extended (R) versions of several key courses, so be ready for a more demanding programme.
-
-  :::
-
-  ## Useful pages {#linki}
-
-  <!-- LINKI: Jeden link na punkt; po — można dopisać opis. -->
-
-  :::linki
-
-  - [Course catalogue in USOS](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT)
-  - [Institute departments](/instytut/struktura)
-  - [Seminars](/seminaria)
-  - [Theoretical Mathematicians' Student Club](https://www.facebook.com/knmtuwr)
-  - [Exams and diploma](/studia/egzaminy-i-dyplom)
-  - [Doctoral School](/studia/szkola-doktorska)
-
-  :::
-
-  ## Why choose it {#dlaczego}
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **A broad map of mathematics** — The core of the specialisation is category T — a closed list of courses in algebra, analysis, logic and set theory, topology, probability and differential equations. The number of courses from each area is deliberately limited so that your knowledge is genuinely broad.
-  - **Full proofs, harder problems** — You take key courses in their extended (R) versions — with complete theory including full proofs of most theorems and more time spent on harder problems.
-  - **Your own paper already at bachelor's level** — In the Individual project (semester 6) you prepare — under the guidance of an academic of your choice — a paper similar in character to a diploma thesis.
-  - **Close to current research** — At master's level, survey seminars introduce you to recent achievements and key directions of development in selected areas of mathematics, and you write your master's thesis under the supervision of staff from departments doing research in these fields.
-  - **A path to research** — Master's graduates have in-depth knowledge of how mathematical theories are built and of the latest research trends, and are prepared to take up research, including at a doctoral school.
-  - **Student club and schools** — The Students' Scientific Club of Theoretical Mathematicians at UWr is active and co-organises, among other things, the student school “Baby Steps Beyond the Horizon” in Będlewo.
-
-  :::
-
-  ## How the specialisation works {#przebieg}
-
-  <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte 3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
-
-  :::etapy
-
-  1. **Semester 1: Starting on the common plan** — Everyone takes the same courses. If you already declare that you plan theoretical mathematics, you may drop Introduction to combinatorics. The extended versions of Mathematical analysis, Linear algebra and Introduction to mathematics are strongly recommended.
-  2. **Semesters 2–4: Extended versions and first talks** — Topology R (semester 2), Measure and integration R and Proseminar 1 (semester 3), and in semester 4 Probability 1 R, Differential equations 1 R and Analytic functions R.
-  3. **End of semester 4: Declaring the specialisation** — You declare your specialisation by 30 June using Form C2.
-  4. **Semesters 5–6: Specialisation courses** — Functional analysis 1, Differentiable manifolds, 4 courses from category T, the Team project (semester 5) and the Individual project (semester 6).
-  5. **After semester 6: Bachelor's exam** — A written diploma exam common to the programme (5 ECTS) covering Mathematical analysis 1–3, Linear algebra 1–2, Algebra 1, Differential equations 1 and Probability 1. You do not write a diploma thesis.
-  6. **Master's — semester 1: Declaration at master's level** — You declare the specialisation by 15 October using Form C3. You need background from 6 of 8 bachelor's courses (see the list in the FAQ below).
-  7. **Master's — semesters 1–4: Category T courses and seminars** — 6 category T courses, two survey seminars, courses from categories M or T (at least 42 ECTS) and L, M or T (at least 8 ECTS), and in semester 2 Master's seminar 1, which helps you choose your thesis topic.
-  8. **Master's — semesters 3–4: Master's thesis and exam** — You register your supervisor and thesis topic at the start of semester 3 using Form E. You work on the thesis for two semesters and finish with the diploma exam (written and oral part). The thesis is worth 12 ECTS and the exam 4 ECTS.
-
-  :::
-
-  <!-- WYBOR: Automatyczna ramka z linkiem do terminów kierunku. -->
-
-  ::wybor
-
-  ## What you will learn {#przedmioty}
-
-  ### Specialisation courses — bachelor's (curriculum from 2026/27)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Topology R** — Semester 2. Topology of metric spaces and general topology: completeness, compactness, the Baire theorem, different kinds of convergence of sequences of functions — a preparation for functional analysis and probability theory, among others.
-  - **Measure and integration R** — Semester 3. Constructing measures (including Lebesgue measure), measurable functions, the integral and limit theorems, product measures and the Fubini theorem.
-  - **Proseminar 1** — Semester 3. You learn to explore and analyse advanced mathematical topics on your own and present them in talks.
-  - **Probability 1 R and Differential equations 1 R** — Semester 4 — courses common to the programme; in this specialisation the extended version is compulsory. Sums of independent random variables, the law of large numbers and the central limit theorem; ordinary differential equations and elements of partial differential equations.
-  - **Analytic functions R** — Semester 4. Functions of a complex variable: the complex derivative, the Cauchy theorem and integral formula, Taylor and Laurent series, singular points and evaluating integrals.
-  - **Functional analysis 1** — Semester 5. An introduction to Banach and Hilbert spaces — from the Hahn–Banach theorem to bounded linear operators.
-  - **Differentiable manifolds** — Semester 6. Smooth manifolds, the tangent bundle, vector fields and their flows — the language needed in differential geometry and topology, Lie group theory and dynamical systems, among others.
-  - **Individual project** — Semester 6. Under the guidance of an academic of your choice you prepare a paper similar to a diploma thesis, learning how to write mathematical papers and the basics of research work.
-  - **4 core elective courses from category T** — According to the plan, 2 in each of semesters 5 and 6 (see the list below).
-  - **Mathematics electives from categories L, M or T** — At least 6 ECTS.
-
-  :::
-
-  ### Specialisation courses — master's (curriculum from 2026/27)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **6 core elective courses from category T** — 36 ECTS (see the list below).
-  - **Survey seminars (2 courses)** — Recent achievements and key directions of development in selected areas of mathematics, and the art of oral presentation; 60 hours in total, 4 ECTS.
-  - **Mathematics courses from categories M or T** — At least 42 ECTS.
-  - **Mathematics courses from categories L, M or T** — At least 8 ECTS.
-  - **Master's seminar 1 and 2** — Semester 2 — the mathematician's toolkit, choosing a topic and the rules of thesis writing; semester 4 — presenting topics related to your master's thesis (in this specialisation in the format set by the supervisor).
-
-  :::
-
-  ### Category T — group A
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Algebra 2 R** — Field extensions and the basics of Galois theory, finite fields and modules, i.e. linear algebra over rings. (Summer semester, every 2 years.)
-  - **Functional analysis 2** — Operator theory on Banach and Hilbert spaces — the spectrum, self-adjoint, positive and compact operators, convergence of operators. (Summer semester, every year.)
-  - **Descriptive set theory** — Definable sets in Polish spaces — Borel, analytic and co-analytic sets — the Suslin scheme, separation and selection theorems. (Summer semester, every 2 years.)
-  - **Logic R** — The logical foundations of mathematics — classical logic and Gödel's model existence theorem, elements of model theory, decidability and undecidability of theories. (Winter semester, every 2 years.)
-  - **Probability 2 R** — Conditional expectation, martingales and stopping times — the foundations of stochastic analysis and the theory of Lévy processes, among others. (Winter semester, every year.)
-  - **Differential equations 2 R** — Modern methods for ordinary and partial differential equations — qualitative properties of solutions, the phase flow and the Poincaré–Bendixson theorem, calculus of variations. (Winter semester, every year.)
-  - **Algebraic topology 1** — The fundamental group and homology groups of topological spaces — how to compute them and use them in other areas of mathematics. (Every 2 years.)
-
-  :::
-
-  ### Category T — group B (other regularly offered courses)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Stochastic analysis** — Brownian motion, Gaussian and Lévy processes, and the basic methods and theorems of stochastic analysis. (Winter semester, every year.)
-  - **Formal languages and computational complexity** — Formal language theory, decidability and undecidability, and computational complexity; taught by the Institute of Computer Science. (Summer semester, every year.)
-  - **Combinatorial group theory** — Free groups and free products, group presentations, group actions on trees and Bass–Serre theory. (Every 2 years.)
-  - **Nonlinear functional analysis** — Fixed-point theorems (Brouwer, Schauder, Leray–Schauder), Sobolev spaces and their applications to partial differential equations. (Summer semester, every 2 years.)
-  - **Model theory** — Types, stability theory and Morley's categoricity theorem, and applications of model theory in algebra. (Summer semester, every 2 years.)
-  - **Statistics** — Classical and modern mathematical statistics — point and interval estimation, hypothesis testing, asymptotic properties. (Winter semester, every year.)
-  - **Fourier series and the Fourier transform** — Trigonometric series and the Fourier transform, and their applications in approximation theory and in solving differential equations. (Summer semester, every year.)
-
-  :::
-
-  ### Category T — group C (courses offered irregularly)
-
-  <!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-  :::kafelki
-
-  - **Axiomatic set theory** — Methods of building models of set theory, above all the method of forcing.
-  - **Commutative algebra** — Rings, ideals and modules, Noetherian rings, dimension and Gröbner bases.
-  - **Banach algebras and spectral theory** — Spectral analysis of normal operators, the basics of Banach algebras and unbounded self-adjoint operators.
-  - **Algebraic number theory** — Finite extensions of the field of rational numbers and their arithmetic.
-  - **Analytic number theory** — Number theory using analytic methods — estimates, series, integrals and analytic functions.
-  - **Algebraic geometry** — The basic notions of algebraic geometry — an algebraic view of geometric objects and its applications in other areas of mathematics.
-  - **Differential geometry** — Curves and surfaces, differential forms and the Stokes theorem, connections, Riemannian manifolds and the Gauss–Bonnet theorem.
-  - **Lie groups and Lie algebras** — An introduction to Lie groups and Lie algebras and the classical structure theorems.
-  - **Topological groups** — Metrisability of topological groups, subgroups and quotients, Haar measure on locally compact groups, Polish groups.
-  - **Mathematical foundations of quantum mechanics** — The mathematical formalism of quantum mechanics based on Hilbert spaces and the probabilistic interpretation of the wave function.
-  - **Measures on topological spaces** — Geometric and topological properties of measures, weak convergence of probability measures, non-measurable sets and measures on topological groups.
-  - **Operator semigroups and evolution equations** — The theory of linear operator semigroups applied to models of evolution phenomena in physics and biology, with generalisations to nonlinear problems.
-  - **Graph theory** — The structure of graphs, matchings, cycles and paths, Ramsey theory, planar graphs, and probabilistic and algebraic methods.
-  - **Group representation theory** — Representations and characters of groups, Schur's lemma, induced representations and applications in quantum mechanics, among others. Formerly Introduction to group representation theory.
-  - **Dynamical systems** — The key notions of dynamical systems and the methods of ergodic theory — from classical mechanics to chaotic systems.
-
-  :::
-
-  ## Skills {#umiejetnosci}
-
-  <!-- KRESKI: Zwykła lista; jeden punkt na pozycję. -->
-
-  :::kreski
-
-  - You will have organised, in-depth knowledge of key mathematical theories and understand how they are built.
-  - You will carry out rigorous proofs with confidence and judge which assumptions of a theorem are essential.
-  - You will find an example that illustrates a notion, or a counterexample that refutes a false conjecture or an unjustified argument.
-  - You will get to know many areas of mathematics — from algebra and analysis, through logic, set theory and topology, to probability and differential equations.
-  - You will be familiar with recent achievements and key directions of development in selected areas of mathematics.
-  - You will formulate and test simple research hypotheses, using or adapting the methods you have learnt.
-  - Under a supervisor's guidance you will work out a mathematical topic on your own — in the individual project and later in your master's thesis.
-  - You will prepare a talk on an advanced topic, including for listeners from outside the field, and lead a discussion about it.
-  - You will use mathematical literature in English with ease (at level B2+ at master's level).
-  - You will be prepared to take up research work, including at a doctoral school.
-
-  :::
-
-  ## Careers {#po-studiach}
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-  Theoretical mathematics is above all a path for future researchers. The curriculum (UWr Senate resolution no. 48/2026) describes it as follows:
-
-  - **after the bachelor's degree** you are prepared to start advanced master's studies and, in the longer term, to take up research; the specialisation lets you develop analytical and research skills early on and prepares you for further development within academia;
-  - **after the master's degree** you have in-depth knowledge of how mathematical theories are built and of the latest research trends, and you are prepared to take up research — including the challenges of a doctoral school.
-
-  The specialisation prepares people for research and teaching at universities. Its graduates form the talent pool that keeps up the standard of higher education and the development of science.
-
-  The natural next step is the [Doctoral School](/studia/szkola-doktorska). Among the Institute's research projects there are also projects in theoretical mathematics led by people holding a master's degree, e.g. “Boundaries of Helly groups” and “Free and iterative operators on fields” (see [Grants](/nauka/granty)).
-
-  ## Sample thesis topics {#tematy}
-
-  <!-- TEMATY: Jeden temat na punkt. Opis po separatorze — jest przygaszony. -->
-
-  :::tematy
-
-  - Ważone L2-kohomologie dwuwymiarowych grup Coxetera — master’s thesis; supervisor: Jan Dymara; list of proposed topics, 2024
-  - Przestrzenie Banacha typu Schreiera — master’s thesis; supervisor: Piotr Borodulin-Nadzieja; list of proposed topics, 2024
-  - Grupy autohomeomorfizmów przestrzeni metrycznych — master’s thesis; supervisor: Piotr Borodulin-Nadzieja; list of proposed topics, 2024
-  - Modelowe stowarzyszenia — master’s thesis; supervisor: Piotr Kowalski; list of proposed topics, 2024
-  - Algebry Boole'a z miarą — master’s thesis; supervisor: Grzegorz Plebanek; list of proposed topics, 2024
-  - Twierdzenie Carlesona o interpolacji — master’s thesis; supervisor: Ryszard Szwarc; list of proposed topics, 2024
-  - Grupy dyfeomorfizmów — master’s thesis; supervisor: Michał Marcinkowski; list of proposed topics, 2024
-  - Zjawisko koncentracji miary — master’s thesis; supervisor: Błażej Wróbel; list of proposed topics, 2024
-  - Teoria Galois — bachelor’s thesis; supervisor: Piotr Kowalski; list of proposed topics, 2024
-  - Konsekwencje Hipotezy Continuum — bachelor’s thesis; supervisor: Jan Kraszewski; list of proposed topics, 2024
-  - Ciała cyklotomiczne — bachelor’s thesis; supervisor: Tadeusz Pezda; list of proposed topics, 2024
-  - Twierdzenie Brunna-Minkowskiego — bachelor’s thesis; supervisor: Błażej Wróbel; list of proposed topics, 2024
-
-  :::
-
-  ## Seminars {#seminaria}
-
-  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest miejsce ich wyświetlania. -->
-
-  ::seminaria
-
-  ## Documents {#dokumenty}
-
-  <!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
-
-  :::pliki
-
-  - [Theoretical mathematics — core elective courses (category T) (Polish)](/pliki/studia/spec-matematyka-teoretyczna.pdf) — Rules and the list of category T courses divided into groups A, B and C.
-  - [Guide to the bachelor's curriculum (from 2026/27, Polish)](/pliki/studia/przewodnik-mt-lic.pdf) — Semester plans, required course versions, choosing the specialisation and electives.
-  - [Guide to the master's curriculum (from 2026/27, Polish)](/pliki/studia/przewodnik-mt-mgr.pdf) — The specialisation's study plan, prerequisites, thesis and diploma exam.
-  - [Bachelor's and master's curriculum — UWr Senate resolution no. 48/2026 (Polish)](https://bip.uni.wroc.pl/download/attachment/52226/uchwala-nr-48_2026-senatu-uwr-z-2026-05-27-w-sprawie-programu-studiow-dla-kierunku-matematyka-stacjonarne-i-i-ii-stopnia.pdf) — Graduate profile, learning outcomes and course content.
-  - [Changes in the course offer due to the new curriculum (2026, Polish)](/pliki/studia/zmiany2026.pdf)
-  - [List of offered diploma thesis topics (2024, Polish)](/pliki/studia/tem7.pdf) — Bachelor's and master's thesis topics approved by the Diploma Theses Committee, listed by supervisor.
-  - [Master's exam syllabus — theoretical mathematics (for curricula from 2019 onwards, Polish)](/pliki/studia/mgr21-te-zakres.pdf) — Required notions and sample problems.
-  - [Previous curriculum — UWr Senate resolution no. 40/2022 (Polish)](https://bip.uni.wroc.pl/download/attachment/33011/uchwala-nr-40_2022-senatu-uwr-z-dnia-2022-04-20-w-sprawie-programu-studiow-dla-kierunku-matematyka-i-i-ii-stopnia.pdf)
-
-  :::
-
-  ## FAQ {#pytania}
-
-  <!-- PYTANIA: Każdy nagłówek ### rozpoczyna pytanie, pod nim odpowiedź. -->
-
-  :::pytania
-
-  ### When and how do I declare this specialisation?
-
-  At bachelor's level you make the final choice at the end of semester 4 — submit the declaration by 30 June using Form C2. In semesters 1–4 the plans of data analysis, actuarial and financial mathematics, applied mathematics and theoretical mathematics are similar enough that you can wait with the decision, but it is worth preparing for it from semester 2 (especially when choosing course versions). At master's level you submit the declaration at the start of semester 1, by 15 October, using Form C3. Forms and dates: [Deadlines and forms](/studia/matematyka#terminy).
-
-  ### Can I change my specialisation later or take two?
-
-  At bachelor's level you may change your declaration until the end of your studies, although this may require making up differences in the programme. In exceptional cases, with the Dean's consent, you can choose two specialisations. At master's level, changing your declaration or taking two specialisations requires the Dean's consent.
-
-  ### Do I have to choose the extended (R) versions, and do I take Introduction to combinatorics?
-
-  In this specialisation the extended versions of Topology R, Measure and integration R, Probability 1 R and Differential equations 1 R are compulsory. The extended versions of Mathematical analysis I–III, Linear algebra 1R–2R, Introduction to mathematics R and Algebra 1 R are strongly recommended — completing the specialisation without them is difficult, though possible.
-
-  Introduction to combinatorics (semester 1) is not required in this specialisation. Everyone is enrolled at first, but if you declare that you plan theoretical mathematics, you may drop it. If you eventually choose another specialisation, you can make it up in semester 3 or 5; if you pass it and later choose theoretical mathematics, it counts towards the electives from categories L, M or T.
-
-  ### Which courses should I plan ahead?
-
-  Category T courses have prerequisites, so take them into account when planning. For example: Descriptive and Axiomatic set theory require Introduction to set theory (available in semester 2 or 4 as a continuation of Introduction to mathematics R); Stochastic analysis requires Probability 2 R; Model theory requires Logic R and Algebra 1; Algebraic topology 1 requires Algebra 1 and Topology R; Differential geometry requires Differentiable manifolds; Functional analysis 2 requires Functional analysis 1 and Topology. The full list of prerequisites is in the curriculum guides.
-
-  ### I have a bachelor's degree in another specialisation or from another university. Can I choose this specialisation at master's level?
-
-  Yes, if you have the knowledge and skills from any 6 of these 8 bachelor's courses in mathematics: Topology R, Differential equations 1 R, Algebra 1 R, Differentiable manifolds, Probability 1 R, Measure and integration R, Analytic functions R, Functional analysis 1. Gaps can be filled during your studies, but ECTS credits for supplementary courses do not count towards the 120 ECTS required for the degree.
-
-  ### Can a course outside the T list, or from another university, count as a category T course?
-
-  The category T list is closed — requests (from students or lecturers) to add new courses are not accepted. If you complete part of your studies at another university, a course passed there may be recognised as equivalent to a course on the T list after comparing the syllabuses. The Dean decides after consulting the specialisation coordinator, so it is worth getting the coordinator's preliminary approval before submitting a formal request.
-
-  ### How can I propose that a group C course be run?
-
-  Group C courses are run irregularly — at the request of a lecturer or of students, provided enough people sign up. Student requests for the next academic year go to the specialisation coordinator by 31 May (teaching for the whole following year is assigned in June).
-
-  ### What does the master's exam look like in this specialisation?
-
-  The exam has a written and an oral part. According to the specialisation rules, the written part consists of 4 problems, 2 of which concern two group A courses of your choice — so it is worth passing at least two group A courses during your studies. You choose the problem areas when registering for the exam. The oral part concerns the topic of your master's thesis. Details: [Exams and diploma](/studia/egzaminy-i-dyplom#egzamin-magisterski).
-
-  :::
-
-  ## Coordinator {#opiekun}
-
-  <!-- WSTAWKA: Dane wybierasz w polach formularza pod Markdownem. To jest miejsce ich wyświetlania. -->
-
-  ::opiekun
+  - >-
+    Zasady części pisemnej egzaminu magisterskiego w nowym programie —
+    potwierdzić, czy nadal 2 zadania z wybranych przedmiotów grupy A (zasada
+    pochodzi z dokumentu dołączonego do starego programu; przewodnik II stopnia
+    mówi tylko, że część pisemna obejmuje obowiązkowe przedmioty specjalności)
+  - >-
+    Liczba zakresów do wyboru na egzaminie magisterskim — strona egzaminu podaje
+    „2 z 6”, a zakres z 2021 r. i grupa A obejmują 7 pozycji
+  - >-
+    Seminaria przeglądowe (II stopień) — lista seminariów oferowanych w danym
+    roku
+  - >-
+    Przykładowe tematy prac wybrano według dziedzin kategorii T z ogólnej listy
+    tematów (tem7.pdf, 2024), która nie przypisuje tematów do specjalności —
+    potwierdzić aktualność i ewentualnie dodać tematy projektów indywidualnych i
+    obronionych prac magisterskich tej specjalności
+  - >-
+    Lista seminariów na stronie (analiza harmoniczna, dyskretna analiza
+    harmoniczna, równania różniczkowe, prawdopodobieństwo) dobrana według
+    dziedzin kategorii T — potwierdzić, czy specjalność chce wskazywać inne
+    seminaria (np. z algebry, logiki, topologii i geometrii, których nie ma
+    jeszcze w spisie seminariów)
+  - >-
+    Ścieżki zawodowe poza karierą akademicką, liczba studentów i wielkość grup —
+    źródła ich nie podają
+  - >-
+    Opisy przedmiotów Teoria grafów i Języki formalne i złożoność obliczeniowa
+    pochodzą z treści programowych uchwały 48/2026 (brak stron tych przedmiotów
+    w katalogu USOS z kodem 28-MT)
 baner:
-  opis: Uporządkowana i pogłębiona wiedza z kluczowych teorii matematycznych — od algebry i analizy, przez topologię i logikę, po rachunek prawdopodobieństwa — oraz biegłość w rygorystycznym dowodzeniu twierdzeń.
-  opis_en: Organised, in-depth knowledge of key mathematical theories — from algebra and analysis, through topology and logic, to probability — and fluency in rigorous proofs.
+  opis: >-
+    Uporządkowana i pogłębiona wiedza z kluczowych teorii matematycznych — od
+    algebry i analizy, przez topologię i logikę, po rachunek prawdopodobieństwa
+    — oraz biegłość w rygorystycznym dowodzeniu twierdzeń.
+  opis_en: >-
+    Organised, in-depth knowledge of key mathematical theories — from algebra
+    and analysis, through topology and logic, to probability — and fluency in
+    rigorous proofs.
   haslo: Matematyka od strony dowodu
   haslo_en: Mathematics through proof
   skrot: TEOR
@@ -350,14 +864,16 @@ baner:
       n_en: I and II
       etykieta: stopień studiów
       etykieta_en: study cycles
+      pozycja: false
     - n: 4. sem.
       n_en: sem. 4
       etykieta: wybór specjalności
       etykieta_en: choice of specialisation
+      pozycja: false
     - n: "15"
       etykieta: przedmiotów specjalności
       etykieta_en: specialisation courses
-format_tresci: jawne
+      pozycja: false
 ---
 <!-- UKŁAD JAWNY: Bloki :::nazwa … ::: sterują wyglądem. Nagłówki można zmieniać; {#id} zachowuje adres sekcji. Nie usuwaj końcowych znaczników. -->
 
