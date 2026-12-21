@@ -270,8 +270,7 @@ tresc_en: >
 
   Teacher training courses (category N) have a separate registration in USOSweb.
   Only mathematics students who declared the *mathematics teaching*
-  specialization on Form C1 or C3 ([deadlines](/studia/matematyka#terminy))
-  participate.
+  specialization on [Form C1 or C3](/studia/matematyka#terminy) participate.
 
 
   ## Standard and extended versions {#wersja-standardowa-i-rozszerzona}
@@ -928,7 +927,7 @@ Student II stopnia będący absolwentem innej uczelni, który nie jest pewny, cz
 
 ### Kształcenie nauczycielskie {#ksztalcenie-nauczycielskie}
 
-Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci kierunku matematyka, którzy zadeklarowali wybór specjalności *matematyka nauczycielska* na Formularzu C1 lub C3 ([terminy](/studia/matematyka#terminy)).
+Na przedmioty kształcenia nauczycielskiego (kategoria N) prowadzona jest w USOSweb osobna rejestracja. Biorą w niej udział tylko studenci kierunku matematyka, którzy zadeklarowali wybór specjalności *matematyka nauczycielska* na [Formularzu C1 lub C3](/studia/matematyka#terminy).
 
 ## Wersja standardowa i rozszerzona {#wersja-standardowa-i-rozszerzona}
 
