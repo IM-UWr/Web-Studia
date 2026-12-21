@@ -733,15 +733,15 @@ Na zajęcia Instytutu Matematycznego student zapisuje się samodzielnie w [USOSw
 
 Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie „kto pierwszy, ten lepszy”. Dokładny [harmonogram rejestracji](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28) jest w USOSweb.
 
-| Tura | Kiedy | Co można zrobić |
+| Tura | Kiedy | Zasady |
 | --- | --- | --- |
-| I (z kolejkami) | 1–2 dni, kończy się przed rozpoczęciem zajęć | ustawić się w kolejce do grupy; po zakończeniu tury system zapisuje osoby z początku kolejki aż do wyczerpania limitu miejsc, a pozostałe wnioski odrzuca |
-| II (bez kolejek) | pierwsze dwa tygodnie semestru | zapisywać się bezpośrednio do grup z wolnymi miejscami i swobodnie się wypisywać |
-| III (bez kolejek) | 1–2 dni | tylko zapisać się na wolne miejsca — wypisać się już nie można |
+| I (z kolejkami) | 1–2 dni, kończy się przed rozpoczęciem zajęć | studenci ustawiają się w kolejce do grupy; po zakończeniu tury system zapisuje osoby z początku kolejki aż do wyczerpania limitu miejsc, a pozostałe wnioski odrzuca |
+| II (bez kolejek) | pierwsze dwa tygodnie semestru | zapisy bezpośrednio do grup z wolnymi miejscami oraz swobodne wypisy z zajęć |
+| III (bez kolejek) | 1–2 dni | wyłącznie zapisy na wolne miejsca — brak możliwości wypisania z zajęć |
 
-> **Uwaga:** odrzucenie wniosku o wpis na jedną z form zajęć oznacza odrzucenie wniosku o wpis na cały przedmiot, np. brak miejsca w grupie laboratoryjnej powoduje odrzucenie także wpisu do grupy ćwiczeniowej. 
+> **Uwaga:** odrzucenie w I turze wniosku o wpis na jedną z form zajęć oznacza odrzucenie wniosku o wpis na cały przedmiot, np. brak miejsca w grupie laboratoryjnej powoduje odrzucenie także wpisu do grupy ćwiczeniowej. 
 
-> **Uwaga:** student powtarzający przedmiot, z [ważnym zaliczeniem ćwiczeń/laboratorium](/studia/sprawy-studenckie#powtarzanie-przedmiotu) rejestruje się do grupy nr 99 (nie ma możliwości rejestracji tylko na część zajęć w ramach przedmiotu).
+> **Uwaga:** grupa 99 jest wyłącznie dla studentów powtarzających przedmiot i mających [ważne zaliczenie ćwiczeń/laboratorium](/studia/sprawy-studenckie#powtarzanie-przedmiotu) (USOSweb wymaga rejestracji na wszystkie zajęcia w ramach przedmiotu).
 
 ### Limity miejsc
 
