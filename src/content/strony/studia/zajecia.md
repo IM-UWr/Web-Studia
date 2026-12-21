@@ -704,7 +704,7 @@ Formularze dotyczące zapisów na zajęcia i wypisów zajęć są na dole strony
 
 Lokalizacja materiałów dydaktycznych zależy od przedmiotu. Wykorzystywane są:
 
-1. **Platforma SKOS** Strony wybranych przedmiotów Instytutu Matematycznego są na platformie Moodle [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
+1. **Platforma SKOS** Strony wybranych przedmiotów Instytutu Matematycznego są na platformie Moodle [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21) (logowanie jak do USOSweb).
 
 2. **Strona prowadzącego zajęcia** Linki do stron pracowników i doktorantów znajdują się w [spisie pracowników](/pracownicy). 
 
@@ -826,7 +826,7 @@ Kursy e-learningowe dla studentów studiów magisterskich, organizowane we wspó
    - rejestracja w [systemie Hasselt University](https://www.uhasselt.be/admission) (w odniesieniu do kursów prowadzonych przez Hasselt University)
 
 2.   selt University należy też zarejestrować się w systemie Hasselt University jako „interuniversity guest” (program 50-AGASTSTAb, 2026–2027); trzeba przesłać paszport i dyplom ukończenia studiów. Instrukcja: [Registering at Hasselt University (PDF, po angielsku)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). W razie problemów z rejestracją w Hasselt należy pisać na adres [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
-3. **Platformy:** dostęp do Blackboard (kursy Hasselt University) przyznawany jest w ciągu kilku dni od rejestracji; *Semiparametric Regression* prowadzony jest na Moodle — [SKOS](https://skos.ii.uni.wroc.pl/) (logowanie jak do USOSweb).
+3. **Platformy:** dostęp do Blackboard (kursy Hasselt University) przyznawany jest w ciągu kilku dni od rejestracji; *Semiparametric Regression* prowadzony jest na Moodle — [SKOS](https://skos.ii.uni.wroc.pl/).
 4. **Wyrejestrowanie** jest możliwe mniej więcej przez pierwszy miesiąc zajęć (zima 2026/27: do wtorku 10 listopada): wyrejestruj się w systemie Hasselt University (kursy Hasselt) i złóż Formularz H2. Nie wykorzystuje to jednorazowego prawa do wypisania się z przedmiotu (A1/A2).
 
 Każdy kurs obejmuje konsultacje online — sesje Q&A (Questions & Answers), na których obecność jest obowiązkowa. Sesje Q&A w semestrze zimowym 2026/27:
