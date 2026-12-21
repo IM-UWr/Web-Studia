@@ -349,18 +349,6 @@ Celem studiów jest przygotowanie do rozwiązywania złożonych problemów prakt
 
 Studia prowadzone są w języku polskim i kończą się uzyskaniem tytułu zawodowego licencjata.
 
-## Dlaczego warto {#dlaczego}
-
-<!-- KAFELKI: Każdy punkt: **Tytuł** — opis. Dalsze linie: Klucz: wartość lub sam link jako przycisk. -->
-
-:::kafelki
-
-- **Kompleksowy program** — Solidne podstawy matematyczne i informatyczne, dzięki którym rozumiesz stosowane algorytmy i potrafisz rozwijać narzędzia sztucznej inteligencji.
-- **Specjalistyczne kompetencje** — Algorytmy uczenia maszynowego, architektury sieci neuronowych, analiza i wizualizacja danych, trenowanie sieci na GPU, na klastrach i w chmurze.
-- **Praktyka i projekty zespołowe** — Laboratoria i większe projekty zespołowe, w których analizujesz dane, budujesz modele i wdrażasz algorytmy sztucznej inteligencji.
-
-:::
-
 ## Jak wyglądają studia {#przebieg}
 
 ### Studia I stopnia (licencjackie)
