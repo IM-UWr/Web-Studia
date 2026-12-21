@@ -824,7 +824,9 @@ Ocena z egzaminu magisterskiego to ¾ oceny z części pisemnej i ¼ oceny z cz�
 
 ## Praca magisterska
 
-...
+Student studiów II stopnia pod koniec semestru 2 bądź na początku semestru 3 wybiera promotora i uzgadnia z nim tematykę pracy magisterskiej. W terminie do 31 października (studenci z rekrutacji letniej) lub 31 marca (studenci z rekrutacji zimowej) student zgłasza wybór promotora i tematykę pracy dyplomowej [Formularzu E](#formularze).
+
+Jeśli student do tego czasu nie znajdzie promotora, zgłasza wniosek o pomoc.
 
 <!-- PYTANIA ROZWIJANE: Nagłówek ### zakończony ? tworzy pytanie. Odpowiedź trwa do następnego nagłówka. Zachowaj znak zapytania. -->
 
