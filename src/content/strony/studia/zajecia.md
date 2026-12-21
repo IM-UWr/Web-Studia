@@ -48,6 +48,10 @@ tresc_en: >
   year](/studia/rok-akademicki) page.
 
 
+  Course enrollment and withdrawal forms are at the bottom of the page:
+  [Forms](#formularze)
+
+
   ## Timetable and course offer {#plan-zajęć-i-oferta-przedmiotów}
 
 
