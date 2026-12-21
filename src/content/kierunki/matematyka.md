@@ -612,7 +612,7 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
 
 - **[Analiza danych](/studia/matematyka/analiza-danych)** — Statystyka i modele liniowe, uczenie maszynowe oraz metody analizy dużych zbiorów danych, a do tego programowanie w R, Pythonie i SQL.  
   Etykieta: Kod: AD  
-  Po studiach: Analityk danych lub Data Scientist, także w przemyśle i startupach korzystających z narzędzi data science.  
+  Po studiach: Analityk danych lub Data Scientist 
   Opiekun: prof. dr hab. Małgorzata Bogdan, dr Grzegorz Wyłupek  
   Zakład: [Zakład Statystyki](/instytut/zaklady/statystyka)
 - **[Matematyka stosowana](/studia/matematyka/matematyka-stosowana)** — Modelowanie zjawisk deterministycznych i losowych: równania różniczkowe, procesy stochastyczne, metody numeryczne i symulacje.  
