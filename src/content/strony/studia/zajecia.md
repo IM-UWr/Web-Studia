@@ -741,7 +741,7 @@ Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie �
 
 > **Uwaga:** odrzucenie w I turze wniosku o wpis na jedną z form zajęć oznacza odrzucenie wniosku o wpis na cały przedmiot, np. brak miejsca w grupie laboratoryjnej powoduje odrzucenie także wpisu do grupy ćwiczeniowej. 
 
-> **Uwaga:** grupa 99 jest wyłącznie dla studentów powtarzających przedmiot i mających [ważne zaliczenie ćwiczeń/laboratorium](/studia/sprawy-studenckie#powtarzanie-przedmiotu) (USOSweb wymaga rejestracji na wszystkie zajęcia w ramach przedmiotu).
+> **Uwaga:** grupa 99 jest wyłącznie dla studentów powtarzających przedmiot i mających [ważne zaliczenie ćwiczeń/laboratorium](/studia/przebieg-studiow#powtarzanie-przedmiotu) (USOSweb wymaga rejestracji na wszystkie zajęcia w ramach przedmiotu).
 
 ### Limity miejsc
 
