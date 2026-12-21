@@ -455,23 +455,24 @@ tresc_en: >
 
   |
   [A1](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNFVMTVJNNklRVUdTOEdYQzc4WFFHQTgySy4u)
-  | withdrawal from a course after registration has closed — bachelor's | by 30
+  | withdrawal from a course after registration has closed — bachelor's | 30
   November / 30 April |
 
   |
   [A2](https://forms.office.com/Pages/ResponsePage.aspx?id=-b5xKxM7MkS19B9awieNDLjzAPP4phpMtcTE0K7u9RpUNUhCV0NVSUtSUTROQU9VT0ZLQUlRVDhZMC4u)
-  | withdrawal from a course after registration has closed — master's | by 30
+  | withdrawal from a course after registration has closed — master's | 30
   November / 30 April |
 
   | [B1](https://forms.cloud.microsoft/e/RTghLnJNC5) | enrolment without meeting
-  the prerequisites — bachelor's | before the semester (winter: by 1 October) |
+  the prerequisites — bachelor's | before the semester, by the end of the 1st
+  round |
 
   | [B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) | enrolment above the group
   limit | from the start of the 2nd round |
 
   | [B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) | switching from the
   extended to the standard version | within the period announced by the lecturer
-  by the end of the 2nd week of classes |
+  |
 
   | [H1](https://forms.cloud.microsoft/e/fsh598KCeu) | registration for an
   e-learning course run with Hasselt University | 2–3 days after the semester
@@ -481,326 +482,36 @@ tresc_en: >
   start (winter 2026/27: by 10 November) |
 
 
-  The link to Form H2 is not currently available here — if you need it, write to
-  the teaching office (see [Contact](#kontakt)). Specialisation declarations
-  (C1–C3) and the choice of a master's thesis supervisor (E): [Mathematics —
-  deadlines and forms](/studia/matematyka#terminy).
-
-
-  ### Withdrawing after registration has closed
-
-
-  Once the 2nd round has closed, you can withdraw from a course only in three
-  situations:
-
-
-  1. switching from the extended to the standard version — Form B3 (see above);
-
-  2. withdrawal from an e-learning course run with Hasselt University — Form H2
-  (see [E-learning](#e-learning));
-
-  3. **one-time withdrawal from a course** — once per degree (once in the
-  bachelor's and once in the master's programme), by **30 November** (winter
-  semester) or **30 April** (summer semester): Form A1 (bachelor's) or A2
-  (master's). For courses with a team project (e.g. *Zespołowy projekt
-  specjalnościowy*, in English Specialisation team project) the lecturer's
-  consent is also required. This right is independent of the corresponding right
-  at the Institute of Computer Science.
-
-
-  ## Repeating a course {#powtarzanie-przedmiotu}
-
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
-  -->
-
-
-  - A student who has failed a compulsory course must register for it again at
-  the first opportunity; repeating a course is subject to a fee.
-
-  - Tutorials or labs you have already passed remain valid: if you failed only
-  the exam, after registering again you attend only the lecture and take the
-  exam. Because USOS requires registration for all forms of classes, register
-  for **group no. 99** in that case. For courses with both tutorials and labs,
-  this rule applies to each of them separately.
-
-  - The rule does not apply to a new course of study (e.g. after re-admission or
-  in the master's programme). If you are unsure whether a credit is still valid,
-  contact the [Faculty Office](/studia/sprawy-studenckie).
-
-  - For a course taught at two levels, you may choose the version of the course
-  you repeat (the standard version is recommended).
-
-
-  ## Exam session {#sesja-egzaminacyjna}
-
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
-  -->
-
-
-  In the academic year 2026/27 the winter exam session runs from 6 to 16
-  February 2027 and the resit session from 17 to 23 February 2027; in the summer
-  semester — from 18 June to 1 July 2027 and from 1 to 9 September 2027
-  ([Academic year](/studia/rok-akademicki)).
-
-
-  ### Exam dates for lectures
-
-
-  Exam dates for lectures for students in semesters 1–3 of the bachelor's
-  programmes in mathematics, SIAD and ISIM are announced in the first half of
-  October:
-
-
-  - [main session schedule, February 2027
-  (PDF)](/pliki/studia/zajecia/sesja2027luty.pdf)
-
-  - [resit session schedule, February 2027
-  (PDF)](/pliki/studia/zajecia/sesja_poprawkowa2027luty.pdf)
-
-
-  Exam dates for lectures not included in these schedules are announced by the
-  lecturer. The schedules also give the dates of the written bachelor's and
-  master's exams — more on [Exams and diploma](/studia/egzaminy-i-dyplom).
-
-
-  ### Key rules (Study Regulations)
-
-
-  - Within 14 days of the start of classes the teacher announces the form of
-  assessment and the requirements (§ 20).
-
-  - Only students who have passed the other forms of classes (tutorials, labs)
-  are admitted to the exam. Classes that do not end with an exam are credited
-  before the session starts (§ 31).
-
-  - You have the right to two attempts: the main one in the exam session and a
-  resit in the resit session. If you pass at the first attempt, you cannot take
-  the resit. An earlier exam date is possible on terms set by the examiner (§
-  34).
-
-  - If your absence from an exam is excused, the examiner sets a new date; with
-  the Dean's consent exams may be held up to 10 days after the end of the
-  session (§ 34).
-
-  - The curriculum may include at most 8 exams per academic year and at most 5
-  per session (§ 30).
-
-  - Check your grades in USOSweb and report a wrong or missing grade to the
-  teacher within 3 working days. Appeals and other procedures: [Student
-  affairs](/studia/sprawy-studenckie).
-
-
-  ## E-learning {#e-learning}
-
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
-  -->
-
-
-  ### Courses run with Hasselt University
-
-
-  E-learning courses for master's students, organised together with Hasselt
-  University (Belgium):
-
-
-  | Course | Semester | Prerequisites |
-
-  | --- | --- | --- |
-
-  | *Computer Intensive Methods* (the easiest of these courses) | winter | basic
-  statistics (*Podstawy statystyki praktycznej*, *Statystyka* or *Podstawy
-  statystyki*) |
-
-  | *Introduction to Bayesian Inference* | summer | *Statystyka* and *Modele
-  liniowe* |
-
-  | *Bayesian Data Analysis* | winter | *Introduction to Bayesian Inference* |
-
-  | *Semiparametric Regression* | winter | *Modele liniowe* and *Statystyka* or
-  *Wnioskowanie statystyczne* (recommended: *Zaawansowane modele liniowe*) |
-
-
-  The first three courses are taught by Hasselt University, *Semiparametric
-  Regression* by the University of Wrocław.
-
-
-  1. **Registration** takes place outside USOSweb and the window is very short —
-  2–3 days from the start of the semester (winter 2026/27: until Monday 5
-  October). Submit [Form H1](https://forms.cloud.microsoft/e/fsh598KCeu) and,
-  for courses taught by Hasselt University, also register in the Hasselt
-  University system as an “interuniversity guest” (programme 50-AGASTSTAb,
-  2026–2027); you will need to upload your passport and degree certificate.
-  Step-by-step guide: [Registering at Hasselt University
-  (PDF)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). In case
-  of problems with registration at Hasselt, contact
-  [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
-
-  2. **Platforms:** access to Blackboard (Hasselt courses) is granted within a
-  few days of registration; *Semiparametric Regression* runs on Moodle —
-  [SKOS](https://skos.ii.uni.wroc.pl/) (log in with your USOSweb credentials).
-
-  3. **Withdrawal** is possible during roughly the first month (winter 2026/27:
-  until Tuesday 10 November): withdraw in the Hasselt University system (Hasselt
-  courses) and submit Form H2. This does not use up the one-time right to
-  withdraw from a course (A1/A2).
-
-
-  Every course includes online Q&A (Questions & Answers) sessions, and
-  attendance is compulsory. Q&A sessions in the winter semester 2026/27:
-
-
-  - *Computer Intensive Methods*: Thu 22 Oct (18:00–19:00), Thu 19 Nov
-  (18:00–19:00), Thu 26 Nov (19:00–20:00), Thu 17 Dec (19:30–21:00)
-
-  - *Bayesian Data Analysis*: Mon 19 Oct (20:00–21:30), Fri 20 Nov
-  (19:00–20:00), Tue 1 Dec (20:00–21:30), Mon 21 Dec (20:00–21:30)
-
-
-  Details: [E-learning courses (PDF)](/pliki/studia/zajecia/e-learnings.pdf).
-
-
-  ### SKOS platform
-
-
-  Pages of selected Mathematical Institute courses are on the Moodle platform
-  [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21).
-
-
-  ## Other institutes and faculties {#inne-instytuty-i-wydziały}
-
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
-  -->
-
-
-  ### Institute of Computer Science
-
-
-  Mathematics students may register for courses of the Institute of Computer
-  Science if places are available — check the [Institute of Computer Science
-  registration system](https://zapisy.ii.uni.wroc.pl/courses/). You need an
-  account in that system: write to
-  [zapisy@cs.uni.wroc.pl](mailto:zapisy@cs.uni.wroc.pl) with a copy to the
-  Deputy Director for Teaching of the Institute of Computer Science
-  ([filip.chudy@cs.uni.wroc.pl](mailto:filip.chudy@cs.uni.wroc.pl)), giving your
-  full name, student ID number, programme and semester of study.
-
-
-  Whether a course of the Institute of Computer Science counts towards the
-  mathematical electives (category L or M) is decided by the Dean.
-
-
-  ### Other faculties
-
-
-  You may take a course taught at another faculty of the University and count it
-  towards your studies with the consent of the Dean of the Faculty of
-  Mathematics and Computer Science and of the dean of the faculty offering the
-  course (contact that faculty's office). This applies in particular to the
-  humanities or social sciences elective and, in the master's programme, to
-  courses in the foundations of the natural or exact sciences. The Dean decides
-  how the course is included in your study plan; courses counted as
-  extracurricular are not included in the settlement of your studies but are
-  recorded in the diploma supplement (§ 28 of the Study Regulations). Request
-  forms: [Request forms (Faculty,
-  Polish)](https://wmi.uwr.edu.pl/dziekanat/dokumenty/formularze-podan/).
-
-
-  ## Language courses and PE {#lektoraty-i-wf}
-
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
-  -->
-
-
-  ### Foreign language courses
-
-
-  Language courses are taught by the [Foreign Language
-  Centre](https://spnjo.uwr.edu.pl/) (SPNJO), which also runs the registration.
-  For the curriculum from 2026/27:
-
-
-  - **Bachelor's:** the language course starts in the 3rd semester and ends with
-  an exam at level B2 II. Before the 3rd semester you must take the
-  qualification test at the time and place announced by SPNJO — the test
-  determines the level you start at.
-
-  - **Choice of language:** all specialisations except *mathematics teaching*
-  require English; *mathematics teaching* — English or German; the general path
-  (no specialisation) — any language offered by SPNJO. You cannot change the
-  chosen language during the course.
-
-  - **Exemptions:** the language certificates that qualify for an exemption are
-  listed in the annex to the regulations on language courses; report the
-  exemption to SPNJO before the qualification test.
-
-  - **Master's:** the curriculum includes a language course (60 hours, ending
-  with an exam, 4 ECTS) — the semester is given in the [Guide to the master's
-  curriculum (PDF, Polish)](/pliki/studia/przewodnik-mt-mgr.pdf).
-
-
-  Rules: [language courses — new curriculum (Rector's order no. 138/2026,
-  Polish)](https://bip.uni.wroc.pl/download/attachment/52874/nr-138-2026-z-dnia-27072026-lektoraty-jezykow-obcych.pdf?v=1785144437),
-  [language courses — previous curriculum (Rector's order no. 42/2020,
-  Polish)](https://bip.uni.wroc.pl/download/attachment/23689/nr-42_2020-z-dnia-3042020-r-wprowadzajace-zasady-nauczania-nowozytnych-jezykow-obcych-i-rozliczania-studentow-z-lektoratow-w-spnjo-uwr.pdf).
-
-
-  ### Physical education
-
-
-  - The bachelor's programme includes **two semesters** of compulsory physical
-  education, which you may take in any semesters. Students starting their
-  studies do not register for PE in the 1st semester.
-
-  - Classes and registration are run by the University Centre for Physical
-  Education and Sport (UCWFS). Registration is electronic, in USOS (token-based
-  registration); its schedule is published in USOS a week before registration.
-  It is followed by a correction period, when you can change the type of classes
-  if places are available.
-
-  - The grade depends on attendance: four absences not made up mean failing the
-  classes. You must make up an absence within three weeks of returning to
-  classes (no more than 4 make-ups per semester).
-
-  - A medical exemption from physical activity does not exempt you from PE — you
-  then take theory classes or the online health and sports education course.
-
-  - Some classes are partly paid; the fee is due within 14 days of the end of
-  the correction period, and if you do not withdraw during the correction period
-  you are charged even if you do not attend.
-
-  - Rules: [regulations on PE classes and assessment (Rector's order no.
-  148/2026,
-  Polish)](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867).
+  Specialisation declarations (C1–C3) and the choice of a master's thesis
+  supervisor (E): [Mathematics — deadlines and
+  forms](/studia/matematyka#terminy).
 
 
   ## Contact {#kontakt}
 
 
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
-  -->
+  > For matters concerning course enrollment and withdrawal, contact the
+  **teaching office of the Institute of Mathematics** (not the dean's office).
 
 
-  | Matter | Who | Contact |
+  :::kontakty
 
-  | --- | --- | --- |
 
-  | Registration and withdrawals, timetable | Teaching office of the
-  Mathematical Institute — Justyna Jędrzejewska-Idczak | room 315, phone 71 375
-  7436,
-  [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)
-  |
+  - *Teaching office of the Mathematical Institute*  
+    **mgr Justyna Jędrzejewska-Idczak**  
+    e-mail: [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)  
+    tel.: 71 375 74 36  
+    pokój: 315
+  - *Deputy Director for Teaching*  
+    **dr Tomasz Elsner**  
+    e-mail: [Tomasz.Elsner@uwr.edu.pl](mailto:Tomasz.Elsner@uwr.edu.pl)  
+    pokój: 305
+  - *First-year advisor*  
+    **dr Jan Kraszewski**  
+    e-mail: [Jan.Kraszewski@uwr.edu.pl](mailto:Jan.Kraszewski@uwr.edu.pl)
+    pokój: 703
 
-  | Consent to enrol without meeting the prerequisites (B1) | Deputy Director
-  for Teaching — Dr Tomasz Elsner | room 305,
-  [Tomasz.Elsner@math.uni.wroc.pl](mailto:Tomasz.Elsner@math.uni.wroc.pl) |
-
-  | Validity of credits, passing the semester, requests to the Dean | Faculty
-  Office (WMI) | [Student affairs](/studia/sprawy-studenckie) |
+  :::
 format_tresci: jawne
 opis: >-
   Plan zajęć, konsultacje, zapisy na zajęcia w USOSweb, formularze, wersje
