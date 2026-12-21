@@ -351,13 +351,11 @@ Studia prowadzone są w języku polskim i kończą się uzyskaniem tytułu zawod
 
 ## Jak wyglądają studia {#przebieg}
 
-### Studia I stopnia (licencjackie)
-
 <!-- ETAPY: Każdy krok: numer i **Etykieta: Tytuł** — opis. Kontynuacje wcięte 3 spacjami. Termin: bez pogrubienia. Dwie spacje kończą linię. -->
 
 :::etapy
 
-1. **Semestry 1–2: Podstawy matematyki i programowania** — Analiza matematyczna i algebra liniowa (w wersji dla kierunku), wstęp do matematyki, programowanie w Pythonie i wizualizacja danych. Podstawowy warsztat AI uczy pracy w systemie Linux, z repozytoriami i systemami kontroli wersji oraz z podstawowymi narzędziami sztucznej inteligencji.
+1. **Semestry 1–2: Podstawy matematyki i programowania** — Podstawy matematyczne (analiza matematyczna i algebra liniowa) połączone z nauką Pythona i podstawowych narzędzi AI. Od pierwszego semestru zagadnienia teoretyczne podlegają weryfikacji praktycznej w ramach laboratoriów komputerowych.
 2. **Semestry 3–4: Statystyka i uczenie maszynowe** — Rachunek prawdopodobieństwa, grafy i algorytmy, podstawy statystyki, uczenie maszynowe i dalsze programowanie w Pythonie. Zaawansowany warsztat AI obejmuje m.in. kontenery, potoki uczenia maszynowego i usługi chmurowe. Pojawiają się pierwsze przedmioty do wyboru z matematyki, informatyki i programowania.
 3. **Semestry 5–6: Sieci neuronowe, projekt i dyplom** — Sieci neuronowe, najnowsze osiągnięcia i zastosowania sztucznej inteligencji oraz przedmioty do wyboru, m.in. z analizy danych. W 6. semestrze projekt zespołowy — rozwiązanie problemu postawionego przez niespecjalistów z użyciem narzędzi AI — i egzamin dyplomowy.
 
