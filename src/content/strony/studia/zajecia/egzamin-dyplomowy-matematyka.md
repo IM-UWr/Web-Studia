@@ -19,7 +19,7 @@ Egzamin licencjacki jest pisemny; organizuje go Komisja Egzaminów Dyplomowych p
 - **Co zabrać:** legitymację studencką lub dowód osobisty i długopis. Nie wolno używać kalkulatorów, telefonów ani innych pomocy.
 - **Czas trwania:** 4 godziny — 2 godziny test i 2 godziny zadania otwarte.
 - **Zadania:** 12 zadań testowych i 6 zadań otwartych, wspólnych dla wszystkich specjalności.
-- **Zakres:** podstawy analizy matematycznej, algebry, równań różniczkowych i rachunku prawdopodobieństwa — [zakres egzaminu licencjackiego](/pliki/studia/egzlic_zagadnienia.pdf) (wymagane pojęcia, umiejętności i przykładowe zadania).
+- **Zakres:** podstawy analizy matematycznej, algebry, równań różniczkowych i rachunku prawdopodobieństwa — [szczegółowy zakres egzaminu licencjackiego](/pliki/studia/egzlic_zagadnienia.pdf).
 
 Każde zadanie testowe zawiera 4 pytania krótkiej odpowiedzi; za 0, 1, 2, 3 lub 4 poprawne odpowiedzi otrzymuje się odpowiednio 0, 1, 3, 6 lub 10 punktów. Każde zadanie otwarte jest warte do 20 punktów. Łącznie można zdobyć 240 punktów (120 za test i 120 za zadania otwarte).
 
@@ -34,9 +34,7 @@ Każde zadanie testowe zawiera 4 pytania krótkiej odpowiedzi; za 0, 1, 2, 3 lub
 
 Komisja może obniżyć progi punktowe. Wyniki są dostępne w USOS (przedmiot „Egzamin licencjacki”). Egzamin można zdawać dwukrotnie.
 
-W programie od 2026/27 zakres pisemnego egzaminu dyplomowego obejmuje treści przedmiotów: Analiza matematyczna 1–3, Algebra liniowa 1–2, Algebra 1, Równania różniczkowe 1 i Rachunek prawdopodobieństwa 1.
-
-W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdziesz testy z odpowiedziami i zadania otwarte z egzaminów licencjackich oraz zadania z części pisemnej egzaminów magisterskich z lat 2002–2026. Najnowsze:
+W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdują się testy z odpowiedziami i zadania otwarte z egzaminów z ubiegłych lat.
 
 ## Egzamin magisterski {#egzamin-magisterski}
 
