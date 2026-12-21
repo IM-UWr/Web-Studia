@@ -821,9 +821,13 @@ Kursy e-learningowe dla studentów studiów magisterskich, organizowane we wspó
 
 > **Uwaga:** Rejestracja na kursy e-learningowe kończy się 2-3 dni po rozpoczęciu semestru.
 
-1. **Rejestracja** odbywa się poza USOSweb na [Formularzu H1](#formularze). Na kursy prowadzone przez Hasselt University należy też zarejestrować się w systemie Hasselt University jako „interuniversity guest” (program 50-AGASTSTAb, 2026–2027); trzeba przesłać paszport i dyplom ukończenia studiów. Instrukcja: [Registering at Hasselt University (PDF, po angielsku)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). W razie problemów z rejestracją w Hasselt należy pisać na adres [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
-2. **Platformy:** dostęp do Blackboard (kursy Hasselt University) przyznawany jest w ciągu kilku dni od rejestracji; *Semiparametric Regression* prowadzony jest na Moodle — [SKOS](https://skos.ii.uni.wroc.pl/) (logowanie jak do USOSweb).
-3. **Wyrejestrowanie** jest możliwe mniej więcej przez pierwszy miesiąc zajęć (zima 2026/27: do wtorku 10 listopada): wyrejestruj się w systemie Hasselt University (kursy Hasselt) i złóż Formularz H2. Nie wykorzystuje to jednorazowego prawa do wypisania się z przedmiotu (A1/A2).
+1. **Rejestracja** odbywa się poza USOSweb. Wymagane jest:
+   - wypełnienie [Formularza H1](#formularze) oraz
+   - rejestracja w [systemie Hasselt University](https://www.uhasselt.be/admission) (w odniesieniu do kursów prowadzonych przez Hasselt University)
+
+2.   selt University należy też zarejestrować się w systemie Hasselt University jako „interuniversity guest” (program 50-AGASTSTAb, 2026–2027); trzeba przesłać paszport i dyplom ukończenia studiów. Instrukcja: [Registering at Hasselt University (PDF, po angielsku)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). W razie problemów z rejestracją w Hasselt należy pisać na adres [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
+3. **Platformy:** dostęp do Blackboard (kursy Hasselt University) przyznawany jest w ciągu kilku dni od rejestracji; *Semiparametric Regression* prowadzony jest na Moodle — [SKOS](https://skos.ii.uni.wroc.pl/) (logowanie jak do USOSweb).
+4. **Wyrejestrowanie** jest możliwe mniej więcej przez pierwszy miesiąc zajęć (zima 2026/27: do wtorku 10 listopada): wyrejestruj się w systemie Hasselt University (kursy Hasselt) i złóż Formularz H2. Nie wykorzystuje to jednorazowego prawa do wypisania się z przedmiotu (A1/A2).
 
 Każdy kurs obejmuje konsultacje online — sesje Q&A (Questions & Answers), na których obecność jest obowiązkowa. Sesje Q&A w semestrze zimowym 2026/27:
 
