@@ -777,10 +777,10 @@ Wymagania wstępne przedmiotu znajdują się w sylabusach w USOS, w sekcji „Za
 
 Student nie spełniający wymagań wstępnych, w wyjątkowych przypadkach, może realizować przedmiot:
 
-- **studia I stopnia** — za zgodą zastępcy dyrektora Instytutu ds. dydaktycznych: przed rozpoczęciem semestru (w semestrze zimowym do 1 października) złóż [Formularz B1](https://forms.cloud.microsoft/e/RTghLnJNC5), a po pozytywnej decyzji zapisz się na zajęcia samodzielnie;
-- **studia II stopnia** — za zgodą prowadzącego: po jej uzyskaniu zapisuje się sam, bez składania podania.
+- **studia I stopnia** — za zgodą zastępcy dyrektora Instytutu ds. dydaktycznych: przed rozpoczęciem semestru składa [Formularz B1](https://forms.cloud.microsoft/e/RTghLnJNC5), a po pozytywnej decyzji zapisuje się na zajęcia samodzielnie;
+- **studia II stopnia** — za zgodą prowadzącego zajęcia: po jej uzyskaniu zapisuje się sam, bez składania podania.
 
-Absolwenci innych uczelni, którzy nie są pewni, czy spełniają wymagania wstępne, ustalają to z prowadzącym zajęcia — to on podejmuje ostateczną decyzję.
+Student II stopnia będący absolwentem innej uczelni, który nie jest pewny, czy spełnia wymagania wstępne, ustala to z prowadzącym zajęcia, który podejmuje ostateczną decyzję.
 
 ### Kształcenie nauczycielskie {#ksztalcenie-nauczycielskie}
 
