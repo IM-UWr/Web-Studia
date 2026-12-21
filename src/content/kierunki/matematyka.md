@@ -615,7 +615,7 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
   Po studiach: Analityk danych lub Data Scientist, także w przemyśle i startupach korzystających z narzędzi data science.  
   Opiekun: prof. dr hab. Małgorzata Bogdan, dr Grzegorz Wyłupek  
   Zakład: [Zakład Statystyki](/instytut/zaklady/statystyka)
-- **[Matematyka stosowana](/studia/matematyka/matematyka-stosowana)** — Modelowanie zjawisk deterministycznych i losowych: równania różniczkowe, procesy stochastyczne, metody numeryczne i symulacje, z elementami analizy danych i nauk przyrodniczych.  
+- **[Matematyka stosowana](/studia/matematyka/matematyka-stosowana)** — Modelowanie zjawisk deterministycznych i losowych: równania różniczkowe, procesy stochastyczne, metody numeryczne i symulacje.  
   Etykieta: Kod: MS  
   Po studiach: Praca w sektorach wymagających wysokich kompetencji, krytycznego myślenia i rozwiązywania nietypowych problemów — m.in. w przemyśle i innowacyjnych startupach.  
   Opiekun: prof. dr hab. Grzegorz Karch  
