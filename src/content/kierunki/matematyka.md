@@ -617,7 +617,7 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
   Zakład: [Zakład Statystyki](/instytut/zaklady/statystyka)
 - **[Matematyka stosowana](/studia/matematyka/matematyka-stosowana)** — Modelowanie zjawisk deterministycznych i losowych: równania różniczkowe, procesy stochastyczne, metody numeryczne i symulacje.  
   Etykieta: Kod: MS  
-  Po studiach: Praca w sektorach wymagających wysokich kompetencji, krytycznego myślenia i rozwiązywania nietypowych problemów — m.in. w przemyśle i innowacyjnych startupach.  
+  Po studiach: Praca w sektorach wymagających wysokich kompetencji, krytycznego myślenia i rozwiązywania nietypowych problemów.  
   Opiekun: prof. dr hab. Grzegorz Karch  
   Zakład: [Zakład Równań Różniczkowych](/instytut/zaklady/rownania-rozniczkowe)
 - **[Matematyka aktuarialno-finansowa](/studia/matematyka/matematyka-aktuarialno-finansowa)** — Rachunek prawdopodobieństwa i procesy stochastyczne w zastosowaniu do ubezpieczeń i rynków finansowych (wycena instrumentów finansowych, matematyka ubezpieczeń życiowych i majątkowych, ocena ryzyka).  
