@@ -775,7 +775,7 @@ Wymagania wstępne przedmiotu znajdują się w sylabusach w USOS, w sekcji „Za
 - wymaganie zrealizowania wersji standardowej przedmiotu spełnia też jego wersja rozszerzona;
 - wymaganie zrealizowania przedmiotu *Podstawy statystyki praktycznej* spełnia też *Statystyka* lub *Podstawy statystyki*.
 
-Jeśli nie spełniasz wymagań, w wyjątkowych przypadkach możesz mimo to zrealizować przedmiot:
+Student nie spełniający wymagań wstępnych, w wyjątkowych przypadkach, może realizować przedmiot:
 
 - **studia I stopnia** — za zgodą zastępcy dyrektora Instytutu ds. dydaktycznych: przed rozpoczęciem semestru (w semestrze zimowym do 1 października) złóż [Formularz B1](https://forms.cloud.microsoft/e/RTghLnJNC5), a po pozytywnej decyzji zapisz się na zajęcia samodzielnie;
 - **studia II stopnia** — za zgodą prowadzącego: po jej uzyskaniu zapisujesz się sam, bez składania podania.
