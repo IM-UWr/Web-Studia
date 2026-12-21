@@ -814,7 +814,7 @@ Kursy e-learningowe dla studentów studiów magisterskich, organizowane we wspó
 
 | Kurs | Semestr | Prowadzący | Wymagania wstępne |
 | --- | --- | --- | --- |
-| *Computer Intensive Methods* (najłatwiejszy z tych kursów) | zimowy | Hasselt University | podstawy statystyki (*Podstawy statystyki praktycznej*, *Statystyka* lub *Podstawy statystyki*) |
+| *Computer Intensive Methods* (najłatwiejszy z kursów) | zimowy | Hasselt University | podstawy statystyki (*Podstawy statystyki praktycznej*, *Statystyka* lub *Podstawy statystyki*) |
 | *Introduction to Bayesian Inference* | letni | Hasselt University | *Statystyka* i *Modele liniowe* |
 | *Bayesian Data Analysis* | zimowy | Hasselt University | *Introduction to Bayesian Inference* |
 | *Semiparametric Regression* | zimowy | Uniwersytet Wrocławski | *Modele liniowe* oraz *Statystyka* lub *Wnioskowanie statystyczne* (zalecane: *Zaawansowane modele liniowe*) |
