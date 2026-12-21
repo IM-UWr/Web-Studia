@@ -424,24 +424,27 @@ U opiekuna I roku oraz na stronie [Pierwszy rok](/studia/pierwszy-rok), gdzie je
 
 :::kontakty
 
-- *Opiekun kierunku*  
-  **dr hab. Michał Marcinkowski**  
-  e-mail: [Michal.Marcinkowski@math.uni.wroc.pl](mailto:Michal.Marcinkowski@math.uni.wroc.pl)  
-  pokój: 713
-- *Opiekun I roku*  
-  **dr Jan Kraszewski**  
-  e-mail: [jan.kraszewski@uwr.edu.pl](mailto:jan.kraszewski@uwr.edu.pl)
-- *Dziekanat WMI — opieka nad kierunkiem*  
-  **Monika Retmaniak**  
-  e-mail: [monika.retmaniak@uwr.edu.pl](mailto:monika.retmaniak@uwr.edu.pl)
-- *Sekretariat dydaktyczny IM*  
-  **Justyna Jędrzejewska-Idczak**  
+- *Sekretariat dydaktyczny Instytutu Matematycznego*  
+  **mgr Justyna Jędrzejewska-Idczak**  
   e-mail: [Justyna.Jedrzejewska-Idczak@uwr.edu.pl](mailto:Justyna.Jedrzejewska-Idczak@uwr.edu.pl)  
-  tel.: 71 375 7436  
+  tel.: 71 375 74 36  
   pokój: 315
 - *Zastępca dyrektora IM ds. dydaktycznych*  
   **dr Tomasz Elsner**  
-  e-mail: [Tomasz.Elsner@math.uni.wroc.pl](mailto:Tomasz.Elsner@math.uni.wroc.pl)  
+  e-mail: [Tomasz.Elsner@uwr.edu.pl](mailto:Tomasz.Elsner@uwr.edu.pl)  
   pokój: 305
+- *Opiekun I roku*  
+  **dr Agnieszka Hejna-Łyżwa**  
+  e-mail: [Agnieszka.Hejna@uwr.edu.pl](mailto:Agnieszka.Hejna@uwr.edu.pl)
+  pokój: 10.3
+- *Dziekanat Wydziału Matematyki i Informatyki*  
+  **mgr Monika Retmaniak**  
+  zakres: kierunek SIAD
+  e-mail: [Monika.Retmaniak@uwr.edu.pl](mailto:Monika.Retmaniak@uwr.edu.pl)  
+  tel.: 71 375 78 90
+- *Prodziekan ds. dydaktyki matematyki*  
+  **dr hab. Andrzej Raczyński**  
+  e-mail: [Andrzej.Raczynski@uwr.edu.pl](mailto:Andrzej.Raczynski@uwr.edu.pl)  
+  pokój: 406
 
 :::
