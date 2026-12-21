@@ -50,10 +50,10 @@ Harmonogram sesji zimowej 2026/27 (wersja z października 2026 r.). Aktualny har
 | --- | --- | --- |
 | Analiza matematyczna 1 | pon. 8.02, 8:30–13:00, HS, WS | śr. 17.02, 9:00–13:30, HS |
 | Analiza matematyczna I | śr. 10.02, 9:00–13:00, HS | śr. 17.02, 9:00–13:00, WS |
-| Algebra liniowa 1R | pon. 15.02, 14:30–17:30, HS | pt. 19.02, 9:00–12:00, WS |
-| Algebra liniowa 1 | wt. 16.02, 9:00–12:30, HS, WS, EM | pt. 19.02, 9:00–12:30, HS |
 | Wstęp do matematyki R | czw. 11.02, 9:00–12:00, WS | wt. 23.02, 9:00–12:00, 601 |
 | Wstęp do matematyki | pt. 12.02, 8:30–11:30, HS, WS, EM | wt. 23.02, 9:00–12:00, HS |
+| Algebra liniowa 1R | pon. 15.02, 14:30–17:30, HS | pt. 19.02, 9:00–12:00, WS |
+| Algebra liniowa 1 | wt. 16.02, 9:00–12:30, HS, WS, EM | pt. 19.02, 9:00–12:30, HS |
 
 ## Zaliczenie pierwszego roku {#zaliczenie-pierwszego-roku-matematyka}
 
