@@ -734,9 +734,6 @@ Wykłady na **poziomie standardowym** są bardziej elementarne: więcej przykła
 
 - **Przejście z wersji rozszerzonej na standardową** jest możliwe dla każdego przedmiotu osobno — na [formularzu B3](https://forms.cloud.microsoft/e/h0HMFkuYvb). Termin ustalają wykładowcy obu wersji i ogłaszają go do końca drugiego tygodnia zajęć; decyzję trzeba podjąć najpóźniej po pierwszym kolokwium z wersji rozszerzonej.
 
-- Na 2. semestrze analizę i algebrę liniową kontynuuje się prawie zawsze na tym samym poziomie. Można przejść na poziom mniej zaawansowany; zmiana w przeciwnym kierunku zdarza się bardzo rzadko, ale jest dozwolona. Wymóg wstępny w postaci wersji standardowej przedmiotu spełnia też jego wersja rozszerzona.
-- Osoby, które choćby rozważają specjalność *matematyka teoretyczna*, powinny od początku zaliczać wszystkie przedmioty na poziomie rozszerzonym (a na 2. semestrze — Topologię). 
-3
 
 ## Praktyki pedagogiczne {#praktyki}
 
