@@ -823,13 +823,23 @@ Kursy e-learningowe dla studentów studiów magisterskich, organizowane we wspó
 
 1. **Rejestracja** odbywa się poza USOSweb. Wymagane jest:
    - wypełnienie [Formularza H1](#formularze) oraz
-   - rejestracja w [systemie Hasselt University](https://www.uhasselt.be/admission) (w odniesieniu do kursów prowadzonych przez Hasselt University)
+   - rejestracja w [systemie Hasselt University](https://www.uhasselt.be/admission) (kursy Hasselt) jako „interuniversity guest” (program 50-AGASTSTAb, 2026–2027); wymagana jest kopia paszportu i dyplomu ukończenia studiów.
 
-2.   selt University należy też zarejestrować się w systemie Hasselt University jako „interuniversity guest” (program 50-AGASTSTAb, 2026–2027); trzeba przesłać paszport i dyplom ukończenia studiów. Instrukcja: [Registering at Hasselt University (PDF, po angielsku)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). W razie problemów z rejestracją w Hasselt należy pisać na adres [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
-3. **Platformy:** dostęp do Blackboard (kursy Hasselt University) przyznawany jest w ciągu kilku dni od rejestracji; *Semiparametric Regression* prowadzony jest na Moodle — [SKOS](https://skos.ii.uni.wroc.pl/).
-4. **Wyrejestrowanie** jest możliwe mniej więcej przez pierwszy miesiąc zajęć (zima 2026/27: do wtorku 10 listopada): wyrejestruj się w systemie Hasselt University (kursy Hasselt) i złóż Formularz H2. Nie wykorzystuje to jednorazowego prawa do wypisania się z przedmiotu (A1/A2).
+Instrukcja: [Registering at Hasselt University (PDF, po angielsku)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). 
 
-Każdy kurs obejmuje konsultacje online — sesje Q&A (Questions & Answers), na których obecność jest obowiązkowa. Sesje Q&A w semestrze zimowym 2026/27:
+W razie problemów z rejestracją w Hasselt należy pisać na adres [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
+
+2. **Platformy:**
+   - Blackboard (kursy Hasselt University) - dostęp w ciągu kilku dni od rejestracji;
+   - [SKOS](https://skos.ii.uni.wroc.pl/) (kurs Uniwersytetu Wrocławskiego) - dostęp niezwłocznie po zakończeniu rejestracji.
+
+3. **Wyrejestrowanie** jest możliwe przez ok. miesiąc (zima 2026/27: do wtorku 10 listopada). Wymagane jest:
+   - wypełnienie [Formularza H2](#formularze) oraz
+   - wyrejestrowanie w systemie Hasselt University (kursy Hasselt).
+
+Nie wykorzystuje to jednorazowego prawa do wypisania się z przedmiotu ([Formularze A1/A2](#formularze)).
+
+4. **Sesje Q&A.** Każdy kurs obejmuje konsultacje online — sesje Q&A (Questions & Answers), na których obecność jest obowiązkowa. Sesje Q&A w semestrze zimowym 2026/27:
 
 - *Computer Intensive Methods*: czw. 22.10 (18:00–19:00), czw. 19.11 (18:00–19:00), czw. 26.11 (19:00–20:00), czw. 17.12 (19:30–21:00)
 - *Bayesian Data Analysis*: pon. 19.10 (20:00–21:30), pt. 20.11 (19:00–20:00), wt. 1.12 (20:00–21:30), pon. 21.12 (20:00–21:30)
