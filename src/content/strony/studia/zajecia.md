@@ -747,7 +747,7 @@ Rejestracja rusza 2–4 dni przed rozpoczęciem semestru i działa na zasadzie �
 
 Każda grupa ma limit miejsc wynikający z pojemności sali, formy zajęć i równego podziału studentów między grupy. Przy dużym zainteresowaniu przedmiotem limit może zostać zwiększony albo może powstać dodatkowa grupa. W wyjątkowych sytuacjach można złożyć szczegółowo uzasadniony wniosek o wpis ponad limit — [Formularz B2](#formularze).
 
-> **Uwaga:** USOSadm (dla dziekanatów i sekretariatów dydaktycznych) i USOSweb (dla studentów) mają osobne bazy danych, synchronizowane raz dziennie, koło północy. Wprowadzane przez sekretariat dydaktyczny zmiany limitów, liczby grup, sal lub terminów zajęć zobaczysz dopiero następnego dnia, a sekretariat widzi stan zapisów z ostatniej synchronizacji.
+> **Uwaga:** USOSadm (dla dziekanatów i sekretariatów dydaktycznych) i USOSweb (dla studentów) mają osobne bazy danych, synchronizowane raz dziennie, koło północy. Wprowadzane przez sekretariat dydaktyczny zmiany limitów, liczby grup, sal lub terminów zajęć widać dopiero następnego dnia. Sekretariat natomiast widzi stan zapisów z ostatniej synchronizacji.
 
 ### Dobrze obyczaje akademickie
 
