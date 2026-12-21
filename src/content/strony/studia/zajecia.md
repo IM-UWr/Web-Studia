@@ -770,7 +770,7 @@ Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacja
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-Wymagania wstępne przedmiotu znajdziesz w USOS, w sekcji „Założenia” sylabusa. Przy tym:
+Wymagania wstępne przedmiotu znajdują się w sylabusach w USOS, w sekcji „Założenia”. Przy tym:
 
 - wymaganie zrealizowania wersji standardowej przedmiotu spełnia też jego wersja rozszerzona;
 - wymaganie zrealizowania przedmiotu *Podstawy statystyki praktycznej* spełnia też *Statystyka* lub *Podstawy statystyki*.
