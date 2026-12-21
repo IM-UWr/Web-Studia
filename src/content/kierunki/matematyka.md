@@ -724,16 +724,6 @@ Dla osób, które rozpoczęły studia przed rokiem 2022.
 
 Formularze związane z zapisami na zajęcia i wypisami z zajęć: [Zajęcia](/studia/zajecia#formularze).
 
-## Wersja standardowa i rozszerzona
-
-Wykłady na **poziomie standardowym** są bardziej elementarne: więcej przykładów, mniejszy nacisk na teorię. Wykłady na **poziomie rozszerzonym** traktują materiał głębiej, kładą większy nacisk na teorię i wymagają większej sprawności w przyswajaniu nowych zagadnień.
-
-- **1. semestr:** przydział do wersji odbywa się na podstawie wyników matury i testu kwalifikacyjnego, z uwzględnieniem preferencji podanych podczas testu.
-- **Od 2. semestru:** wersję wybierasz sam, osobno dla każdego przedmiotu. Wybór wersji rozszerzonej przedmiotu z cyklu *Analiza matematyczna* lub *Algebra liniowa* po zrealizowaniu wersji standardowej poprzedniego przedmiotu z tego cyklu wymaga wcześniejszej konsultacji z wykładowcą wersji rozszerzonej.
-- Wybór wersji standardowej przedmiotów obowiązkowych semestrów 1–3 nie zamyka żadnej ścieżki, ale wersja standardowa niektórych dalszych przedmiotów może ograniczyć wybór specjalności. Rekomendacje opiekunów specjalności: Tabela 7 w [Przewodniku po programie studiów I stopnia (PDF)](/pliki/studia/przewodnik-mt-lic.pdf) (program od 2026/27).
-
-- **Przejście z wersji rozszerzonej na standardową** jest możliwe dla każdego przedmiotu osobno — na [formularzu B3](https://forms.cloud.microsoft/e/h0HMFkuYvb). Termin ustalają wykładowcy obu wersji i ogłaszają go do końca drugiego tygodnia zajęć; decyzję trzeba podjąć najpóźniej po pierwszym kolokwium z wersji rozszerzonej.
-
 
 ## Praktyki pedagogiczne {#praktyki}
 
