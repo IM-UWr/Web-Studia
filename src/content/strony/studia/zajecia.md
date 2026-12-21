@@ -75,110 +75,158 @@ tresc_en: >
 
 
 
-  ## Course registration {#zapisy-na-zajęcia}
+  ## Teaching materials {#materialy-dydaktyczne}
+
+
+  The location of teaching materials depends on the course. The following are
+  used:
+
+
+  1. **SKOS platform** Pages for selected courses of the Mathematical Institute
+  are on the Moodle platform
+  [SKOS](https://skos.ii.uni.wroc.pl/course/index.php?categoryid=21&lang=en)
+  (login same as for USOSweb).
+
+
+  2. **Instructor's webpage** Links to staff and PhD student pages are available
+  in the [staff directory](/pracownicy).
+
+
+  3. **Lecture notes** Some lecture notes and problem sets are available on the
+  page: [Lecture notes and problem sets](/studia/skrypty).
+
+
+  ## First year {#pierwszy-rok}
+
+
+  Information about classes for first-year bachelor's students (class schedule,
+  course information, exam schedule) is available on a separate page:
+
+  - **1st-year class schedule** for
+  [mathematics](/studia/zajecia/pierwszy-rok-matematyka),
+
+  - **1st-year class schedule** for [artificial intelligence in data analysis
+  (SIAD)](/studia/zajecia/pierwszy-rok-SIAD)
+
+
+  Other information for first-year bachelor's students is available on the
+  [first year](/studia/pierwszy-rok) page.
+
+
+
+  ## Course enrollment {#zapisy-na-zajęcia}
 
 
   <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
   -->
 
 
-  You register for Mathematical Institute courses yourself in
-  [USOSweb](https://usosweb.uwr.edu.pl/). Exceptions:
+  Students enroll in Institute of Mathematics courses on their own in
+  [USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=news%2Fdefault&lang=en).
+  Exceptions:
 
 
-  - **1st-semester** bachelor's students of *mathematics* and *artificial
-  intelligence in data analysis* (SIAD) are enrolled by the Institute's teaching
-  office (1st-semester ISIM students register themselves);
+  - **1st-semester** bachelor's students in *mathematics* and *artificial
+  intelligence in data analysis* (SIAD) are enrolled by the teaching office
+  (1st-semester ISIM students enroll themselves);
 
-  - separate registration systems apply to e-learning courses run with Hasselt
-  University (forms H1 and H2), courses of the Institute of Computer Science
-  (its own registration system), foreign language courses (Foreign Language
-  Centre) and physical education (University Centre for Physical Education and
-  Sport) — details below.
+  - a separate enrollment system applies to [e-learning
+  courses](/studia/zajecia#e-learning) from Hasselt University [Forms H1 and
+  H2](#formularze),
 
+  - separate rules apply to [foreign language classes and
+  PE](/studia/zajecia#lektoraty-i-wf),
 
-  Full rules: [Rules of course registration at the Mathematical Institute (PDF,
-  Polish)](/pliki/studia/zajecia/zasady-rejestracji.pdf).
+  - a separate enrollment system applies to [courses at the Institute of
+  Computer Science](#inne-instytuty-i-wydzialy).
 
 
   ### Registration rounds
 
 
-  Registration opens 2–4 days before the semester starts and works on a
-  first-come, first-served basis. Exact dates of each round: [registration
-  schedule in
-  USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28).
+  Registration opens 2–4 days before the start of the semester on a first-come,
+  first-served basis. The exact [registration
+  schedule](https://usosweb.uwr.edu.pl/kontroler.php?_action=news/rejestracje/rejJednostki&jed_org_kod=28&lang=en)
+  is available in USOSweb.
 
 
-  | Round | When | What you can do |
+  | Round | When | Rules |
 
   | --- | --- | --- |
 
-  | 1st (with queues) | 1–2 days, ends before classes start | join a queue for a
-  group; when the round ends, the system enrols people from the front of the
-  queue until the limit is reached and rejects the remaining requests |
+  | I (with queues) | 1–2 days, ends before classes start | students join a
+  queue for a group; after the round ends, the system enrolls people from the
+  front of the queue up to the seat limit and rejects the remaining requests |
 
-  | 2nd (no queues) | first two weeks of the semester | register directly in
-  groups with free places and withdraw freely |
+  | II (no queues) | first two weeks of the semester | direct enrollment into
+  groups with available seats and free withdrawal from classes |
 
-  | 3rd (no queues) | 1–2 days | only register for free places — withdrawal is
-  no longer possible |
-
-
-  > **Note:** if your request for one form of classes is rejected, your request
-  for the whole course is rejected — e.g. no place in a lab group also means
-  rejection from the tutorial group. Once the 2nd round has closed, you can no
-  longer withdraw from a course except in the cases listed under
-  [Forms](#formularze).
+  | III (no queues) | 1–2 days | enrollment into available seats only — no
+  withdrawal from classes |
 
 
-  ### Group limits
+  > **Note:** rejection in Round I of a request to enroll in one class component
+  means rejection of the request for the entire course; for example, lack of
+  space in a lab group also results in rejection of enrollment in the tutorial
+  group.
 
 
-  Every group has a limit of places, set by the room size, the form of classes
-  and an even split of students between groups. If a course is in high demand,
-  the limit may be raised or an extra group created, where possible. In
-  exceptional situations you may submit a request, with detailed reasons, to
-  join a group above its limit — [Form
-  B2](https://forms.cloud.microsoft/e/YD9MMgg0PD) (available from the start of
-  the 2nd round).
+  > **Note:** group 99 is exclusively for students repeating a course who hold a
+  [valid pass for
+  tutorials/labs](/studia/przebieg-studiow#powtarzanie-przedmiotu) (USOSweb
+  requires registration for all components within a course).
 
 
-  ### Changes appear in USOSweb the next day
+  ### Seat limits
 
 
-  USOS (used by the Faculty Office and the teaching office) and USOSweb (for
-  students) have separate databases, synchronised once a day, around midnight.
-  Therefore:
+  Each group has a seat limit determined by room capacity, class format, and an
+  even split of students across groups. If interest in a course is high, the
+  limit may be increased or an additional group may be opened. In exceptional
+  cases, students can submit a detailed, justified request to enroll above the
+  limit — [Form B2](#formularze).
 
 
-  - changes made by the teaching office (new limits, an extra group, a new class
-  time, adding a student manually) appear in USOSweb only the next day;
-
-  - the teaching office sees up-to-date lists of students registered through
-  USOSweb only after the overnight synchronisation.
-
-
-  ### Teacher-training courses
+  > **Note:** USOSadm (for dean's offices and teaching offices) and USOSweb (for
+  students) use separate databases, synchronized once a day around midnight.
+  Changes to limits, number of groups, rooms, or class times entered by the
+  teaching office appear only the next day. The office, in turn, sees the
+  enrollment status from the last synchronization.
 
 
-  Teacher-training courses (category N) have a separate registration in USOSweb,
-  open only to students who have declared the *mathematics teaching*
-  specialisation on Form C1 or C3 ([deadlines](/studia/matematyka#terminy)).
+  ### Enrollment rules
 
 
-  ### Good practice
+  1. Students enroll only in classes they are entitled and plan to attend.
+
+  2. Exploiting USOS system flaws is prohibited through registration for:
+    - courses already passed,
+    - without prior approval, courses for which [prerequisites](#wymagania-wstępne) are not met,
+    - two difficulty levels of the same course at the same time.
+  3. If dropping a course, students must unregister **immediately**, without
+  waiting for the end of the enrollment period, especially from classes with
+  limited capacity.
 
 
-  - Register only for classes you really intend to attend — not for courses you
-  have already passed or whose prerequisites you do not meet (unless you have
-  permission).
+  ### Withdrawing after registration closes
 
-  - For courses taught at two levels you may be registered for only one level at
-  a time.
 
-  - If you decide to drop a course, withdraw at once instead of waiting for
-  registration to end — especially for classes with a limited number of places.
+  After Round II closes, you can withdraw from a course in only three
+  situations:
+
+
+  1. switching from an extended version to the standard version — [Form
+  B3](#formularze);
+
+  2. unregistering from an e-learning course from Hasselt University — [Form
+  H2](#formularze);
+
+  3. **one-time withdrawal from a course** — once per degree level (once for
+  bachelor's and once for master's), by **30 November** (winter semester) or
+  **30 April** (summer semester): [Form A1](#formularze) (bachelor's studies) or
+  [A2](#formularze) (master's studies). For team-project courses the
+  instructor's consent is also required. This right applies independently of the
+  equivalent right at the Institute of Computer Science.
 
 
   ## Prerequisites {#wymagania-wstępne}
@@ -188,32 +236,42 @@ tresc_en: >
   -->
 
 
-  A course's prerequisites are listed in USOS, in the “Założenia” section of the
-  syllabus. Note that:
+  Course prerequisites are listed in the USOS syllabi under the "Założenia"
+  section. Note that:
 
 
-  - a requirement to have completed the standard version of a course is also met
+  - a requirement to complete the standard version of a course is also satisfied
   by its extended version;
 
-  - a requirement to have completed *Podstawy statystyki praktycznej* is also
-  met by *Statystyka* or *Podstawy statystyki*.
+  - a requirement to complete *Podstawy statystyki praktycznej* is also
+  satisfied by *Statystyka* or *Podstawy statystyki*.
 
 
-  If you do not meet the prerequisites, in exceptional cases you can still take
-  the course:
+  In exceptional cases, a student who does not meet the prerequisites may take a
+  course:
 
 
-  - **bachelor's students** — with the consent of the Deputy Director for
-  Teaching: before the semester starts (in the winter semester by 1 October)
-  submit [Form B1](https://forms.cloud.microsoft/e/RTghLnJNC5) and, after a
-  positive decision, register yourself;
+  - **bachelor's studies (1st cycle)** — with the approval of the Deputy
+  Director of the Institute for Teaching: before the semester begins, they
+  submit [Form B1](#formularze), and after a positive decision they enroll
+  themselves;
 
-  - **master's students** — with the lecturer's consent: once you have it,
-  register yourself, without submitting a request.
+  - **master's studies (2nd cycle)** — with the instructor's approval: once
+  obtained, they enroll themselves without submitting a petition.
 
 
-  Graduates of other universities who are unsure whether they meet the
-  prerequisites should consult the lecturer, who takes the final decision.
+  A 2nd-cycle student who is a graduate of another university and is unsure
+  whether they meet the prerequisites discusses this with the instructor, who
+  makes the final decision.
+
+
+  ### Teacher training {#ksztalcenie-nauczycielskie}
+
+
+  Teacher training courses (category N) have a separate registration in USOSweb.
+  Only mathematics students who declared the *mathematics teaching*
+  specialization on Form C1 or C3 ([deadlines](/studia/matematyka#terminy))
+  participate.
 
 
   ## Standard and extended versions {#wersja-standardowa-i-rozszerzona}
@@ -223,43 +281,167 @@ tresc_en: >
   -->
 
 
-  The key compulsory courses of the first semesters are taught at two levels: a
-  **standard** and an **extended version** (marked with the letter R or a Roman
-  numeral, e.g. *Algebra liniowa 1R* (Linear algebra 1R), *Analiza matematyczna
-  I* (Advanced calculus I)). Both cover a comparable range of material, but the
-  extended version treats it in more depth — with complete proofs of most
-  theorems and more emphasis on harder problems.
+  The most important mandatory courses and some electives are offered at two
+  levels:
+
+  1. **standard version** (no label or marked with an Arabic numeral, e.g.,
+  *Wstęp do matematyki*, *Algebra liniowa 1*, *Analiza matematyczna 1*)
+
+  2. **extended version** (marked with the letter R or a Roman numeral, e.g.,
+  *Wstęp do matematyki R*, *Algebra liniowa 1R*, *Analiza matematyczna I*).
 
 
-  - **1st semester (mathematics):** students are assigned to a version on the
-  basis of their secondary-school final exam results and the qualification test,
-  also taking into account the preferences given during the test.
+  Both versions cover a comparable scope of material, but the extended version
+  treats it in greater depth — with full proofs of most theorems and a stronger
+  emphasis on harder problems.
 
-  - **From the 2nd semester:** you choose the version yourself, separately for
-  each course. Choosing the extended version of a course in the *Analiza
-  matematyczna* (Advanced calculus) or *Algebra liniowa* (Linear algebra)
-  sequence after completing the standard version of the previous course requires
-  consulting the lecturer of the extended version first.
 
-  - Choosing the standard version of the compulsory courses of semesters 1–3
-  does not close any path, but the standard version of some later courses may
-  limit your choice of specialisation. Recommendations of the specialisation
-  coordinators: Table 7 in the [Guide to the bachelor's curriculum (PDF,
-  Polish)](/pliki/studia/przewodnik-mt-lic.pdf) (curriculum from 2026/27).
+  Detailed information on choosing a version is available on the
+  [mathematics](/studia/matematyka) and [ISIM](/studia/isim) program pages. SIAD
+  students cannot choose the level of mandatory courses — they take the version
+  specified in the curriculum, which in most cases is dedicated to SIAD (marked
+  with AI, e.g., *Analiza matematyczna 1 (AI)*).
 
-  - You cannot receive ECTS credits for both versions of the same course.
+
+  > You cannot earn ECTS credits for two versions of the same course.
 
 
   ### Switching from the extended to the standard version
 
 
-  A student of *mathematics* or ISIM may switch from the extended to the
-  standard version of a compulsory course even after registration has closed:
-  submit [Form B3](https://forms.cloud.microsoft/e/h0HMFkuYvb) within the period
-  agreed by the lecturers of both versions and announced by the end of the
-  second week of classes. This switch does not use up the one-time right to
-  withdraw from a course (A1/A2).
+  You can transfer from the extended to the standard version of a course even
+  after registration closes by submitting [Form B3](#formularze). The transfer
+  deadline is announced within 2 weeks of the start of classes by the lecturer
+  of the extended version (after consulting the lecturer of the standard
+  version).
 
+
+  ## E-learning {#e-learning}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  ### Courses with Hasselt University
+
+
+  E-learning courses for master's students, organized in cooperation with
+  Hasselt University (Belgium):
+
+
+  | Course | Semester | Instructor | Prerequisites |
+
+  | --- | --- | --- | --- |
+
+  | *Computer Intensive Methods* (easiest of the courses) | winter | Hasselt
+  University | basics of statistics (*Podstawy statystyki praktycznej*,
+  *Statystyka*, or *Podstawy statystyki*) |
+
+  | *Introduction to Bayesian Inference* | summer | Hasselt University |
+  *Statystyka* and *Modele liniowe* |
+
+  | *Bayesian Data Analysis* | winter | Hasselt University | *Introduction to
+  Bayesian Inference* |
+
+  | *Semiparametric Regression* | winter | University of Wrocław | *Modele
+  liniowe* and *Statystyka* or *Wnioskowanie statystyczne* (recommended:
+  *Zaawansowane modele liniowe*) |
+
+
+  > **Note:** Registration for e-learning courses ends 2–3 days after the
+  semester begins.
+
+
+  1. **Registration** takes place outside USOSweb. It requires:
+    - submitting [Form H1](#formularze) and
+    - registering in the [Hasselt University system](https://www.uhasselt.be/admission) (Hasselt courses) as an "interuniversity guest" (program 50-AGASTSTAb, 2026–2027); a copy of your passport and graduation diploma is required.
+
+  Guide: [Registering at Hasselt
+  University](/pliki/studia/zajecia/registering-at-hasselt-university.pdf).
+
+
+  If you have issues registering at Hasselt, email
+  [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
+
+
+  2. **Platforms:**
+    - Blackboard (Hasselt University courses) — access within a few days of registration;
+    - [SKOS](https://skos.ii.uni.wroc.pl/) (University of Wrocław course) — access immediately after completing registration.
+
+  3. **Unregistering** is possible for about a month (winter 2026/27: until
+  Tuesday, 10 November). It requires:
+    - submitting [Form H2](#formularze) and
+    - unregistering in the Hasselt University system (Hasselt courses).
+
+  This does not use up your one-time right to withdraw from a course ([Forms
+  A1/A2](#formularze)).
+
+
+  4. **Q&A sessions.** Each course includes online consultations — Q&A
+  (Questions & Answers) sessions, where attendance is mandatory. Q&A sessions in
+  winter semester 2026/27:
+
+
+  - *Computer Intensive Methods*: Thu 22.10 (18:00–19:00), Thu 19.11
+  (18:00–19:00), Thu 26.11 (19:00–20:00), Thu 17.12 (19:30–21:00)
+
+  - *Bayesian Data Analysis*: Mon 19.10 (20:00–21:30), Fri 20.11 (19:00–20:00),
+  Tue 1.12 (20:00–21:30), Mon 21.12 (20:00–21:30)
+
+
+  ## Other institutes and faculties {#inne-instytuty-i-wydzialy}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  ### Institute of Computer Science
+
+
+  Mathematics students can enroll in Institute of Computer Science courses
+  subject to seat availability — enrollment status can be checked in the
+  [Institute of Computer Science Registration
+  System](https://zapisy.ii.uni.wroc.pl/courses/). To create an account in this
+  system, email [zapisy@cs.uni.wroc.pl](mailto:zapisy@cs.uni.wroc.pl) with a
+  copy to the Deputy Director for Teaching at the Institute of Computer Science
+  ([filip.chudy@cs.uni.wroc.pl](mailto:filip.chudy@cs.uni.wroc.pl)), including
+  your full name, student ID number, degree program, and semester.
+
+
+  The Dean decides whether a course from the Institute of Computer Science
+  counts toward the pool of elective mathematics courses (category L or M).
+
+
+  ### Other faculties
+
+
+  A course taught at another faculty of the University can be taken and credited
+  toward your studies with the approval of the Dean of the Faculty of
+  Mathematics and Computer Science and the dean of the faculty offering the
+  course (contact that faculty's dean's office). This applies especially to
+  humanities or social sciences courses, and in 2nd-cycle studies (*applied
+  mathematics* specialization) also to foundational natural or exact sciences
+  courses. The Dean determines how the course is included in the study plan.
+
+
+  ## Foreign language classes and PE {#lektoraty-i-wf}
+
+
+  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
+  -->
+
+
+  ### Foreign language classes
+
+
+  Language classes are run by the [Foreign Language Teaching
+  Centre](https://spnjo.uwr.edu.pl/) (SPNJO), which also organizes registration.
+
+
+  - **1st-cycle studies:** Language classes last 3 semesters and start in the
+  2nd or 3rd semester (per the curriculum). They
 
   ## Forms {#formularze}
 
@@ -726,7 +908,7 @@ Po zamknięciu II tury wypisać się z przedmiotu można tylko w trzech sytuacja
 
 1. zmiana wersji rozszerzonej na standardową — [Formularz B3](#formularze);
 2. wyrejestrowanie z kursu e-learningowego z Hasselt University — [Formularz H2](#formularze);
-3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): [Formularz A1](#formularze) (studia I stopnia) lub [A2](#formularze) (studia II stopnia). Przy przedmiotach z projektem zespołowym (np. *Zespołowy projekt specjalnościowy*) potrzebna jest dodatkowo zgoda prowadzącego. Prawo to przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
+3. **jednorazowe wypisanie z przedmiotu** — raz na studiach każdego stopnia (raz na licencjackich i raz na magisterskich), do **30 listopada** (semestr zimowy) lub **30 kwietnia** (semestr letni): [Formularz A1](#formularze) (studia I stopnia) lub [A2](#formularze) (studia II stopnia). Przy przedmiotach z projektem zespołowym potrzebna jest dodatkowo zgoda prowadzącego. Prawo to przysługuje niezależnie od analogicznego uprawnienia w Instytucie Informatyki.
 
 ## Wymagania wstępne {#wymagania-wstępne}
 
