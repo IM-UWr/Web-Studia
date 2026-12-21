@@ -388,7 +388,7 @@ Absolwent ma nowoczesną wiedzę o metodach i narzędziach analizy danych z wyko
 
 Przykładowe role po studiach: analityk danych, inżynier uczenia maszynowego, inżynier danych, badacz AI, konsultant AI, twórca startupów AI.
 
-Na Wydziale Matematyki i Informatyki prowadzony jest także kierunek [Sztuczna inteligencja](https://studia-wmi.uwr.edu.pl/si/) — studia II stopnia, prowadzone wspólnie przez Instytut Informatyki i Instytut Matematyczny.
+Studia można kontynuować na kierunku [Sztuczna inteligencja](https://studia-wmi.uwr.edu.pl/si/) prowadzonym wspólnie przez Instytut Informatyki i Instytut Matematyczny.
 
 ## Pytania i odpowiedzi {#pytania}
 
