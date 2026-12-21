@@ -356,7 +356,7 @@ Studia prowadzone są w języku polskim i kończą się uzyskaniem tytułu zawod
 :::etapy
 
 1. **Semestry 1–2: Podstawy matematyki i programowania** — Podstawy matematyczne (analiza matematyczna i algebra liniowa) połączone z nauką Pythona i podstawowych narzędzi AI. Od pierwszego semestru zagadnienia teoretyczne podlegają weryfikacji praktycznej w ramach laboratoriów komputerowych.
-2. **Semestry 3–4: Statystyka i uczenie maszynowe** — Rachunek prawdopodobieństwa, grafy i algorytmy, podstawy statystyki, uczenie maszynowe i dalsze programowanie w Pythonie. Zaawansowany warsztat AI obejmuje m.in. kontenery, potoki uczenia maszynowego i usługi chmurowe. Pojawiają się pierwsze przedmioty do wyboru z matematyki, informatyki i programowania.
+2. **Semestry 3–4: Uczenie maszynowe i statystyka** — Rachunek prawdopodobieństwa, grafy i algorytmy, podstawy statystyki, uczenie maszynowe i dalsze programowanie w Pythonie. Zaawansowany warsztat AI obejmuje m.in. kontenery, potoki uczenia maszynowego i usługi chmurowe. Pojawiają się pierwsze przedmioty do wyboru z matematyki, informatyki i programowania.
 3. **Semestry 5–6: Sieci neuronowe, projekt i dyplom** — Sieci neuronowe, najnowsze osiągnięcia i zastosowania sztucznej inteligencji oraz przedmioty do wyboru, m.in. z analizy danych. W 6. semestrze projekt zespołowy — rozwiązanie problemu postawionego przez niespecjalistów z użyciem narzędzi AI — i egzamin dyplomowy.
 
 :::
@@ -374,7 +374,7 @@ Program obowiązuje cykle kształcenia rozpoczynające się od roku akademickieg
 
 :::pliki
 
-- [Program studiów (uchwała nr 8/2025 Senatu UWr z 26 lutego 2025 r.)](https://bip.uni.wroc.pl/download/attachment/47701/uchwala-nr-8_2025-senatu-uwr-z-2025-02-26-w-sprawie-programu-studiow-dla-kierunku-sztuczna-inteligencja-w-analizie-danych-studia-stacjonarne-i-stopnia.pdf) — Efekty uczenia się, treści przedmiotów, plan studiów i zasady wyboru przedmiotów.
+- [Program studiów na kierunku SIAD (uchwała Senatu UWr, 2025)](https://bip.uni.wroc.pl/download/attachment/47701/uchwala-nr-8_2025-senatu-uwr-z-2025-02-26-w-sprawie-programu-studiow-dla-kierunku-sztuczna-inteligencja-w-analizie-danych-studia-stacjonarne-i-stopnia.pdf)
 
 :::
 
