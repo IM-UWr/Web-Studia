@@ -67,7 +67,7 @@ tresc_en: >
   - **Course descriptions.** Course descriptions are available via links from
   the [course schedule](/studia/plan-zajec) page. The full list of current and
   archived courses (with descriptions) is available in the [course catalog in
-  USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT).
+  USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT&lang=EN).
 
   - **Day colors.** Biweekly classes are scheduled by [day
   colors](/studia/rok-akademicki#kolory-dni) rather than the odd/even week
