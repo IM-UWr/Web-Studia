@@ -798,7 +798,7 @@ Obie wersje obejmują porównywalny zakres materiału, ale rozszerzona omawia go
 
 Szczegółowe informacje dotyczące wyboru wersji znajdują się na stronach kierunków [matematyka](/studia/matematyka) oraz [ISIM](/studia/isim). Studenci kierunku SIAD nie mają możliwości wyboru poziomu przedmiotów obowiązkowych - realizują wersję zgodnie z programem studiów, przy czym w większości wypadków jest to wersja dedykowana dla SIAD (oznaczana symbolem AI, np. *Analiza matematyczna 1 (AI)*).
 
-> Nie można uzyskać punktów ECTS za obie wersje tego samego przedmiotu.
+> Nie można uzyskać punktów ECTS za dwie wersje tego samego przedmiotu.
 
 ### Zmiana wersji rozszerzonej na standardową
 
