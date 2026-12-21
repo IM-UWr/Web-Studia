@@ -825,7 +825,7 @@ Kursy e-learningowe dla studentów studiów magisterskich, organizowane we wspó
    - wypełnienie [Formularza H1](#formularze) oraz
    - rejestracja w [systemie Hasselt University](https://www.uhasselt.be/admission) (kursy Hasselt) jako „interuniversity guest” (program 50-AGASTSTAb, 2026–2027); wymagana jest kopia paszportu i dyplomu ukończenia studiów.
 
-Instrukcja: [Registering at Hasselt University (PDF, po angielsku)](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). 
+Instrukcja: [Registering at Hasselt University](/pliki/studia/zajecia/registering-at-hasselt-university.pdf). 
 
 W razie problemów z rejestracją w Hasselt należy pisać na adres [robby.poesen@uhasselt.be](mailto:robby.poesen@uhasselt.be).
 
