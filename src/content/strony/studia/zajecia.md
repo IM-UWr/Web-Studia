@@ -59,59 +59,20 @@ tresc_en: >
   -->
 
 
-  - **Timetable:** [winter semester 2026/27](/studia/plan-zajec#zimowy), [summer
-  semester 2026/27](/studia/plan-zajec#letni). Together with the timetable, the
-  full list of courses offered in the semester (by category, including one-off
-  courses) is published before the semester starts.
+  - **Timetable.** The [winter semester](/studia/plan-zajec#zimowy) and [summer
+  semester](/studia/plan-zajec#letni) pages contain the full list of courses
+  offered in a given semester (broken down by category), along with class times
+  and locations.
 
-  - **Day colours:** classes held every other week follow the day colours, not
-  the week parity shown in USOS — see [Day
-  colours](/studia/rok-akademicki#kolory-dni).
+  - **Course descriptions.** Course descriptions are available via links from
+  the [course schedule](/studia/plan-zajec) page. The full list of current and
+  archived courses (with descriptions) is available in the [course catalog in
+  USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT).
 
-  - **Course descriptions:** [course catalogue in
-  USOSweb](https://usosweb.uwr.edu.pl/kontroler.php?_action=katalog2%2Fprzedmioty%2FszukajPrzedmiotu&_pattern=&_prz_kod_pattern=28-MT)
-  — syllabuses, including prerequisites (the “Założenia” section).
+  - **Day colors.** Biweekly classes are scheduled by [day
+  colors](/studia/rok-akademicki#kolory-dni) rather than the odd/even week
+  parity shown in USOSweb.
 
-  - **First-year timetable** and information for new students: [First
-  year](/studia/pierwszy-rok).
-
-
-  ## Office hours {#konsultacje}
-
-
-  <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku.
-  -->
-
-
-  Every member of staff who teaches sets aside time each week to meet students —
-  two hours a week (PhD students: one hour). This is the best place to ask about
-  material you do not understand: go to your lecturer or class teacher (you may
-  also go to any other member of staff) and prepare specific questions
-  beforehand.
-
-
-  The list of office hours is published for each semester, separately for staff
-  and for PhD students. For each person it gives the day, the hours and the
-  room, plus remarks — for example that office hours can also be held remotely
-  on MS Teams or at another time arranged by e-mail. The list is also posted on
-  the noticeboard next to the Institute office (level 500 of the Institute
-  building).
-
-
-  > The list of office hours for the winter semester 2026/27 (staff and PhD
-  students) will be posted here once it is published.
-
-
-  Until then:
-
-
-  - e-mail addresses and room numbers of staff and PhD students are in the
-  [staff directory](/pracownicy); many entries also link to a personal website,
-  where it is worth checking for office hours;
-
-  - also check the lecturer's profile in [USOSweb](https://usosweb.uwr.edu.pl/);
-
-  - if in doubt, ask the lecturer in class or arrange a meeting by e-mail.
 
 
   ## Course registration {#zapisy-na-zajęcia}
