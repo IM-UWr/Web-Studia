@@ -356,8 +356,8 @@ Studia prowadzone są w języku polskim i kończą się uzyskaniem tytułu zawod
 :::etapy
 
 1. **Semestry 1–2: Podstawy matematyki i programowania** — Podstawy matematyczne (analiza matematyczna i algebra liniowa) połączone z nauką Pythona i podstawowych narzędzi AI. Od pierwszego semestru zagadnienia teoretyczne podlegają weryfikacji praktycznej w ramach laboratoriów komputerowych.
-2. **Semestry 3–4: Uczenie maszynowe i statystyka** — Rachunek prawdopodobieństwa, grafy i algorytmy, podstawy statystyki, uczenie maszynowe i dalsze programowanie w Pythonie. Zaawansowany warsztat AI obejmuje m.in. kontenery, potoki uczenia maszynowego i usługi chmurowe. Pojawiają się pierwsze przedmioty do wyboru z matematyki, informatyki i programowania.
-3. **Semestry 5–6: Sieci neuronowe, projekt i dyplom** — Sieci neuronowe, najnowsze osiągnięcia i zastosowania sztucznej inteligencji oraz przedmioty do wyboru, m.in. z analizy danych. W 6. semestrze projekt zespołowy — rozwiązanie problemu postawionego przez niespecjalistów z użyciem narzędzi AI — i egzamin dyplomowy.
+2. **Semestry 3–4: Uczenie maszynowe i statystyka** — Uczenie maszynowe i zaawansowane narzędzia AI oraz rachunek prawdopodobieństwa i statystyka. Początek 
+3. **Semestry 5–6: Sieci neuronowe, projekt i dyplom** — Sieci neuronowe oraz aktualne trendy i zastosowania sztucznej inteligencji, uzupełnione ofertą przedmiotów do wyboru (m.in. z analizy danych) umożliwiającą indywidualizację ścieżki kształcenia. Zwieńczeniem jest projekt zespołowy w (opracowanie rozwiązania AI dla problemu zgłoszonego przez niespecjalistów) oraz pisemny egzamin dyplomowy (nie ma pracy licencjackiej).
 
 :::
 
