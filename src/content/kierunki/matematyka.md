@@ -671,10 +671,10 @@ Dla osób, które rozpoczęły studia w latach 2022/23–2025/26.
 
 - [Program studiów I i II stopnia (uchwała Senatu UWr, 2022)](https://bip.uni.wroc.pl/download/attachment/33011/uchwala-nr-40_2022-senatu-uwr-z-dnia-2022-04-20-w-sprawie-programu-studiow-dla-kierunku-matematyka-i-i-ii-stopnia.pdf)
 - [Uwagi do programu studiów licencjackich](/pliki/studia/stary-program-mt-lic.pdf)
+- [Uwagi do programu studiów magisterskich](/pliki/studia/stary-program-mt-mgr.pdf)
 - [Matematyka teoretyczna — przedmioty podstawowe do wyboru](/pliki/studia/spec-matematyka-teoretyczna.pdf)
 - [Matematyka nauczycielska — zasady realizacji kształcenia](/pliki/studia/spec-matematyka-nauczycielska.pdf)
 - [Matematyka stosowana — przedmioty z podstaw nauk ścisłych i przyrodniczych](/pliki/studia/spec-matematyka-stosowana.pdf)
-- [Uwagi do programu studiów magisterskich](/pliki/studia/stary-program-mt-mgr.pdf)
 - [Harmonogram wygaszania przedmiotów](/pliki/studia/zmiany2026.pdf) — Niektóre dotychczasowe przedmioty są wygaszane w związku ze zmianą programu.
 - [Minimalne warunki zaliczenia semestru](https://bip.uni.wroc.pl/download/attachment/37996/uchwala-nr-10-w-sprawie-okreslenia-minimalnych-warunkow-zaliczenia-semestru-na-kierunku-matematyka.pdf)
 - [Warunki powtórnego wpisu na semestr](https://bip.uni.wroc.pl/download/attachment/37997/uchwala-nr-11-w-sprawie-okreslenia-warunkow-wymaganych-na-powtorny-wpis-na-semestr-na-kierunku-matematyka.pdf)
