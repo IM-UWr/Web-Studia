@@ -14,10 +14,7 @@ tresc_en: >
 
   A guide to classes at the Mathematical Institute: how and when to register for
   courses in USOSweb, which form to submit in special situations, and where to
-  find the timetable, exam dates and lecturers' office hours. Specialisation
-  declarations and the choice of a thesis supervisor (forms C1–C3 and E) are
-  described on the programme page: [Mathematics — deadlines and
-  forms](/studia/matematyka#terminy).
+  find the timetable and exam dates.
 
 
   ## Upcoming deadlines {#najbliższe-terminy}
