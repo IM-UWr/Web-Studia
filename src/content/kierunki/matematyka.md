@@ -758,6 +758,9 @@ Praktyki pedagogiczne obowiązują studentów specjalności *matematyka nauczyci
 
 ## Egzamin licencjacki {#egzamin-licencjacki}
 
+[Szczegółowe informacje o egzaminie licencjackim](/studia/zajecia/egzamin-dyplomowy-matematyka)
+
+
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
 Egzamin licencjacki jest pisemny; organizuje go Komisja Egzaminów Dyplomowych pod przewodnictwem prodziekana ds. dydaktyki matematyki.
