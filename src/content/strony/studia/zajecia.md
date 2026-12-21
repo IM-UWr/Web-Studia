@@ -834,8 +834,6 @@ Każdy kurs obejmuje konsultacje online — sesje Q&A (Questions & Answers), na 
 - *Computer Intensive Methods*: czw. 22.10 (18:00–19:00), czw. 19.11 (18:00–19:00), czw. 26.11 (19:00–20:00), czw. 17.12 (19:30–21:00)
 - *Bayesian Data Analysis*: pon. 19.10 (20:00–21:30), pt. 20.11 (19:00–20:00), wt. 1.12 (20:00–21:30), pon. 21.12 (20:00–21:30)
 
-Szczegóły: [E-learning courses (PDF, po angielsku)](/pliki/studia/zajecia/e-learnings.pdf).
-
 ## Inne instytuty i wydziały {#inne-instytuty-i-wydzialy}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
