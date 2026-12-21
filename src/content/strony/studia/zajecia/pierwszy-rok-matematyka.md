@@ -11,7 +11,7 @@ Szczegółowe informacje o zajęciach dla studentów **pierwszego roku** kierunk
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
-### Semestr 1 (matematyka)
+### Semestr 1
 
 Główne przedmioty prowadzone są na dwóch poziomach: standardowym i rozszerzonym. Na pierwszym semestrze jest się zapisanym albo na wszystkie trzy przedmioty na poziomie rozszerzonym, albo na wszystkie trzy na poziomie standardowym.
 
@@ -42,7 +42,7 @@ Wykłady Analiza matematyczna I i Algebra liniowa 1R są wspólne ze studentami 
 
 Szczegóły: [Przewodnik po programie studiów I stopnia (PDF)](/pliki/studia/przewodnik-mt-lic.pdf) i strona [Matematyka — program studiów](/studia/matematyka#program).
 
-### Egzaminy pierwszego roku
+## Egzaminy pierwszego roku {#egzaminy-pierwszego-roku}
 
 Harmonogram sesji zimowej 2026/27 (wersja z października 2026 r.). Aktualny harmonogram jest zawsze na stronie [Zajęcia i konsultacje](/studia/zajecia#sesja-egzaminacyjna).
 
@@ -55,7 +55,7 @@ Harmonogram sesji zimowej 2026/27 (wersja z października 2026 r.). Aktualny har
 | Wstęp do matematyki | pt. 12.02, 9:00–12:00, HS, WS, EM | wt. 23.02, 9:00–12:00, HS |
 | Wstęp do matematyki R | czw. 11.02, 9:00–12:00, WS | wt. 23.02, 9:00–12:00, 601 |
 
-## Zaliczenie pierwszego roku (matematyka) {#zaliczenie-pierwszego-roku-matematyka}
+## Zaliczenie pierwszego roku {#zaliczenie-pierwszego-roku-matematyka}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
