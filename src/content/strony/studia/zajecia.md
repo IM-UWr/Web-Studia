@@ -749,10 +749,13 @@ Każda grupa ma limit miejsc wynikający z pojemności sali, formy zajęć i ró
 
 > **Uwaga:** USOSadm (dla dziekanatów i sekretariatów dydaktycznych) i USOSweb (dla studentów) mają osobne bazy danych, synchronizowane raz dziennie, koło północy. Wprowadzane przez sekretariat dydaktyczny zmiany limitów, liczby grup, sal lub terminów zajęć widać dopiero następnego dnia. Sekretariat natomiast widzi stan zapisów z ostatniej synchronizacji.
 
-### Dobrze obyczaje akademickie
+### Zasady zapisów
 
-1. Student zapisuje się wyłącznie na zajęcia, w których może i planuje uczestniczyć. Nie wolno rejestrować się na przedmioty już zaliczone, ani na takie do których nie spełnia wymogów wstępnych (chyba, że uzyskał zgodę na rejestrację bez spełnionych wymogów wstępnych).
-2. W przypadku przedmiotów prowadzonych na dwóch poziomach można być zarejestrowanym jednocześnie tylko na jeden z poziomów.
+1. Student zapisuje się wyłącznie na zajęcia, w których ma prawo i planuje uczestniczyć.
+2. Niedozwolone jest wykorzystywanie niedoskonałości systemu USOS poprzez rejestrację:
+   - na przedmioty już zaliczone,
+   - bez wcześniejszego uzyskania zgody, na przedmioty, dla których nie spełnia się [wymagań wstępnych](#wymagania-wstępne),
+   - jednocześnie na dwa poziomy zaawansowania tego samego przedmiotu.
 3. W razie rezygnacji z przedmiotu należy **niezwłocznie** wyrejestrować się, nie czekając na koniec okresu zapisów, zwłaszcza z zajęć z ograniczoną liczbą miejsc.
 
 ### Wypisanie się po zamknięciu zapisów
