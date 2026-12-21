@@ -725,7 +725,9 @@ Pozostałe informacje dla studentów pierwszego roku studiów licencjackich znaj
 Na zajęcia Instytutu Matematycznego student zapisuje się samodzielnie w [USOSweb](https://usosweb.uwr.edu.pl/). Wyjątki:
 
 - studentów **1. semestru** studiów I stopnia na kierunkach *matematyka* i *sztuczna inteligencja w analizie danych* (SIAD) zapisuje na zajęcia sekretariat dydaktyczny (studenci 1. semestru ISIM zapisują się sami);
-- osobne systemy zapisów obowiązują na [kursy e-learningowe](/studia/zajecia#e-learning) z Hasselt University (formularze H1 i H2), zajęcia Instytutu Informatyki (System Zapisów Instytutu Informatyki), [lektoraty i zajęcia wychowania fizycznego](/studia/zajecia#lektoraty-i-wf)
+- osobny system zapisów obowiązuje na [kursy e-learningowe](/studia/zajecia#e-learning) z Hasselt University [Formularze H1 i H2](#formularze),
+- osobne zasady dotyczą [lektoratów i zajęć wychowania fizycznego](/studia/zajecia#lektoraty-i-wf),
+- osobny system zapisów obowiązuje na [zajęcia Instytutu Informatyki](#inne-instytuty-i-wydzialy).
 
 ### Tury rejestracji
 
@@ -827,7 +829,7 @@ Każdy kurs obejmuje konsultacje online — sesje Q&A (Questions & Answers), na 
 
 Szczegóły: [E-learning courses (PDF, po angielsku)](/pliki/studia/zajecia/e-learnings.pdf).
 
-## Inne instytuty i wydziały {#inne-instytuty-i-wydziały}
+## Inne instytuty i wydziały {#inne-instytuty-i-wydzialy}
 
 <!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
 
