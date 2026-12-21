@@ -769,64 +769,19 @@ Studia I stopnia na kierunku *matematyka* kończy pisemny egzamin licencjacki (n
 
 ## Egzamin magisterski {#egzamin-magisterski}
 
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
+Studia II stopnia na kierunku *matematyka* kończy egzamin magisterski, który składa się z części pisemnej i ustnej.
 
-Egzamin magisterski składa się z części pisemnej i ustnej; organizuje go Komisja Egzaminów Dyplomowych pod przewodnictwem prodziekana ds. dydaktyki matematyki. Część pisemna sprawdza wiedzę z zakresu Twojej specjalności, a część ustna dotyczy tematyki pracy magisterskiej.
+1. Warunkiem przystąpienia do egzaminu jest zaliczenie wszystkich zajęć przewidzianych programem studiów i pozytywna ocena pracy magisterskiej.
+2. Część pisemna sprawdza wiedzę z zakresu realizowanej specjalności, a część ustna dotyczy tematyki pracy magisterskiej.
 
-### Część pisemna
+W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) dostępne są zadania z egzaminów z ubiegłych lat.
 
-- **Warunki przystąpienia:** zaliczone wszystkie zajęcia przewidziane programem studiów i pozytywna ocena pracy magisterskiej.
-- **Co zabrać:** legitymację studencką lub dowód osobisty i długopis. Nie wolno używać kalkulatorów, telefonów ani innych pomocy.
-- **Czas trwania:** 1 godzina 45 minut.
-- **Zadania:** 4, różne dla każdej specjalności, obejmujące podstawowe wiadomości ze specjalności; łącznie 32 punkty.
+[Szczegółowe informacje o egzaminie magisterskim](/studia/zajecia/egzamin-dyplomowy-matematyka)
 
-| Liczba punktów | Ocena |
-| --- | --- |
-| [28, 32] | 5,0 |
-| [24, 28) | 4,5 |
-| [21, 24) | 4,0 |
-| [18, 21) | 3,5 |
-| [16, 18) | 3,0 |
-| poniżej 16 | 2,0 |
-
-Komisja może obniżyć progi punktowe. Wyniki są dostępne w USOS (przedmiot „Pisemny egzamin magisterski”).
-
-### Zakresy egzaminu magisterskiego
-
-Zakresy opracowała Komisja Egzaminów Dyplomowych; każdy zawiera wymagane pojęcia, fakty i przykładowe zadania. W programie od 2026/27 część pisemna obejmuje treści obowiązkowych przedmiotów danej specjalności.
-
-| Specjalność | Zakres | Dotyczy programu |
-| --- | --- | --- |
-| [Analiza danych](/studia/matematyka/analiza-danych) | [PDF](/pliki/studia/mgr21-ad-zakres.pdf) | od 1 października 2019 r. |
-| [Matematyka aktuarialno-finansowa](/studia/matematyka/matematyka-aktuarialno-finansowa) | [PDF](/pliki/studia/mgr21-af-zakres.pdf) | od 1 października 2019 r. |
-| [Matematyka nauczycielska](/studia/matematyka/matematyka-nauczycielska) | [PDF](/pliki/studia/mgr22-na-zakres.pdf) | od 1 października 2022 r. |
-| [Matematyka stosowana](/studia/matematyka/matematyka-stosowana) | [PDF](/pliki/studia/mgr21-st-zakres.pdf) | od 1 października 2019 r. |
-| [Matematyka teoretyczna](/studia/matematyka/matematyka-teoretyczna) | [PDF](/pliki/studia/mgr21-te-zakres.pdf) | od 1 października 2019 r. |
-| Matematyka w ekonomii | [PDF](/pliki/studia/mgr21-ek-zakres.pdf) | od 1 października 2019 r. |
-
-> **Matematyka teoretyczna:** oprócz dwóch zadań z analizy i algebry otrzymujesz dwa zadania z dwóch zakresów (punkty 3–9 dokumentu), które wybierasz **w trakcie zapisów na egzamin**.
-
-Specjalności matematyka w ekonomii nie ma w programie od 2026/27 — mogą ją kontynuować studenci studiujący według programu dotychczasowego ([informacja o zmianach w programie](/pliki/studia/zmiany2026.pdf)).
-
-<!-- TEKST: Zwykły Markdown. Specjalny układ wymaga jawnego znacznika bloku. -->
-
-W [archiwum zadań](/studia/egzaminy-i-dyplom/zadania) znajdziesz testy z odpowiedziami i zadania otwarte z egzaminów licencjackich oraz zadania z części pisemnej egzaminów magisterskich z lat 2002–2026. Najnowsze:
-
-### Część ustna
-
-- **Warunki przystąpienia:** zdana część pisemna.
-- **Przebieg:** ok. 25–30 minut, w tym ok. 10-minutowa prezentacja wyników pracy (slajdy lub krótkie przedstawienie przy tablicy). Następnie trzyosobowa komisja — promotor, recenzent i przewodniczący — zadaje pytania związane z tematyką pracy.
-- **Co zabrać:** legitymację lub dowód osobisty i ewentualnie prezentację. Laptop i ekran zapewnia komisja, ale lepiej mieć własny laptop i na wszelki wypadek pendrive z prezentacją.
-
-### Wynik egzaminu
-
-Ocena z egzaminu magisterskiego to ¾ oceny z części pisemnej i ¼ oceny z części ustnej. Warunkiem zdania egzaminu jest pozytywna ocena z części ustnej. Jeśli nie zdasz części ustnej, Dziekan wyznacza drugi termin — bez powtarzania części pisemnej.
 
 ## Praca magisterska
 
-Student studiów II stopnia pod koniec semestru 2 bądź na początku semestru 3 wybiera promotora i uzgadnia z nim tematykę pracy magisterskiej. W terminie do 31 października (studenci z rekrutacji letniej) lub 31 marca (studenci z rekrutacji zimowej) student zgłasza wybór promotora i tematykę pracy dyplomowej [Formularzu E](#formularze).
-
-Jeśli student do tego czasu nie znajdzie promotora, zgłasza wniosek o pomoc.
+Student studiów II stopnia pod koniec semestru 2 bądź na początku semestru 3 wybiera promotora i uzgadnia z nim tematykę pracy magisterskiej. W terminie do **31 października** (studenci z rekrutacji letniej) lub **31 marca** (studenci z rekrutacji zimowej) student zgłasza wybór promotora i tematykę pracy dyplomowej [Formularzu E](#formularze). Jeśli student do tego czasu nie znajdzie promotora, zgłasza wniosek o pomoc.
 
 <!-- PYTANIA ROZWIJANE: Nagłówek ### zakończony ? tworzy pytanie. Odpowiedź trwa do następnego nagłówka. Zachowaj znak zapytania. -->
 
