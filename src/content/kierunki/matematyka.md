@@ -625,9 +625,9 @@ Studia są stacjonarne i prowadzone po polsku. Po licencjacie możesz kontynuowa
   Po studiach: Sektor finansowy i ubezpieczeniowy  
   Opiekun: dr Marek Arendarczyk  
   Zakład: [Zakład Teorii Prawdopodobieństwa](/instytut/zaklady/teoria-prawdopodobienstwa)
-- **[Matematyka teoretyczna](/studia/matematyka/matematyka-teoretyczna)** — Uporządkowana i pogłębiona wiedza z kluczowych teorii matematycznych — od algebry i analizy, przez topologię i logikę, po rachunek prawdopodobieństwa — oraz biegłość w rygorystycznym dowodzeniu twierdzeń.  
+- **[Matematyka teoretyczna](/studia/matematyka/matematyka-teoretyczna)** — Uporządkowana i pogłębiona wiedza z kluczowych działów matematyki — od algebry i analizy, przez topologię, po rachunek prawdopodobieństwa — oraz biegłość w rygorystycznym dowodzeniu twierdzeń.  
   Etykieta: Kod: TEOR  
-  Po studiach: Przygotowanie do zaawansowanych studiów magisterskich i pracy badawczej; naturalne zaplecze kadr naukowych i dydaktycznych uczelni.  
+  Po studiach: Przygotowanie do pracy badawczej; naturalne zaplecze kadr naukowych i dydaktycznych uczelni.
   Opiekun: dr hab. Jan Dymara, prof. UWr
 - **[Matematyka nauczycielska](/studia/matematyka/matematyka-nauczycielska)** — Matematyka połączona z przygotowaniem psychologicznym, pedagogicznym i dydaktycznym oraz praktykami w szkołach. Po studiach II stopnia pełne kwalifikacje do nauczania matematyki w szkołach.  
   Etykieta: Kod: N
