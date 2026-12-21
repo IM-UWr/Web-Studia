@@ -445,14 +445,3 @@ U opiekuna I roku oraz na stronie [Pierwszy rok](/studia/pierwszy-rok), gdzie je
   pokój: 305
 
 :::
-
-## Akty prawne {#akty}
-
-<!-- PLIKI: Jeden link do dokumentu na punkt; po — można dopisać opis. -->
-
-:::pliki
-
-- [Regulamin studiów](https://uwr.edu.pl/wp-content/uploads/2024/09/Uchwala-Nr-68_2024-Senatu-UWr-z-2024-04-24-w-sprawie-regulaminu-studiow-na-Uniwersytecie-Wroclawskim-1.pdf)
-- [Wychowanie fizyczne](https://bip.uni.wroc.pl/download/attachment/53077/nr-148-2026-z-dnia-18092026-regulamin-organizacji-i-zaliczen-wf.pdf?v=1789731867)
-
-:::
